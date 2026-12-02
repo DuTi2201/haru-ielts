@@ -284,11 +284,11 @@
        "en": "Living with artificial intelligence."
       },
       {
-       "say": "Phụ đề kết thúc bằng một câu hỏi: liệu rồi AI có phải canh giữ chính những giá trị của con người không?",
+       "say": "Phụ đề kết thúc bằng một câu hỏi: liệu rồi trí tuệ nhân tạo có phải canh giữ chính những giá trị của con người không?",
        "show": "t2"
       },
       {
-       "say": "Bài nghị luận thường như vậy: phụ đề đặt câu hỏi, cả bài trả lời. Khi đọc, hãy tìm câu trả lời của người viết, và đánh dấu chỗ người viết lo ngại.",
+       "say": "Bài nghị luận thường như vậy: phụ đề đặt câu hỏi, cả bài trả lời. Khi đọc, hãy tìm câu trả lời của người viết. Đánh dấu cả những chỗ người viết lo ngại.",
        "show": "rule"
       }
      ]
@@ -385,7 +385,7 @@
      },
      "lines": [
       {
-       "say": "Đoạn thứ nhất. Tô vàng từ khóa: thập kỷ của AI, hết kỳ công này đến kỳ công khác, hiện mới là AI hẹp, làm những việc rất chuyên biệt.",
+       "say": "Đoạn thứ nhất. Tô vàng từ khóa: thập kỷ của trí tuệ nhân tạo, hết kỳ công này đến kỳ công khác, hiện mới là trí tuệ nhân tạo hẹp, làm những việc rất chuyên biệt.",
        "show": "keep"
       },
       {
@@ -401,15 +401,15 @@
        "gap": true
       },
       {
-       "say": "Để ý từ của ngày năm: tạm thời. Và ngữ pháp của tuần này: đến giữa thế kỷ, chúng ta có thể có AI làm được mọi việc như người. Người viết dùng may, có thể, chứ không dùng will.",
+       "say": "Để ý từ của ngày năm: tạm thời. Và ngữ pháp của tuần này: đến giữa thế kỷ, chúng ta có thể có trí tuệ nhân tạo làm được mọi việc như người. Người viết dùng may, có thể, chứ không dùng will.",
        "show": "sum"
       },
       {
-       "say": "Ý chính: AI hiện chỉ giỏi việc chuyên biệt, nhưng giới hạn đó có thể sớm mất đi.",
+       "say": "Ý chính: trí tuệ nhân tạo hiện chỉ giỏi việc chuyên biệt, nhưng giới hạn đó có thể sớm mất đi.",
        "show": "main"
       },
       {
-       "say": "Giá trị: đoạn này mở đầu, cho biết AI đang đi tới đâu.",
+       "say": "Giá trị: đoạn này mở đầu, cho biết trí tuệ nhân tạo đang đi tới đâu.",
        "show": "value"
       }
      ]
@@ -534,7 +534,7 @@
      },
      "lines": [
       {
-       "say": "Đoạn thứ ba có một câu chuyện cổ. Trước khi đọc câu chuyện, đọc câu đứng ngay trước nó: AI càng mạnh, càng phải nêu rõ mục tiêu của nó thật cẩn thận.",
+       "say": "Đoạn thứ ba có một câu chuyện cổ. Trước khi đọc câu chuyện, đọc câu đứng ngay trước nó: trí tuệ nhân tạo càng mạnh, càng phải nêu rõ mục tiêu của nó thật cẩn thận.",
        "show": "x1"
       },
       {
@@ -627,7 +627,7 @@
    "check": [
     "G1D36M1"
    ],
-   "can_do_vi": "Sau buổi này bạn tóm tắt được mỗi đoạn thành chuỗi từ khóa, dùng bản đồ đó để trả lời câu hỏi theo đoạn, và biết ví dụ trong bài minh họa cho câu nào.",
+   "can_do_vi": "Sau buổi này bạn tóm tắt được mỗi đoạn thành chuỗi từ khóa, dùng bản đồ đó để trả lời câu hỏi theo đoạn, biết ví dụ trong bài minh họa cho câu nào.",
    "use_vi": "Hiểu từng đoạn trước rồi mới làm câu hỏi: câu hỏi gọi tên đoạn nào thì mở ngay chuỗi của đoạn đó."
   },
   {
@@ -663,7 +663,7 @@
      "headword": "accomplishment",
      "lines": [
       {
-       "say": "Thành tựu, việc khó đã làm được. Bài đọc gọi những gì AI làm được là những thành tựu phi thường."
+       "say": "Thành tựu, việc khó đã làm được. Bài đọc gọi những gì trí tuệ nhân tạo làm được là những thành tựu phi thường."
       }
      ]
     },
@@ -672,7 +672,7 @@
      "headword": "restriction",
      "lines": [
       {
-       "say": "Sự giới hạn. AI hiện chỉ giỏi việc chuyên biệt; nhiều chuyên gia tin giới hạn này chỉ là tạm thời."
+       "say": "Sự giới hạn. trí tuệ nhân tạo hiện chỉ giỏi việc chuyên biệt; nhiều chuyên gia tin giới hạn này chỉ là tạm thời."
       }
      ]
     },
@@ -704,7 +704,7 @@
      "headword": "specify",
      "lines": [
       {
-       "say": "Nêu rõ, xác định cụ thể. Đây là từ then chốt của bài: AI càng mạnh, càng phải nêu rõ mục tiêu của nó."
+       "say": "Nêu rõ, xác định cụ thể. Đây là từ then chốt của bài: trí tuệ nhân tạo càng mạnh, càng phải nêu rõ mục tiêu của nó."
       },
       {
        "en": "We must specify its goals with great care.",
@@ -727,7 +727,7 @@
      "headword": "amplify",
      "lines": [
       {
-       "say": "Nghĩa gốc là khuếch đại âm thanh, như cái loa. Nghĩa bóng: làm cho một điều mạnh hơn. Người viết lo AI sẽ khuếch đại cả mặt tối của con người."
+       "say": "Nghĩa gốc là khuếch đại âm thanh, như cái loa. Nghĩa bóng: làm cho một điều mạnh hơn. Người viết lo trí tuệ nhân tạo sẽ khuếch đại cả mặt tối của con người."
       }
      ]
     },
@@ -789,7 +789,7 @@
        "show": "d2"
       },
       {
-       "say": "Đến giữa thế kỷ, chúng ta có thể có AI như người: dự đoán bằng may, và mốc đi với by, như ngày bốn.",
+       "say": "Đến giữa thế kỷ, chúng ta có thể có trí tuệ nhân tạo như người: dự đoán bằng may. Mốc thời gian đi với by, như ngày bốn.",
        "show": "d3"
       },
       {
@@ -816,7 +816,7 @@
      "next": "Tiếp theo: tám từ của nửa sau bài đọc.",
      "lines": [
       {
-       "say": "Hết buổi từ thứ nhất. Buổi sau là tám từ của nửa sau bài đọc: quyền tự chủ, sự đánh đổi, và lợi ích riêng.",
+       "say": "Hết buổi từ thứ nhất. Buổi sau là tám từ của nửa sau bài đọc: quyền tự chủ, sự đánh đổi và lợi ích riêng.",
        "show": "title"
       }
      ]
@@ -897,7 +897,7 @@
      "headword": "input",
      "lines": [
       {
-       "say": "Sự đóng góp. AI đã có một phần đóng góp vào việc phân bổ nguồn lực của ngành y tế ở Anh."
+       "say": "Sự đóng góp. trí tuệ nhân tạo đã có một phần đóng góp vào việc phân bổ nguồn lực của ngành chăm sóc sức khỏe ở Anh."
       }
      ]
     },
@@ -1009,7 +1009,7 @@
      "next": "Tiếp theo: cách kiểm Yes, No, Not Given và điền tóm tắt.",
      "lines": [
       {
-       "say": "Hết buổi từ thứ hai. Buổi sau học cách kiểm câu Yes, No, Not Given theo từng cụm, và cách điền tóm tắt bằng danh sách cụm.",
+       "say": "Hết buổi từ thứ hai. Buổi sau học cách kiểm câu Yes, No, Not Given theo từng cụm. Buổi đó cũng dạy cách điền tóm tắt bằng danh sách cụm.",
        "show": "title"
       }
      ]
@@ -1028,7 +1028,7 @@
        "show": "hook"
       },
       {
-       "say": "Buổi này học cách kiểm câu Yes, No, Not Given theo từng cụm, cách điền tóm tắt bằng danh sách cụm, và cách tự chữa sau khi làm."
+       "say": "Buổi này học cách kiểm câu Yes, No, Not Given theo từng cụm, cách điền tóm tắt bằng danh sách cụm. Cuối buổi là cách tự chữa sau khi làm."
       }
      ]
     },
@@ -1079,7 +1079,7 @@
        "show": "y3"
       },
       {
-       "say": "No bắt buộc phải có một ý ngược trong bài. Not Given là thiếu một cụm. Tìm mãi không thấy ý ngược thì đừng chọn No.",
+       "say": "Muốn chọn đáp án No, bài bắt buộc phải có một ý ngược. Not Given là thiếu một cụm. Tìm mãi không thấy ý ngược, đừng chọn đáp án No.",
        "show": "rule"
       }
      ]
@@ -1119,7 +1119,7 @@
      },
      "lines": [
       {
-       "say": "Thử ba câu tự đặt, không phải câu của đề. Câu một có hai cụm: AI đã có một vai trò, trong ngành y tế ở Anh. Đoạn chín nói AI đã có phần đóng góp vào ngành y tế Anh. Cả hai cụm khớp: Yes.",
+       "say": "Thử ba câu tự đặt, không phải câu của đề. Câu một có hai cụm: trí tuệ nhân tạo đã có một vai trò, trong ngành chăm sóc sức khỏe ở Anh. Đoạn chín nói trí tuệ nhân tạo đã có phần đóng góp vào ngành chăm sóc sức khỏe Anh. Cả hai cụm khớp: Yes.",
        "show": "s1"
       },
       {
@@ -1175,7 +1175,7 @@
        "show": "g1"
       },
       {
-       "say": "Chỗ trống thứ hai đứng sau certain, và người được nhắc tới là những ai không còn giữ được một điều gì đó: cần danh từ số nhiều chỉ người.",
+       "say": "Chỗ trống thứ hai đứng sau certain. Người được nhắc tới là những ai không còn giữ được một điều gì đó: cần danh từ số nhiều chỉ người.",
        "show": "g2"
       },
       {
@@ -1183,7 +1183,7 @@
        "show": "g3"
       },
       {
-       "say": "Trước khi đọc danh sách, đoán loại từ cần điền. Khi đó danh sách sáu cụm chỉ còn lại một, hai lựa chọn, và bạn chọn bằng ý của đoạn.",
+       "say": "Trước khi đọc danh sách, đoán loại từ cần điền. Khi đó danh sách sáu cụm chỉ còn lại một hoặc hai lựa chọn. Khi đó bạn chọn bằng ý của đoạn.",
        "show": "rule"
       }
      ]
@@ -1286,7 +1286,7 @@
         "vi": "Chưa nhìn loại từ quanh chỗ trống."
        }
       ],
-      "rule": "Đếm câu sai, rồi tìm đúng bước đã làm hỏng. Chữa đúng chỗ khó, không chữa lan man."
+      "rule": "Đếm câu sai, rồi tìm đúng bước đã làm hỏng. Chữa đúng chỗ khó, không chữa tràn lan."
      },
      "lines": [
       {
@@ -1302,7 +1302,7 @@
        "show": "k3"
       },
       {
-       "say": "Đếm câu sai, rồi tìm đúng bước đã làm hỏng. Chữa đúng chỗ khó, không chữa lan man.",
+       "say": "Đếm câu sai, rồi tìm đúng bước đã làm hỏng. Chữa đúng chỗ khó, không chữa tràn lan.",
        "show": "rule"
       }
      ]
@@ -1321,7 +1321,7 @@
    "check": [
     "G1D36M2"
    ],
-   "can_do_vi": "Sau buổi này bạn kiểm được câu Yes, No, Not Given theo từng cụm, đoán loại từ trước khi điền tóm tắt, và tự tìm bước đã làm hỏng khi chữa bài.",
+   "can_do_vi": "Sau buổi này bạn kiểm được câu Yes, No, Not Given theo từng cụm, đoán loại từ trước khi điền tóm tắt, tự tìm bước đã làm hỏng khi chữa bài.",
    "use_vi": "Hai dạng câu hỏi này hay đánh lừa người đọc bằng chính chữ của bài; đối chiếu từng cụm mới tránh được bẫy."
   },
   {
