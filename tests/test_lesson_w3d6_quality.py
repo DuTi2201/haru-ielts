@@ -165,7 +165,7 @@ def test_gate_the_reading_method_is_taught():
     says = " ".join(" ".join(_says(lec)) for lec in AUTHORED.values())
     for phrase in ("bản đồ của bài", "câu đứng ngay trước ví dụ", "chia câu nhận định", "ý ngược", "thiếu một cụm",
                    "ghép thêm một ý bài không có", "đoán loại từ", "danh từ không đếm được", "đếm câu sai", "trí nhớ dài hạn",
-                   "dứt khoát"):
+                   "dự đoán chắc chắn"):
         assert phrase in says, phrase
     script = "\n".join(_lecture(n).script for n in SITTINGS)
     for sentence in ("But many experts believe this restriction is very temporary",
