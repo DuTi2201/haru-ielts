@@ -181,7 +181,7 @@ DAY = {
             "Trả lời câu hỏi «vì sao người viết nhắc tới…» bằng câu đứng ngay trước ví dụ.",
             "Kiểm câu Yes, No, Not Given theo từng cụm: No phải có ý ngược, Not Given là thiếu một cụm.",
             "Điền tóm tắt bằng danh sách cụm: đọc chữ quanh chỗ trống để biết cần danh từ số nhiều, danh từ chỉ người hay danh từ không đếm được."],
-    "ielts": "Bài đọc khoảng 900 từ, kiểu nghị luận, với ba dạng câu hỏi: trắc nghiệm theo từng đoạn, Yes / No / Not Given theo ý người viết, và điền tóm tắt bằng danh sách cụm. Cả ba đều cần hiểu ý chính của từng đoạn.",
+    "ielts": "Bài đọc khoảng 900 từ, kiểu nghị luận, với ba dạng câu hỏi: trắc nghiệm theo từng đoạn, Yes / No / Not Given theo ý người viết, điền tóm tắt bằng danh sách cụm. Cả ba đều cần hiểu ý chính của từng đoạn.",
     "source": C18 + ", Reading Passage 2; từ vựng chọn từ bài đọc theo phương pháp của khóa học",
     "family": "Việc làm và công nghệ: sống cùng trí tuệ nhân tạo",
     "recognize": {"coexistence", "far-fetched"},
