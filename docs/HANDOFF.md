@@ -806,3 +806,41 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   audio 5 buổi: 6:16, 7:30, 7:12, 5:32, 4:50; soát 216/216 đoạn tiếng Việt khớp (`/tmp/aud/verify35.py` có thử lại khi
   Gemini báo 503); g1-d35=created; frontend đã deploy.
 - Tiếp theo: Ngày 6 (đọc: Living with artificial intelligence, Cam 18 Test 2 Passage 2).
+
+## Tuần 3 · Ngày 6: Đọc Living with artificial intelligence (build day 36, lesson id 69; ngày đọc)
+
+- Nguồn: Cam 18 Test 2 Passage 2 (trang 43–47, đáp án trang 122); phương pháp Buổi 6 chặng 5–6 (bản đồ của bài: tóm
+  tắt từng đoạn để tìm ngay chỗ có đáp án; Yes/No/Not Given chia cụm, No cần ý ngược, Not Given thiếu một cụm, bẫy
+  giữ chữ của bài rồi ghép ý mới; điền tóm tắt nhìn loại từ quanh chỗ trống; đếm câu sai rồi chữa đúng bước hỏng) và
+  chuỗi từ khóa của Buổi 4.
+- Cấu trúc như Tuần 2 Ngày 6: `scripts/g1/day36.py` (PARAS 1–11 dựng lại từ OCR, TEXT, MC_QS 14–19 bằng `abcd`,
+  YN_QS 20–23 bằng `ynng`, SUM_QS 24–26 bằng `pick`: mỗi câu năm trong sáu cụm A–F, giữ chữ cái của sách, bỏ một cụm
+  chắc chắn không hợp: câu 24 bỏ E, 25 bỏ D, 26 bỏ F; SECTIONS rỗng; DAY với 16 từ trong 2 buổi, 3 bài đọc P1–P3,
+  2 bài chuỗi từ khóa), `scripts/g1/lecture_w3d6.py` (PRON Oxford BrE, NOTES, READ_1, SITTING_1/2, READ_2,
+  reshape, finish). Đăng ký: days56 DAYS[36]; build.py DAYNO/WEEK 36, `VOCAB_W2[36] = W3D6`, `if n == 36:
+  W3D6.finish(...)`; test `tests/test_lesson_w3d6_quality.py`; test seed 69 bài, Tuần 3 = 6, g1-d36 vào danh sách
+  ngày từ vựng; frontend WORD_PICTURE 16 từ.
+- Thứ tự trong ngày: Đọc chủ động 1 (tiêu đề và phụ đề, đoạn 1–2 bằng para_filter, ví dụ minh họa cho ý nào, bốn bước
+  với câu hỏi theo đoạn; tự viết chuỗi đoạn 3–6) → 2 buổi từ → Đọc chủ động 2 (Yes/No/Not Given theo cụm với ba câu
+  tự đặt, không phải câu của đề; loại từ quanh chỗ trống; will / may / could; đếm câu sai; tự viết chuỗi đoạn 7–11)
+  → 3 buổi câu hỏi.
+- Đáp án sách: 14 C 15 A 16 B 17 D 18 C 19 D 20 YES 21 NOT GIVEN 22 NO 23 YES 24 C 25 A 26 E.
+- Từ (không trùng bài nào khác, test kiểm): accomplishment, restriction, tackle, coexistence, specify, align, amplify,
+  steer; autonomy, sacrifice, take for granted, far-fetched, input, deprive, set aside, self-interest (coexistence,
+  far-fetched chỉ cần nhận ra). constraint, discriminate đã có ở bài trước nên không dạy lại.
+- Soát cấp cao: sửa khoảng 20 điểm. Sau `level of` không bắt buộc danh từ không đếm được (số nhiều vẫn đứng được), nên
+  câu 26 loại C bằng ý; loại từ chỉ gạch bớt vài cụm, không còn "một, hai lựa chọn"; câu hỏi «vì sao người viết nhắc
+  tới» thường (không phải luôn) minh họa ý ngay trước hoặc ngay sau; câu 16 không gọi tên đoạn; will là dự đoán chắc
+  chắn, câu ví dụ đổi sang câu không có điều kiện (đoạn 2 mở bằng If so); giữ may trong phép so sánh bộ não; Midas
+  không "quên bữa sáng" mà điều ước nói không rõ; chuỗi mẫu bỏ con số, tên riêng; câu Not Given mẫu đổi sang "patients
+  prefer it to doctors"; nhiều chỉnh lời Việt (gác lại bất đồng, khiến người ta thiếu ngủ, hệ thống chăm sóc sức khỏe
+  công của Anh).
+- Lời đọc: "AI" trong câu tiếng Việt bị giọng Việt đọc thành "ai", nên lời đọc nói "trí tuệ nhân tạo" (slide vẫn ghi
+  AI); "y tế" có chữ y đứng riêng, tránh; "lan man" bị nhận là tiếng Anh, đổi "tràn lan".
+- Kiểm tra: test đầy đủ đúng 31 lỗi cũ; xem trước 38 slide sạch (chỉ còn các cảnh báo giả đã biết của Tuần 2 Ngày 6:
+  chữ tô màu nối dòng trong para_filter, tiêu đề cột 10px); audio 4 buổi: 4:01, 4:53, 4:36, 4:33; soát 127/127 đoạn
+  tiếng Việt khớp. Lúc soát, gemini-3.8-flash báo 503 liên tục và có lần treo: `/tmp/aud/verify36.py` mới có timeout
+  60 giây mỗi lần gọi, ghi kết quả từng đoạn vào `/w/res36.jsonl` (chạy lại thì bỏ qua đoạn đã xong) và dùng
+  gemini-3.5-flash (124 đoạn; 3 đoạn đầu do 3.8-flash). g1-d36=created; frontend đã deploy.
+- Tiếp theo: Ngày 7 (nghe: Working at Milo's Restaurants, Cam 18 Test 2 Part 1; lời trong /tmp/c18a a-106 dòng 5 đến
+  a-107 dòng 46).
