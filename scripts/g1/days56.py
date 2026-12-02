@@ -75,6 +75,8 @@ from day27 import DAY as _DAY27  # noqa: E402  (Week 2 · Day 7: careful listeni
 DAYS[27] = _DAY27
 from day35 import DAY as _DAY35  # noqa: E402  (Week 3 · Day 5: time and work)
 DAYS[35] = _DAY35
+from day36 import DAY as _DAY36  # noqa: E402  (Week 3 · Day 6: reading, Living with artificial intelligence)
+DAYS[36] = _DAY36
 
 
 DAYS[5]["my"] = [{"vi": "Chọn 5 đến 10 từ hôm nay bạn thích nhất rồi viết về cuộc sống học tập của chính bạn. Dùng ít nhất hai từ, ví dụ pupil/student, pass/take an exam, attend, revise.",

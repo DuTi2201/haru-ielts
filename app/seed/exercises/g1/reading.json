@@ -14747,6 +14747,366 @@
    }
   },
   {
+   "id": "G1D36RP1",
+   "skill": "reading",
+   "type": "read_passage",
+   "title_vi": "Đọc chậm · Câu 14–19 · chọn đáp án",
+   "instruction_vi": "Chọn đáp án đúng. Mỗi câu hỏi gọi tên một đoạn (đoạn được đánh số 1–11): mở chuỗi từ khóa của đoạn đó, nói ý chính, rồi mới đọc các phương án. Loại phương án nói ý của một đoạn khác, hoặc ghép chữ của bài thành một ý bài không có.",
+   "stimulus": {
+    "kind": "passage",
+    "text": "Living with artificial intelligence\nPowerful artificial intelligence (AI) needs to be reliably aligned with human values, but does this mean AI will eventually have to police those values?\n1  This has been the decade of AI, with one astonishing feat after another. A chess-playing AI that can defeat not only all human chess players, but also all previous human-programmed chess machines, after learning the game in just four hours? That's yesterday's news, what's next? True, these prodigious accomplishments are all in so-called narrow AI, where machines perform highly specialised tasks. But many experts believe this restriction is very temporary. By mid-century, we may have artificial general intelligence (AGI) – machines that can achieve human-level performance on the full range of tasks that we ourselves can tackle.\n2  If so, there's little reason to think it will stop there. Machines will be free of many of the physical constraints on human intelligence. Our brains run at slow biochemical processing speeds on the power of a light bulb, and their size is restricted by the dimensions of the human birth canal. It is remarkable what they accomplish, given these handicaps. But they may be as far from the physical limits of thought as our eyes are from the incredibly powerful Webb Space Telescope.\n3  Once machines are better than us at designing even smarter machines, progress towards these limits could accelerate. What would this mean for us? Could we ensure a safe and worthwhile coexistence with such machines? On the plus side, AI is already useful and profitable for many things, and super AI might be expected to be super useful, and super profitable. But the more powerful AI becomes, the more important it will be to specify its goals with great care. Folklore is full of tales of people who ask for the wrong thing, with disastrous consequences – King Midas, for example, might have wished that everything he touched turned to gold, but didn't really intend this to apply to his breakfast.\n4  So we need to create powerful AI machines that are 'human-friendly' – that have goals reliably aligned with our own values. One thing that makes this task difficult is that we are far from reliably human-friendly ourselves. We do many terrible things to each other and to many other creatures with whom we share the planet. If superintelligent machines don't do a lot better than us, we'll be in deep trouble. We'll have powerful new intelligence amplifying the dark sides of our own fallible natures.\n5  For safety's sake, then, we want the machines to be ethically as well as cognitively superhuman. We want them to aim for the moral high ground, not for the troughs in which many of us spend some of our time. Luckily they'll be smart enough for the job. If there are routes to the moral high ground, they'll be better than us at finding them, and steering us in the right direction.\n6  However, there are two big problems with this utopian vision. One is how we get the machines started on the journey, the other is what it would mean to reach this destination. The 'getting started' problem is that we need to tell the machines what they're looking for with sufficient clarity that we can be confident they will find it – whatever 'it' actually turns out to be. This won't be easy, given that we are tribal creatures and conflicted about the ideals ourselves. We often ignore the suffering of strangers, and even contribute to it, at least indirectly. How then, do we point machines in the direction of something better?\n7  As for the 'destination' problem, we might, by putting ourselves in the hands of these moral guides and gatekeepers, be sacrificing our own autonomy – an important part of what makes us human. Machines who are better than us at sticking to the moral high ground may be expected to discourage some of the lapses we presently take for granted. We might lose our freedom to discriminate in favour of our own communities, for example.\n8  Loss of freedom to behave badly isn't always a bad thing, of course: denying ourselves the freedom to put children to work in factories, or to smoke in restaurants are signs of progress. But are we ready for ethical silicon police limiting our options? They might be so good at doing it that we won't notice them; but few of us are likely to welcome such a future.\n9  These issues might seem far-fetched, but they are to some extent already here. AI already has some input into how resources are used in our National Health Service (NHS) here in the UK, for example. If it was given a greater role, it might do so much more efficiently than humans can manage, and act in the interests of taxpayers and those who use the health system. However, we'd be depriving some humans (e.g. senior doctors) of the control they presently enjoy. Since we'd want to ensure that people are treated equally and that policies are fair, the goals of AI would need to be specified correctly.\n10  We have a new powerful technology to deal with – itself, literally, a new way of thinking. For our own safety, we need to point these new thinkers in the right direction, and get them to act well for us. It is not yet clear whether this is possible, but if it is, it will require a cooperative spirit, and a willingness to set aside self-interest.\n11  Both general intelligence and moral reasoning are often thought to be uniquely human capacities. But safety seems to require that we think of them as a package: if we are to give general intelligence to machines, we'll need to give them moral authority, too. And where exactly would that leave human beings? All the more reason to think about the destination now, and to be careful about what we wish for."
+   },
+   "questions": [
+    {
+     "id": "G1D36RP11",
+     "prompt_en": "Câu 14. What point does the writer make about AI in the first paragraph?",
+     "options": [
+      {
+       "id": "1",
+       "text": "It is difficult to predict how quickly AI will progress."
+      },
+      {
+       "id": "2",
+       "text": "Much can be learned about the use of AI in chess machines."
+      },
+      {
+       "id": "3",
+       "text": "The future is unlikely to see limitations on the capabilities of AI."
+      },
+      {
+       "id": "4",
+       "text": "Experts disagree on which specialised tasks AI will be able to perform."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chuỗi đoạn 1: AI làm được những kỳ công → hiện mới là AI hẹp, làm việc chuyên biệt → nhiều chuyên gia tin giới hạn này rất tạm thời (`this restriction is very temporary`) → giữa thế kỷ có thể có AI làm được mọi việc như người. Giới hạn sẽ không kéo dài: C (`limitations` = `restriction`). A sai: người viết không bàn chuyện khó đoán; chính đoạn này đưa ra một mốc (`by mid-century`). B sai: cờ vua chỉ là một ví dụ. D sai: bài nói `many experts believe`, không nói các chuyên gia bất đồng.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP12",
+     "prompt_en": "Câu 15. What is the writer doing in the second paragraph?",
+     "options": [
+      {
+       "id": "1",
+       "text": "explaining why machines will be able to outperform humans"
+      },
+      {
+       "id": "2",
+       "text": "describing the characteristics that humans and machines share"
+      },
+      {
+       "id": "3",
+       "text": "giving information about the development of machine intelligence"
+      },
+      {
+       "id": "4",
+       "text": "indicating which aspects of humans are the most advanced"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Chuỗi đoạn 2: máy sẽ không bị những giới hạn vật lý của trí óc người → não chạy chậm, chỉ tốn điện bằng một bóng đèn, kích thước bị giới hạn → còn rất xa giới hạn của tư duy. Người viết đang giải thích vì sao máy sẽ vượt người: A. B sai: đoạn nói điểm khác, không nói điểm chung. C sai: đoạn không kể quá trình phát triển của máy. D sai: đoạn nói giới hạn của con người, không chọn ra mặt nào tiến bộ nhất.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP13",
+     "prompt_en": "Câu 16. Why does the writer mention the story of King Midas?",
+     "options": [
+      {
+       "id": "1",
+       "text": "to compare different visions of progress"
+      },
+      {
+       "id": "2",
+       "text": "to illustrate that poorly defined objectives can go wrong"
+      },
+      {
+       "id": "3",
+       "text": "to emphasise the need for cooperation"
+      },
+      {
+       "id": "4",
+       "text": "to point out the financial advantages of a course of action"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Câu ngay trước câu chuyện: AI càng mạnh, càng phải xác định mục tiêu của nó thật cẩn thận (`specify its goals with great care`). Vua Midas ước mọi thứ chạm vào hóa vàng, nhưng không định áp dụng cho bữa sáng: một mục tiêu nói không rõ dẫn tới hậu quả tai hại. Câu chuyện minh họa cho ý đó: B. Câu hỏi dạng «vì sao người viết nhắc tới» luôn hỏi: ví dụ này minh họa cho câu nào đứng ngay trước nó? D hấp dẫn vì có chữ vàng và chữ `profitable` ở câu trước, nhưng câu chuyện nói về một điều ước sai.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP14",
+     "prompt_en": "Câu 17. What challenge does the writer refer to in the fourth paragraph?",
+     "options": [
+      {
+       "id": "1",
+       "text": "encouraging humans to behave in a more principled way"
+      },
+      {
+       "id": "2",
+       "text": "deciding which values we want AI to share with us"
+      },
+      {
+       "id": "3",
+       "text": "creating a better world for all creatures on the planet"
+      },
+      {
+       "id": "4",
+       "text": "ensuring AI is more human-friendly than we are ourselves"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "Chuỗi đoạn 4: cần AI thân thiện với con người → khó, vì chính con người còn xa mới thân thiện → nếu máy không làm tốt hơn hẳn chúng ta, ta sẽ gặp rắc rối lớn (`If superintelligent machines don't do a lot better than us`). Thách thức là làm cho AI tốt hơn chính con người: D. A sai: đoạn không bàn chuyện dạy con người cư xử tốt hơn. B là vấn đề của đoạn 6. C dùng lại chữ `creatures` và `the planet` của bài, nhưng ghép thành một ý bài không có.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP15",
+     "prompt_en": "Câu 18. What does the writer suggest about the future of AI in the fifth paragraph?",
+     "options": [
+      {
+       "id": "1",
+       "text": "The safety of machines will become a key issue."
+      },
+      {
+       "id": "2",
+       "text": "It is hard to know what impact machines will have on the world."
+      },
+      {
+       "id": "3",
+       "text": "Machines will be superior to humans in certain respects."
+      },
+      {
+       "id": "4",
+       "text": "Many humans will oppose machines having a wider role."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chuỗi đoạn 5: vì an toàn, muốn máy vượt người cả về đạo đức lẫn trí tuệ → máy sẽ đủ thông minh → máy sẽ tìm đường tới lẽ phải giỏi hơn chúng ta (`they'll be better than us at finding them`). Máy hơn người ở một số mặt: C. A sai: `for safety's sake` là an toàn của con người, không phải của máy. B sai: người viết nói rất chắc (`Luckily they'll be smart enough`). D là ý của đoạn 8.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP16",
+     "prompt_en": "Câu 19. Which of the following best summarises the writer's argument in the sixth paragraph?",
+     "options": [
+      {
+       "id": "1",
+       "text": "More intelligent machines will result in greater abuses of power."
+      },
+      {
+       "id": "2",
+       "text": "Machine learning will share very few features with human learning."
+      },
+      {
+       "id": "3",
+       "text": "There are a limited number of people with the knowledge to program machines."
+      },
+      {
+       "id": "4",
+       "text": "Human shortcomings will make creating the machines we need more difficult."
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "Chuỗi đoạn 6: hai vấn đề → vấn đề khởi đầu: phải nói rõ cho máy biết cần tìm gì → khó, vì con người chia bè phái, mâu thuẫn về lý tưởng, thờ ơ trước nỗi khổ của người lạ (`This won't be easy, given that we are tribal creatures…`). Điểm yếu của con người làm việc tạo ra cỗ máy cần có khó hơn: D. Câu hỏi tóm tắt lập luận cần một ý bao cả đoạn; A, B, C không có trong đoạn.",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "G1D36RP2",
+   "skill": "reading",
+   "type": "read_passage",
+   "title_vi": "Đọc chậm · Câu 20–23 · Yes, No, Not Given",
+   "instruction_vi": "Câu nhận định có khớp với ý của người viết không? YES: khớp; NO: trái với ý người viết; NOT GIVEN: không biết người viết nghĩ gì. Chia câu thành cụm, đối chiếu từng cụm: NO phải có ý ngược trong bài, NOT GIVEN là có một cụm bài không nói tới.",
+   "stimulus": {
+    "kind": "passage",
+    "text": "Living with artificial intelligence\nPowerful artificial intelligence (AI) needs to be reliably aligned with human values, but does this mean AI will eventually have to police those values?\n1  This has been the decade of AI, with one astonishing feat after another. A chess-playing AI that can defeat not only all human chess players, but also all previous human-programmed chess machines, after learning the game in just four hours? That's yesterday's news, what's next? True, these prodigious accomplishments are all in so-called narrow AI, where machines perform highly specialised tasks. But many experts believe this restriction is very temporary. By mid-century, we may have artificial general intelligence (AGI) – machines that can achieve human-level performance on the full range of tasks that we ourselves can tackle.\n2  If so, there's little reason to think it will stop there. Machines will be free of many of the physical constraints on human intelligence. Our brains run at slow biochemical processing speeds on the power of a light bulb, and their size is restricted by the dimensions of the human birth canal. It is remarkable what they accomplish, given these handicaps. But they may be as far from the physical limits of thought as our eyes are from the incredibly powerful Webb Space Telescope.\n3  Once machines are better than us at designing even smarter machines, progress towards these limits could accelerate. What would this mean for us? Could we ensure a safe and worthwhile coexistence with such machines? On the plus side, AI is already useful and profitable for many things, and super AI might be expected to be super useful, and super profitable. But the more powerful AI becomes, the more important it will be to specify its goals with great care. Folklore is full of tales of people who ask for the wrong thing, with disastrous consequences – King Midas, for example, might have wished that everything he touched turned to gold, but didn't really intend this to apply to his breakfast.\n4  So we need to create powerful AI machines that are 'human-friendly' – that have goals reliably aligned with our own values. One thing that makes this task difficult is that we are far from reliably human-friendly ourselves. We do many terrible things to each other and to many other creatures with whom we share the planet. If superintelligent machines don't do a lot better than us, we'll be in deep trouble. We'll have powerful new intelligence amplifying the dark sides of our own fallible natures.\n5  For safety's sake, then, we want the machines to be ethically as well as cognitively superhuman. We want them to aim for the moral high ground, not for the troughs in which many of us spend some of our time. Luckily they'll be smart enough for the job. If there are routes to the moral high ground, they'll be better than us at finding them, and steering us in the right direction.\n6  However, there are two big problems with this utopian vision. One is how we get the machines started on the journey, the other is what it would mean to reach this destination. The 'getting started' problem is that we need to tell the machines what they're looking for with sufficient clarity that we can be confident they will find it – whatever 'it' actually turns out to be. This won't be easy, given that we are tribal creatures and conflicted about the ideals ourselves. We often ignore the suffering of strangers, and even contribute to it, at least indirectly. How then, do we point machines in the direction of something better?\n7  As for the 'destination' problem, we might, by putting ourselves in the hands of these moral guides and gatekeepers, be sacrificing our own autonomy – an important part of what makes us human. Machines who are better than us at sticking to the moral high ground may be expected to discourage some of the lapses we presently take for granted. We might lose our freedom to discriminate in favour of our own communities, for example.\n8  Loss of freedom to behave badly isn't always a bad thing, of course: denying ourselves the freedom to put children to work in factories, or to smoke in restaurants are signs of progress. But are we ready for ethical silicon police limiting our options? They might be so good at doing it that we won't notice them; but few of us are likely to welcome such a future.\n9  These issues might seem far-fetched, but they are to some extent already here. AI already has some input into how resources are used in our National Health Service (NHS) here in the UK, for example. If it was given a greater role, it might do so much more efficiently than humans can manage, and act in the interests of taxpayers and those who use the health system. However, we'd be depriving some humans (e.g. senior doctors) of the control they presently enjoy. Since we'd want to ensure that people are treated equally and that policies are fair, the goals of AI would need to be specified correctly.\n10  We have a new powerful technology to deal with – itself, literally, a new way of thinking. For our own safety, we need to point these new thinkers in the right direction, and get them to act well for us. It is not yet clear whether this is possible, but if it is, it will require a cooperative spirit, and a willingness to set aside self-interest.\n11  Both general intelligence and moral reasoning are often thought to be uniquely human capacities. But safety seems to require that we think of them as a package: if we are to give general intelligence to machines, we'll need to give them moral authority, too. And where exactly would that leave human beings? All the more reason to think about the destination now, and to be careful about what we wish for."
+   },
+   "questions": [
+    {
+     "id": "G1D36RP21",
+     "prompt_en": "Câu 20. Machines with the ability to make moral decisions may prevent us from promoting the interests of our communities.",
+     "options": [
+      {
+       "id": "1",
+       "text": "YES"
+      },
+      {
+       "id": "2",
+       "text": "NO"
+      },
+      {
+       "id": "3",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Chia cụm: (1) máy biết quyết định theo đạo đức → `Machines who are better than us at sticking to the moral high ground`; (2) có thể ngăn chúng ta → `may be expected to discourage`, `We might lose our freedom`; (3) ưu tiên lợi ích cộng đồng mình → `to discriminate in favour of our own communities`. Ba cụm đều khớp ở đoạn 7: YES.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP22",
+     "prompt_en": "Câu 21. Silicon police would need to exist in large numbers in order to be effective.",
+     "options": [
+      {
+       "id": "1",
+       "text": "YES"
+      },
+      {
+       "id": "2",
+       "text": "NO"
+      },
+      {
+       "id": "3",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chia cụm: (1) cảnh sát silicon → có ở đoạn 8 (`ethical silicon police`); (2) cần số lượng lớn → bài không nói gì về số lượng; (3) để có hiệu quả → bài chỉ nói chúng có thể giỏi đến mức ta không nhận ra. Thiếu một cụm, không có ý ngược: NOT GIVEN. Đây là bẫy quen thuộc: giữ đúng một cụm từ của bài rồi ghép thêm một ý bài không có.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP23",
+     "prompt_en": "Câu 22. Many people are comfortable with the prospect of their independence being restricted by machines.",
+     "options": [
+      {
+       "id": "1",
+       "text": "YES"
+      },
+      {
+       "id": "2",
+       "text": "NO"
+      },
+      {
+       "id": "3",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Chia cụm: (1) nhiều người thấy thoải mái → đoạn 8: `few of us are likely to welcome such a future`, rất ít người đón nhận; (2) sự độc lập bị máy hạn chế → `ethical silicon police limiting our options`. Cụm (1) nói ngược với bài: NO.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP24",
+     "prompt_en": "Câu 23. If we want to ensure that machines act in our best interests, we all need to work together.",
+     "options": [
+      {
+       "id": "1",
+       "text": "YES"
+      },
+      {
+       "id": "2",
+       "text": "NO"
+      },
+      {
+       "id": "3",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Chia cụm: (1) muốn máy hành động vì lợi ích của ta → đoạn 10: `get them to act well for us`; (2) tất cả cần hợp tác → `it will require a cooperative spirit`. Cả hai cụm khớp: YES. `cooperative spirit` = `work together`.",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "G1D36RP3",
+   "skill": "reading",
+   "type": "read_passage",
+   "title_vi": "Đọc chậm · Câu 24–26 · hoàn thành tóm tắt",
+   "instruction_vi": "Tóm tắt Using AI in the UK health system có ba chỗ trống, chọn cụm đúng trong danh sách A–F (mỗi câu cho năm cụm). Trước khi đọc danh sách, nhìn chữ quanh chỗ trống: cần danh từ số nhiều, danh từ chỉ người, hay danh từ không đếm được?",
+   "stimulus": {
+    "kind": "passage",
+    "text": "Living with artificial intelligence\nPowerful artificial intelligence (AI) needs to be reliably aligned with human values, but does this mean AI will eventually have to police those values?\n1  This has been the decade of AI, with one astonishing feat after another. A chess-playing AI that can defeat not only all human chess players, but also all previous human-programmed chess machines, after learning the game in just four hours? That's yesterday's news, what's next? True, these prodigious accomplishments are all in so-called narrow AI, where machines perform highly specialised tasks. But many experts believe this restriction is very temporary. By mid-century, we may have artificial general intelligence (AGI) – machines that can achieve human-level performance on the full range of tasks that we ourselves can tackle.\n2  If so, there's little reason to think it will stop there. Machines will be free of many of the physical constraints on human intelligence. Our brains run at slow biochemical processing speeds on the power of a light bulb, and their size is restricted by the dimensions of the human birth canal. It is remarkable what they accomplish, given these handicaps. But they may be as far from the physical limits of thought as our eyes are from the incredibly powerful Webb Space Telescope.\n3  Once machines are better than us at designing even smarter machines, progress towards these limits could accelerate. What would this mean for us? Could we ensure a safe and worthwhile coexistence with such machines? On the plus side, AI is already useful and profitable for many things, and super AI might be expected to be super useful, and super profitable. But the more powerful AI becomes, the more important it will be to specify its goals with great care. Folklore is full of tales of people who ask for the wrong thing, with disastrous consequences – King Midas, for example, might have wished that everything he touched turned to gold, but didn't really intend this to apply to his breakfast.\n4  So we need to create powerful AI machines that are 'human-friendly' – that have goals reliably aligned with our own values. One thing that makes this task difficult is that we are far from reliably human-friendly ourselves. We do many terrible things to each other and to many other creatures with whom we share the planet. If superintelligent machines don't do a lot better than us, we'll be in deep trouble. We'll have powerful new intelligence amplifying the dark sides of our own fallible natures.\n5  For safety's sake, then, we want the machines to be ethically as well as cognitively superhuman. We want them to aim for the moral high ground, not for the troughs in which many of us spend some of our time. Luckily they'll be smart enough for the job. If there are routes to the moral high ground, they'll be better than us at finding them, and steering us in the right direction.\n6  However, there are two big problems with this utopian vision. One is how we get the machines started on the journey, the other is what it would mean to reach this destination. The 'getting started' problem is that we need to tell the machines what they're looking for with sufficient clarity that we can be confident they will find it – whatever 'it' actually turns out to be. This won't be easy, given that we are tribal creatures and conflicted about the ideals ourselves. We often ignore the suffering of strangers, and even contribute to it, at least indirectly. How then, do we point machines in the direction of something better?\n7  As for the 'destination' problem, we might, by putting ourselves in the hands of these moral guides and gatekeepers, be sacrificing our own autonomy – an important part of what makes us human. Machines who are better than us at sticking to the moral high ground may be expected to discourage some of the lapses we presently take for granted. We might lose our freedom to discriminate in favour of our own communities, for example.\n8  Loss of freedom to behave badly isn't always a bad thing, of course: denying ourselves the freedom to put children to work in factories, or to smoke in restaurants are signs of progress. But are we ready for ethical silicon police limiting our options? They might be so good at doing it that we won't notice them; but few of us are likely to welcome such a future.\n9  These issues might seem far-fetched, but they are to some extent already here. AI already has some input into how resources are used in our National Health Service (NHS) here in the UK, for example. If it was given a greater role, it might do so much more efficiently than humans can manage, and act in the interests of taxpayers and those who use the health system. However, we'd be depriving some humans (e.g. senior doctors) of the control they presently enjoy. Since we'd want to ensure that people are treated equally and that policies are fair, the goals of AI would need to be specified correctly.\n10  We have a new powerful technology to deal with – itself, literally, a new way of thinking. For our own safety, we need to point these new thinkers in the right direction, and get them to act well for us. It is not yet clear whether this is possible, but if it is, it will require a cooperative spirit, and a willingness to set aside self-interest.\n11  Both general intelligence and moral reasoning are often thought to be uniquely human capacities. But safety seems to require that we think of them as a package: if we are to give general intelligence to machines, we'll need to give them moral authority, too. And where exactly would that leave human beings? All the more reason to think about the destination now, and to be careful about what we wish for."
+   },
+   "questions": [
+    {
+     "id": "G1D36RP31",
+     "prompt_en": "Câu 24. Using AI in the UK health system: AI currently has a limited role in the way ( ) are allocated in the health service.",
+     "options": [
+      {
+       "id": "1",
+       "text": "A. medical practitioners"
+      },
+      {
+       "id": "2",
+       "text": "B. specialised tasks"
+      },
+      {
+       "id": "3",
+       "text": "C. available resources"
+      },
+      {
+       "id": "4",
+       "text": "D. reduced illness"
+      },
+      {
+       "id": "5",
+       "text": "F. technology experts"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Trước chỗ trống: `the way … are allocated`, cần một danh từ số nhiều, là thứ được phân bổ. Đoạn 9: `AI already has some input into how resources are used`: `some input` = `a limited role`, `how … are used` = `the way … are allocated`. Đáp án: C. available resources.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP32",
+     "prompt_en": "Câu 25. However, such a change would result, for example, in certain ( ) not having their current level of …",
+     "options": [
+      {
+       "id": "1",
+       "text": "A. medical practitioners"
+      },
+      {
+       "id": "2",
+       "text": "B. specialised tasks"
+      },
+      {
+       "id": "3",
+       "text": "C. available resources"
+      },
+      {
+       "id": "4",
+       "text": "E. professional authority"
+      },
+      {
+       "id": "5",
+       "text": "F. technology experts"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Sau `certain` cần một danh từ số nhiều chỉ người (họ `not having their current level of …`). Hai cụm chỉ người: medical practitioners và technology experts. Đoạn 9: `depriving some humans (e.g. senior doctors) of the control they presently enjoy`: bác sĩ là người làm nghề y. Đáp án: A. medical practitioners.",
+     "tags": []
+    },
+    {
+     "id": "G1D36RP33",
+     "prompt_en": "Câu 26. … not having their current level of ( ). It is therefore important that AI goals are appropriate so that discriminatory practices could be avoided.",
+     "options": [
+      {
+       "id": "1",
+       "text": "A. medical practitioners"
+      },
+      {
+       "id": "2",
+       "text": "B. specialised tasks"
+      },
+      {
+       "id": "3",
+       "text": "C. available resources"
+      },
+      {
+       "id": "4",
+       "text": "D. reduced illness"
+      },
+      {
+       "id": "5",
+       "text": "E. professional authority"
+      }
+     ],
+     "answer": "5",
+     "explanation_vi": "Sau `level of` cần một danh từ không đếm được, là thứ bác sĩ sẽ mất bớt. Đoạn 9: `the control they presently enjoy`: quyền kiểm soát mà họ đang có = quyền hạn của người làm nghề. Đáp án: E. professional authority.",
+     "tags": []
+    }
+   ]
+  },
+  {
    "id": "G1D8RP1",
    "skill": "reading",
    "type": "read_passage",
