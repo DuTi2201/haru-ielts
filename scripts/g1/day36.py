@@ -118,8 +118,9 @@ MC_QS = [
           "to emphasise the need for cooperation", "to point out the financial advantages of a course of action"],
          "Câu ngay trước câu chuyện: AI càng mạnh, càng phải xác định mục tiêu của nó thật cẩn thận (`specify its goals with great care`). "
          "Vua Midas ước mọi thứ chạm vào hóa vàng, nhưng không định áp dụng cho bữa sáng: một mục tiêu nói không rõ dẫn tới hậu quả "
-         "tai hại. Câu chuyện minh họa cho ý đó: B. Câu hỏi dạng «vì sao người viết nhắc tới» luôn hỏi: ví dụ này minh họa cho câu nào "
-         "đứng ngay trước nó? D hấp dẫn vì có chữ vàng và chữ `profitable` ở câu trước, nhưng câu chuyện nói về một điều ước sai."),
+         "tai hại. Câu chuyện minh họa cho ý đó: B. Câu hỏi dạng «vì sao người viết nhắc tới» thường hỏi: ví dụ này minh họa cho ý nào "
+         "ngay trước hoặc ngay sau nó? Ở đây là vế `Folklore is full of tales of people who ask for the wrong thing` và câu về việc nêu rõ "
+         "mục tiêu. C (hợp tác) là ý của đoạn 10. D hấp dẫn vì có chữ vàng và chữ `profitable` ở câu trước, nhưng câu chuyện nói về một điều ước sai."),
     abcd("Câu 17. What challenge does the writer refer to in the fourth paragraph?", "D",
          ["encouraging humans to behave in a more principled way", "deciding which values we want AI to share with us",
           "creating a better world for all creatures on the planet", "ensuring AI is more human-friendly than we are ourselves"],
@@ -165,10 +166,11 @@ SUM_QS = [
     pick("Câu 25. However, such a change would result, for example, in certain ( ) not having their current level of …", "A", "D",
          "Sau `certain` cần một danh từ số nhiều chỉ người (họ `not having their current level of …`). Hai cụm chỉ người: medical practitioners "
          "và technology experts. Đoạn 9: `depriving some humans (e.g. senior doctors) of the control they presently enjoy`: bác sĩ là "
-         "người làm nghề y. Đáp án: A. medical practitioners."),
+         "người làm nghề y. Đáp án: A. medical practitioners. F sai: bài không nói chuyên gia công nghệ mất gì."),
     pick("Câu 26. … not having their current level of ( ). It is therefore important that AI goals are appropriate so that discriminatory practices could be avoided.", "E", "F",
-         "Sau `level of` cần một danh từ không đếm được, là thứ bác sĩ sẽ mất bớt. Đoạn 9: `the control they presently enjoy`: quyền kiểm "
-         "soát mà họ đang có = quyền hạn của người làm nghề. Đáp án: E. professional authority."),
+         "Sau `level of` thường là một danh từ chỉ mức độ của thứ họ đang có; ngữ pháp chưa loại hết, vì danh từ số nhiều cũng đứng "
+         "được sau `level of`. Đoạn 9: `the control they presently enjoy`: quyền kiểm soát mà họ đang có = quyền hạn của người làm nghề. "
+         "Đáp án: E. professional authority. C sai: bài nói bác sĩ mất quyền kiểm soát, không nói mất nguồn lực."),
 ]
 
 SECTIONS: list[tuple] = []
@@ -178,9 +180,9 @@ DAY = {
     "title_vi": "Đọc: Living with artificial intelligence",
     "goal": "Đọc hiểu trọn bài Living with artificial intelligence trước khi làm câu hỏi: tóm tắt từng đoạn để có bản đồ của bài, rồi trả lời 13 câu hỏi bằng việc hiểu bài: chọn đáp án theo ý của từng đoạn, kiểm Yes, No, Not Given theo từng cụm, điền tóm tắt bằng cách nhìn loại từ quanh chỗ trống.",
     "can": ["Tóm tắt mỗi đoạn thành một chuỗi từ khóa, rồi dùng bản đồ đó để tìm ngay đoạn chứa đáp án.",
-            "Trả lời câu hỏi «vì sao người viết nhắc tới…» bằng câu đứng ngay trước ví dụ.",
+            "Trả lời câu hỏi «vì sao người viết nhắc tới…» bằng ý mà ví dụ minh họa (thường ở câu ngay trước hoặc ngay sau).",
             "Kiểm câu Yes, No, Not Given theo từng cụm: No phải có ý ngược, Not Given là thiếu một cụm.",
-            "Điền tóm tắt bằng danh sách cụm: đọc chữ quanh chỗ trống để biết cần danh từ số nhiều, danh từ chỉ người hay danh từ không đếm được."],
+            "Điền tóm tắt bằng danh sách cụm: đọc chữ quanh chỗ trống để biết cần danh từ số nhiều hay danh từ chỉ người; chỗ nào ngữ pháp chưa loại hết thì chọn bằng ý."],
     "ielts": "Bài đọc khoảng 900 từ, kiểu nghị luận, với ba dạng câu hỏi: trắc nghiệm theo từng đoạn, Yes / No / Not Given theo ý người viết, điền tóm tắt bằng danh sách cụm. Cả ba đều cần hiểu ý chính của từng đoạn.",
     "source": C18 + ", Reading Passage 2; từ vựng chọn từ bài đọc theo phương pháp của khóa học",
     "family": "Việc làm và công nghệ: sống cùng trí tuệ nhân tạo",
@@ -203,7 +205,7 @@ DAY = {
             ("tackle", "V", "giải quyết, xử lý (một việc khó)", "We need new ideas to tackle unemployment.", "Chúng ta cần ý tưởng mới để giải quyết nạn thất nghiệp."),
             ("coexistence", "N", "sự cùng tồn tại, chung sống", "Peaceful coexistence is possible.", "Chung sống hòa bình là điều có thể."),
             ("specify", "V", "nêu rõ, xác định cụ thể", "Please specify the date of your arrival.", "Vui lòng nêu rõ ngày bạn đến."),
-            ("align", "V", "làm cho khớp, cùng hướng (be aligned with)", "Our goals are aligned with the company's values.", "Mục tiêu của chúng tôi khớp với giá trị của công ty."),
+            ("align", "V", "làm cho khớp, cùng hướng (be aligned with)", "Our goals are aligned with the company's values.", "Mục tiêu của chúng tôi phù hợp với các giá trị của công ty."),
             ("amplify", "V", "khuếch đại, làm tăng thêm", "Social media can amplify bad news.", "Mạng xã hội có thể khuếch đại tin xấu."),
             ("steer", "V", "lái, dẫn dắt (theo một hướng)", "A good teacher steers students in the right direction.", "Một giáo viên giỏi dẫn dắt học sinh đi đúng hướng."),
         ]),
@@ -212,15 +214,15 @@ DAY = {
             ("sacrifice", "V", "hy sinh, đánh đổi", "She sacrificed her free time to finish the project.", "Cô ấy hy sinh thời gian rảnh để hoàn thành dự án."),
             ("take for granted", "X", "coi là đương nhiên", "We often take clean water for granted.", "Chúng ta thường coi nước sạch là điều đương nhiên."),
             ("far-fetched", "A", "khó tin, xa vời", "The idea sounded far-fetched at first.", "Lúc đầu ý tưởng đó nghe có vẻ xa vời."),
-            ("input", "N", "sự đóng góp (ý kiến, công sức)", "Thank you for your input at the meeting.", "Cảm ơn bạn đã đóng góp ý kiến trong cuộc họp."),
-            ("deprive", "V", "tước đi, lấy mất (deprive somebody of something)", "Long working hours deprive people of sleep.", "Làm việc nhiều giờ lấy mất giấc ngủ của con người."),
-            ("set aside", "X", "gạt sang một bên; dành riêng ra", "Let's set aside our differences and work together.", "Hãy gạt sang một bên những khác biệt và cùng làm việc."),
+            ("input", "N", "sự đóng góp, phần tham gia (ý kiến, công sức)", "Thank you for your input at the meeting.", "Cảm ơn bạn đã đóng góp ý kiến trong cuộc họp."),
+            ("deprive", "V", "tước đi, lấy mất (deprive somebody of something)", "Long working hours deprive people of sleep.", "Làm việc quá nhiều giờ khiến người ta thiếu ngủ."),
+            ("set aside", "X", "gạt sang một bên; dành riêng ra", "Let's set aside our differences and work together.", "Hãy gác lại những bất đồng và cùng nhau làm việc."),
             ("self-interest", "N", "lợi ích riêng", "He acted out of self-interest.", "Anh ấy hành động vì lợi ích riêng."),
         ]),
     ],
     "passages": [
         {"id": "P1", "title": "Câu 14–19 · chọn đáp án",
-         "instr": ("Chọn đáp án đúng. Mỗi câu hỏi gọi tên một đoạn (đoạn được đánh số 1–11): mở chuỗi từ khóa của đoạn đó, nói ý chính, "
+         "instr": ("Chọn đáp án đúng. Năm trong sáu câu gọi tên một đoạn (đoạn được đánh số 1–11), câu còn lại hỏi về một ví dụ: mở chuỗi từ khóa của đoạn đó, nói ý chính, "
                    "rồi mới đọc các phương án. Loại phương án nói ý của một đoạn khác, hoặc ghép chữ của bài thành một ý bài không có."),
          "text": TEXT, "qs": MC_QS},
         {"id": "P2", "title": "Câu 20–23 · Yes, No, Not Given",
@@ -235,9 +237,9 @@ DAY = {
     "my": [
         {"vi": "Đọc lại đoạn 3 đến 6. Với mỗi đoạn, viết một chuỗi từ khóa nối bằng mũi tên: bỏ ví dụ và chi tiết, chỉ giữ ý chính.",
          "en": "Write one keyword chain for each of paragraphs 3, 4, 5 and 6, using arrows.",
-         "model": "3: machines design machines -> progress faster -> goals need great care (Midas). 4: need human-friendly AI -> we are not -> machines must do better. 5: machines more ethical -> smart enough -> lead us. 6: two problems -> getting started: say clearly what to find -> hard, we disagree."},
+         "model": "3: machines design machines -> progress faster -> goals need great care. 4: need human-friendly AI -> we are not -> machines must do better. 5: machines more ethical -> smart enough -> lead us. 6: two problems -> getting started: say clearly what to find -> hard, we disagree."},
         {"vi": "Viết chuỗi từ khóa cho đoạn 7 đến 11, rồi một câu trả lời câu hỏi của phụ đề (không quá 25 từ).",
          "en": "Write keyword chains for paragraphs 7 to 11, then one sentence that answers the question in the subtitle.",
-         "model": "7: destination -> lose autonomy. 8: losing bad freedoms can be good -> but few want AI police. 9: already in UK health -> efficient but doctors lose control. 10: need cooperation. 11: intelligence + morals together -> careful. Answer: Probably yes; if machines get general intelligence, they will need moral authority, so we must choose their goals carefully."},
+         "model": "7: destination -> lose autonomy. 8: losing bad freedoms can be good -> but few want AI police. 9: already used in health service -> efficient but doctors lose control. 10: need cooperation. 11: intelligence + morals together -> careful. Answer: Probably yes; if machines get general intelligence, they will need moral authority, so we must choose their goals carefully."},
     ],
 }

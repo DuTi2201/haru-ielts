@@ -51,7 +51,7 @@ NOTES = {
     "take for granted": "take something for granted: coi một điều là đương nhiên, không còn để ý tới nó.",
     "far-fetched": "Nghe khó tin, xa vời. Chỉ cần nhận ra khi đọc.",
     "input": "have input into something: có đóng góp vào. Trong máy tính: dữ liệu đầu vào.",
-    "deprive": "deprive somebody of something: lấy mất của ai một thứ họ cần. Danh từ: deprivation.",
+    "deprive": "deprive somebody of something: lấy đi của ai một thứ họ đang có hoặc cần. Danh từ: deprivation.",
     "set aside": "Hai nghĩa: gạt sang một bên (set aside differences); dành riêng ra (set aside some money).",
     "self-interest": "Lợi ích của riêng mình: act out of self-interest.",
 }
@@ -114,7 +114,7 @@ READ_1 = [
         {"say": "Bài nghị luận thường như vậy: phụ đề đặt câu hỏi, cả bài trả lời. Khi đọc, hãy tìm câu trả lời của người viết. Đánh dấu cả những chỗ người viết lo ngại.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "para_filter", "eyebrow": "Đoạn 1 · đoạn thứ nhất", "title": "Thập kỷ của AI",
-     "data": {"segs": segs(MARK["1"]), "chain": ["AI feats", "now narrow AI", "limit temporary", "general AI by 2050?"],
+     "data": {"segs": segs(MARK["1"]), "chain": ["AI feats", "now narrow AI", "limit temporary", "general AI by mid-century?"],
               "main": "AI hiện chỉ giỏi việc chuyên biệt, nhưng giới hạn đó có thể sớm mất đi.",
               "value": "Mở đầu: AI đang đi tới đâu."}, "lines": [
         {"say": "Đoạn thứ nhất. Tô vàng từ khóa: thập kỷ của trí tuệ nhân tạo, hết kỳ công này đến kỳ công khác, hiện mới là trí tuệ nhân tạo hẹp, làm những việc rất chuyên biệt.", "show": "keep"},
@@ -130,21 +130,21 @@ READ_1 = [
               "main": "Máy sẽ vượt người vì không bị giới hạn vật lý như bộ não.",
               "value": "Giải thích vì sao máy sẽ còn tiến xa hơn."}, "lines": [
         {"say": "Đoạn thứ hai. Tô vàng: sẽ không dừng ở đó, máy không bị nhiều giới hạn vật lý của trí óc người.", "show": "keep"},
-        {"say": "Phần bị gạch là chi tiết về bộ não: chạy chậm, tốn điện bằng một bóng đèn, kích thước có hạn. Người viết tự gom chúng lại bằng một cụm chỉ ngược: những bất lợi này.", "show": "drop"},
-        {"say": "Câu cuối là một phép so sánh: bộ não còn xa giới hạn của tư duy như mắt người so với một kính viễn vọng cực mạnh. Không cần biết kính đó là gì, chỉ cần hiểu: còn rất, rất xa.", "show": "sum"},
+        {"say": "Phần bị gạch là chi tiết về bộ não: chạy chậm, tốn điện bằng một bóng đèn, kích thước có hạn. Người viết tự gom chúng lại bằng một cụm nhắc lại ý vừa nói: những bất lợi này.", "show": "drop"},
+        {"say": "Câu cuối là một phép so sánh: bộ não có thể còn xa giới hạn của tư duy như mắt người so với một kính viễn vọng cực mạnh. Không cần biết kính đó là gì, chỉ cần hiểu: còn rất, rất xa.", "show": "sum"},
         {"say": "Ý chính: máy sẽ vượt người, vì không bị giới hạn vật lý như bộ não.", "show": "main"},
         {"say": "Giá trị: đoạn này giải thích vì sao máy sẽ còn tiến xa hơn.", "show": "value"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Ví dụ trong bài", "title": "Ví dụ này minh họa cho câu nào?",
-     "data": {"cols": ["Phần", "Trong bài", "Ý"], "rows": ILLUSTRATE, "rule": "Gặp câu hỏi «vì sao người viết nhắc tới…», đọc câu đứng ngay trước ví dụ: ví dụ minh họa cho câu đó."}, "lines": [
+     "data": {"cols": ["Phần", "Trong bài", "Ý"], "rows": ILLUSTRATE, "rule": "Gặp câu hỏi «vì sao người viết nhắc tới…», đọc câu đứng ngay trước ví dụ, rồi câu ngay sau: ví dụ thường minh họa cho một trong hai."}, "lines": [
         {"say": "Đoạn thứ ba có một câu chuyện cổ. Trước khi đọc câu chuyện, đọc câu đứng ngay trước nó: trí tuệ nhân tạo càng mạnh, càng phải nêu rõ mục tiêu của nó thật cẩn thận.", "show": "x1"},
-        {"say": "Rồi mới đến câu chuyện: một ông vua ước mọi thứ ông chạm vào đều hóa vàng. Ông quên mất bữa sáng của mình.", "show": "x2"},
-        {"say": "Câu hỏi dạng vì sao người viết nhắc tới một ví dụ luôn có cùng một câu trả lời: để minh họa cho ý đứng ngay trước nó.", "show": "x3"},
-        {"say": "Gặp câu hỏi vì sao người viết nhắc tới một điều gì, hãy đọc câu đứng ngay trước ví dụ. Ví dụ minh họa cho câu đó.", "show": "rule"},
+        {"say": "Rồi mới đến câu chuyện: một ông vua ước mọi thứ ông chạm vào đều hóa vàng. Nhưng ông không hề muốn điều ước đó áp dụng cả cho bữa sáng.", "show": "x2"},
+        {"say": "Câu hỏi dạng này hỏi ví dụ đó phục vụ ý nào. Thường đó là ý ngay trước ví dụ, đôi khi là ý ngay sau; đọc cả hai rồi chọn.", "show": "x3"},
+        {"say": "Gặp câu hỏi vì sao người viết nhắc tới một điều gì, hãy đọc câu đứng ngay trước ví dụ, rồi câu ngay sau. Ví dụ thường minh họa cho một trong hai câu đó.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Câu hỏi theo đoạn", "title": "Bốn bước với câu hỏi gọi tên đoạn",
      "data": {"cols": ["Bước", "Hỏi", "Làm gì"], "rows": MAP_WAY, "rule": "Ý chính của đoạn có trước, phương án đọc sau. Phương án nào nói ý của đoạn khác, hoặc ghép chữ của bài thành ý mới, thì loại."}, "lines": [
-        {"say": "Sáu câu hỏi đầu, mỗi câu gọi tên một đoạn. Bước một: mở chuỗi từ khóa của đúng đoạn đó.", "show": "m1"},
+        {"say": "Năm trong sáu câu đầu gọi tên một đoạn; câu còn lại hỏi về một ví dụ trong bài. Bước một: mở chuỗi từ khóa của đúng đoạn đó.", "show": "m1"},
         {"say": "Bước hai: tự nói ý chính của đoạn trước khi đọc các phương án. Đọc phương án trước thì dễ bị dắt mũi.", "show": "m2"},
         {"say": "Bước ba: loại phương án nói ý của một đoạn khác. Bản đồ của bài giúp bạn nhận ra ngay.", "show": "m3"},
         {"say": "Bước bốn: cẩn thận với phương án dùng đúng chữ của bài nhưng ghép thành một ý bài không có. Đó là bẫy hay gặp nhất.", "show": "m4"},
@@ -179,7 +179,7 @@ SITTING_1 = [
         {"say": "Thành tựu, việc khó đã làm được. Bài đọc gọi những gì trí tuệ nhân tạo làm được là những thành tựu phi thường."},
     ]},
     {"kind": "word", "headword": "restriction", "lines": [
-        {"say": "Sự giới hạn. trí tuệ nhân tạo hiện chỉ giỏi việc chuyên biệt; nhiều chuyên gia tin giới hạn này chỉ là tạm thời."},
+        {"say": "Sự giới hạn. Trí tuệ nhân tạo hiện chỉ giỏi việc chuyên biệt; nhiều chuyên gia tin giới hạn này chỉ là tạm thời."},
     ]},
     {"kind": "word", "headword": "tackle", "lines": [
         {"say": "Bắt tay giải quyết một việc khó. Từ này rất hợp với bài viết Task 2."},
@@ -190,7 +190,7 @@ SITTING_1 = [
     ]},
     {"kind": "word", "headword": "specify", "lines": [
         {"say": "Nêu rõ, xác định cụ thể. Đây là từ then chốt của bài: trí tuệ nhân tạo càng mạnh, càng phải nêu rõ mục tiêu của nó."},
-        {"en": "We must specify its goals with great care.", "vi": "Chúng ta phải nêu rõ mục tiêu của nó thật cẩn thận.", "gap": True},
+        {"en": "We must specify the machine's goals with great care.", "vi": "Chúng ta phải nêu rõ mục tiêu của nó thật cẩn thận.", "gap": True},
     ]},
     {"kind": "word", "headword": "align", "lines": [
         {"say": "Làm cho khớp, cùng hướng. Hay dùng ở bị động: mục tiêu của máy phải khớp với giá trị của con người."},
@@ -226,7 +226,7 @@ SITTING_2 = [
         {"say": "Quyền tự chủ, tự quyết. Người viết cho rằng đó là một phần quan trọng làm nên con người."},
     ]},
     {"kind": "word", "headword": "sacrifice", "lines": [
-        {"say": "Hy sinh, đánh đổi. Giao mình cho những người dẫn đường bằng máy, chúng ta có thể đánh đổi chính quyền tự chủ của mình."},
+        {"say": "Hy sinh, đánh đổi. Giao mình cho những cỗ máy dẫn đường về đạo đức, chúng ta có thể đánh đổi chính quyền tự chủ của mình."},
     ]},
     {"kind": "word", "headword": "take for granted", "lines": [
         {"say": "Coi một điều là đương nhiên, không còn để ý tới nó. Như nước sạch hay điện: chỉ khi mất đi ta mới nhận ra."},
@@ -236,11 +236,11 @@ SITTING_2 = [
         {"say": "Nghe khó tin, xa vời. Người viết thừa nhận những lo ngại này nghe có vẻ xa vời, nhưng chúng đã bắt đầu xảy ra. Từ này chỉ cần nhận ra."},
     ]},
     {"kind": "word", "headword": "input", "lines": [
-        {"say": "Sự đóng góp. trí tuệ nhân tạo đã có một phần đóng góp vào việc phân bổ nguồn lực của ngành chăm sóc sức khỏe ở Anh."},
+        {"say": "Sự đóng góp. Trí tuệ nhân tạo đã có một phần đóng góp vào việc phân bổ nguồn lực của hệ thống chăm sóc sức khỏe công của Anh."},
     ]},
     {"kind": "word", "headword": "deprive", "lines": [
         {"say": "Lấy mất của ai một thứ họ đang có hoặc cần. Cấu trúc đi kèm có giới từ of."},
-        {"en": "Long working hours deprive people of sleep.", "vi": "Làm việc nhiều giờ lấy mất giấc ngủ của con người.", "gap": True},
+        {"en": "Long working hours deprive people of sleep.", "vi": "Làm việc quá nhiều giờ khiến người ta thiếu ngủ.", "gap": True},
     ]},
     {"kind": "word", "headword": "set aside", "lines": [
         {"say": "Gạt sang một bên. Muốn máy hành động vì con người, ta cần tinh thần hợp tác và sẵn lòng gạt lợi ích riêng sang một bên."},
@@ -249,8 +249,8 @@ SITTING_2 = [
         {"say": "Lợi ích của riêng mình. Ngược với tinh thần hợp tác."},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Một họ từ", "title": "Biết một từ, đoán được từ cùng họ",
-     "data": {"cols": ["Từ đã học", "Cùng họ", "Nghĩa"], "rows": FAMILY, "rule": "Học từ thì học cả từ loại: biết một dạng, bạn nhận ra các dạng khác khi đọc."}, "lines": [
-        {"say": "Bốn từ của hôm nay có họ hàng. Làm được, thành thành tựu.", "show": "f1"},
+     "data": {"cols": ["Gốc", "Cùng họ", "Nghĩa"], "rows": FAMILY, "rule": "Học từ thì học cả từ loại: biết một dạng, bạn nhận ra các dạng khác khi đọc."}, "lines": [
+        {"say": "Bốn từ của hôm nay có họ hàng. Từ làm được ra thành tựu.", "show": "f1"},
         {"say": "Giới hạn, thành sự giới hạn.", "show": "f2"},
         {"say": "Tước đi, thành sự thiếu thốn: thiếu ngủ, thiếu thốn vật chất.", "show": "f3"},
         {"say": "Quyền tự chủ, thành tính từ: tự chủ, tự hành, như xe tự lái.", "show": "f4"},
@@ -269,20 +269,20 @@ SITTING_2 = [
 YNNG_RULE = [
     {"key": "y1", "head": "YES", "en": "every chunk matches", "vi": "Mọi cụm đều có trong bài, nói cùng ý."},
     {"key": "y2", "head": "NO", "en": "one chunk says the opposite", "vi": "Có ít nhất một cụm bài nói ngược lại."},
-    {"key": "y3", "head": "NOT GIVEN", "en": "one chunk is missing", "vi": "Có một cụm bài không nói tới."},
+    {"key": "y3", "head": "NOT GIVEN", "en": "one chunk is missing", "vi": "Có một cụm, hoặc mối liên hệ giữa các cụm, bài không nói tới."},
 ]
 DEMO = [
     {"key": "s1", "head": "YES", "en": "AI already plays a part | in the UK health service.", "vi": "Đoạn 9: AI already has some input into … our NHS."},
     {"key": "s2", "head": "NO", "en": "Losing the freedom to behave badly | is always bad.", "vi": "Đoạn 8: isn't always a bad thing."},
-    {"key": "s3", "head": "NOT GIVEN", "en": "AI already plays a part in the NHS | and costs less than senior doctors.", "vi": "Bài không so chi phí với bác sĩ."},
+    {"key": "s3", "head": "NOT GIVEN", "en": "AI already plays a part in the NHS | and patients prefer it to doctors.", "vi": "Bài không nói bệnh nhân thích gì."},
 ]
 GAPS = [
     {"key": "g1", "head": "the way ( ) are allocated", "en": "plural noun", "vi": "Danh từ số nhiều, là thứ được phân bổ."},
     {"key": "g2", "head": "certain ( ) not having…", "en": "plural noun · people", "vi": "Danh từ số nhiều chỉ người."},
-    {"key": "g3", "head": "their level of ( )", "en": "uncountable noun", "vi": "Danh từ không đếm được."},
+    {"key": "g3", "head": "their level of ( )", "en": "usually uncountable · what they have now", "vi": "Thường là danh từ không đếm được; chọn bằng ý."},
 ]
 CERTAIN = [
-    {"key": "c1", "head": "will · dứt khoát", "en": "Machines will be free of many of the physical constraints.", "vi": "Người viết rất chắc."},
+    {"key": "c1", "head": "will · tự tin", "en": "the more important it will be to specify its goals", "vi": "Dự đoán chắc chắn."},
     {"key": "c2", "head": "may · có thể", "en": "By mid-century, we may have artificial general intelligence.", "vi": "Chỉ là khả năng."},
     {"key": "c3", "head": "could · có thể", "en": "Progress towards these limits could accelerate.", "vi": "Một khả năng, kèm điều kiện."},
 ]
@@ -306,27 +306,27 @@ READ_2 = [
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Thử ba câu", "title": "Ba câu nhận định, ba đáp án",
      "data": {"cols": ["Đáp án", "Câu nhận định", "Trong bài"], "rows": DEMO, "rule": "Câu giữ đúng chữ của bài rồi ghép thêm một ý bài không có: NOT GIVEN."}, "lines": [
-        {"say": "Thử ba câu tự đặt, không phải câu của đề. Câu một có hai cụm: trí tuệ nhân tạo đã có một vai trò, trong ngành chăm sóc sức khỏe ở Anh. Đoạn chín nói trí tuệ nhân tạo đã có phần đóng góp vào ngành chăm sóc sức khỏe Anh. Cả hai cụm khớp: Yes.", "show": "s1"},
+        {"say": "Thử ba câu tự đặt, không phải câu của đề. Câu một có hai cụm: trí tuệ nhân tạo đã có một vai trò, trong hệ thống chăm sóc sức khỏe công của Anh. Đoạn chín nói trí tuệ nhân tạo đã có phần đóng góp vào ngành chăm sóc sức khỏe Anh. Cả hai cụm khớp: Yes.", "show": "s1"},
         {"say": "Câu hai: mất quyền cư xử tệ lúc nào cũng là điều xấu. Đoạn tám nói không phải lúc nào cũng xấu. Một cụm bị nói ngược: No.", "show": "s2"},
-        {"say": "Câu ba giữ nguyên chữ của câu một, rồi ghép thêm: và tốn ít tiền hơn bác sĩ. Bài không hề so chi phí. Thiếu một cụm: Not Given.", "show": "s3"},
+        {"say": "Câu ba giữ nguyên chữ của câu một, rồi ghép thêm: và bệnh nhân thích nó hơn bác sĩ. Bài không hề nói bệnh nhân thích gì. Thiếu một cụm: Not Given.", "show": "s3"},
         {"say": "Đó là cái bẫy ở đầu buổi: câu giữ đúng chữ của bài, rồi ghép thêm một ý bài không có. Đáp án là Not Given.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Điền tóm tắt", "title": "Nhìn chữ quanh chỗ trống trước",
-     "data": {"cols": ["Quanh chỗ trống", "Cần gì", "Nghĩa"], "rows": GAPS, "rule": "Trước khi đọc danh sách, đoán loại từ: số nhiều hay không đếm được, người hay vật. Danh sách sẽ còn lại rất ít lựa chọn."}, "lines": [
+     "data": {"cols": ["Quanh chỗ trống", "Cần gì", "Nghĩa"], "rows": GAPS, "rule": "Trước khi đọc danh sách, đoán loại từ: số nhiều hay không đếm được, người hay vật. Loại từ gạch bớt vài cụm; cụm còn lại chọn bằng ý."}, "lines": [
         {"say": "Bài tóm tắt có ba chỗ trống, chọn trong một danh sách sáu cụm. Đừng đọc danh sách ngay. Chỗ trống thứ nhất đứng trước động từ số nhiều ở bị động: cần một danh từ số nhiều, là thứ được phân bổ.", "show": "g1"},
         {"say": "Chỗ trống thứ hai đứng sau certain. Người được nhắc tới là những ai không còn giữ được một điều gì đó: cần danh từ số nhiều chỉ người.", "show": "g2"},
-        {"say": "Chỗ trống thứ ba đứng sau level of: cần một danh từ không đếm được.", "show": "g3"},
-        {"say": "Trước khi đọc danh sách, đoán loại từ cần điền. Khi đó danh sách sáu cụm chỉ còn lại một hoặc hai lựa chọn. Khi đó bạn chọn bằng ý của đoạn.", "show": "rule"},
+        {"say": "Chỗ trống thứ ba đứng sau level of: thường là một danh từ không đếm được, chỉ thứ họ đang có. Ngữ pháp chưa loại hết, nên phải chọn bằng ý của đoạn.", "show": "g3"},
+        {"say": "Trước khi đọc danh sách, đoán loại từ cần điền. Loại từ giúp gạch bớt vài cụm; những cụm còn lại, bạn chọn bằng ý của đoạn.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Ngữ pháp trong bài", "title": "Người viết chắc đến đâu?",
-     "data": {"cols": ["Từ", "Câu trong bài", "Mức chắc chắn"], "rows": CERTAIN, "rule": "Will là dứt khoát; may, might, could là có thể. Câu hỏi về ý người viết luôn để ý mức chắc chắn này."}, "lines": [
-        {"say": "Bài này dự đoán rất nhiều, đúng ngữ pháp của tuần này. Khi người viết dùng will, ý rất dứt khoát.", "show": "c1"},
-        {"en": "Machines will be free of many of the physical constraints.", "vi": "Máy sẽ thoát khỏi nhiều giới hạn vật lý.", "gap": True},
+     "data": {"cols": ["Từ", "Câu trong bài", "Mức chắc chắn"], "rows": CERTAIN, "rule": "Will là dự đoán chắc chắn; may, might, could là có thể. Câu hỏi về ý người viết luôn để ý mức chắc chắn này."}, "lines": [
+        {"say": "Bài này dự đoán rất nhiều, đúng ngữ pháp của tuần này. Khi người viết dùng will, đó là một dự đoán chắc chắn: máy càng mạnh, càng phải nêu rõ mục tiêu.", "show": "c1"},
+        {"en": "The more powerful AI becomes, the more important it will be to specify its goals.", "vi": "Trí tuệ nhân tạo càng mạnh, việc nêu rõ mục tiêu của nó càng quan trọng.", "gap": True},
         {"say": "Khi dùng may, đó chỉ là một khả năng.", "show": "c2"},
         {"en": "By mid-century, we may have artificial general intelligence.", "vi": "Đến giữa thế kỷ, có thể chúng ta sẽ có trí tuệ nhân tạo tổng quát.", "gap": True},
         {"say": "Could cũng là có thể, ở đây kèm một điều kiện: khi máy giỏi hơn người trong việc thiết kế máy.", "show": "c3"},
         {"en": "Progress towards these limits could accelerate.", "vi": "Tiến bộ hướng tới những giới hạn này có thể tăng tốc.", "gap": True},
-        {"say": "Will là dứt khoát; may, might, could là có thể. Một câu nhận định nói chắc chắn, trong khi người viết chỉ nói có thể, thì chưa khớp ý người viết.", "show": "rule"},
+        {"say": "Will là dự đoán chắc chắn; may, might, could là có thể. Một câu nhận định nói chắc chắn, trong khi người viết chỉ nói có thể, thì chưa khớp ý người viết.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Sau khi làm", "title": "Đếm câu sai, tìm bước hỏng",
      "data": {"cols": ["Sai ở đâu", "Bước", "Làm lại gì"], "rows": COUNT, "rule": "Đếm câu sai, rồi tìm đúng bước đã làm hỏng. Chữa đúng chỗ khó, không chữa tràn lan."}, "lines": [
@@ -383,7 +383,7 @@ def finish(sessions: list[dict], bank: dict[str, list[dict]]) -> list[dict]:
             w["limits"] = {"min": 10, "max": 90}
             w["model_note_vi"] = "Chuỗi mẫu chỉ là một cách tóm; chuỗi của bạn khác chữ vẫn đúng nếu giữ được ý chính."
     read1 = {"title_vi": READ_TITLES[0], "lecture": READ_1, "check": [m1],
-             "can_do_vi": "Sau buổi này bạn tóm tắt được mỗi đoạn thành chuỗi từ khóa, dùng bản đồ đó để trả lời câu hỏi theo đoạn, biết ví dụ trong bài minh họa cho câu nào.",
+             "can_do_vi": "Sau buổi này bạn tóm tắt được mỗi đoạn thành chuỗi từ khóa, dùng bản đồ đó để trả lời câu hỏi theo đoạn, biết ví dụ trong bài minh họa cho ý nào.",
              "use_vi": "Hiểu từng đoạn trước rồi mới làm câu hỏi: câu hỏi gọi tên đoạn nào thì mở ngay chuỗi của đoạn đó."}
     read2 = {"title_vi": READ_TITLES[1], "lecture": READ_2, "check": [m2],
              "can_do_vi": "Sau buổi này bạn kiểm được câu Yes, No, Not Given theo từng cụm, đoán loại từ trước khi điền tóm tắt, tự tìm bước đã làm hỏng khi chữa bài.",
