@@ -215,6 +215,10 @@ class Settings(BaseSettings):
     # The three PAYOS_* values are SECRETS: they live ONLY in the server's env file
     # (.env.prod on the owner's Mac and /opt/haru/.env.prod on the VM), never in code, docs,
     # tests, the repository, Lovable, Railway or GitHub.
+    # Who may make an account. True: anyone (as a learner; throwaway inboxes and too many accounts from one
+    # network are refused, see app/services/abuse.py). False closes registration for everyone but the very
+    # first account, which is the owner's. Existing accounts are not touched.
+    SIGNUP_OPEN: bool = True
     BILLING_ENABLED: bool = False
     # True closes the corpus (Luyện nghe), the editorial commentaries and the real past papers to
     # everyone but editors and admins. Open by default: the app is used inside a small group

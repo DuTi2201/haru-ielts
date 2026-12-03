@@ -20,6 +20,7 @@ from app.core.security import (
 from app.db import get_db
 from app.models import Profile
 from app.services import abuse
+from app.services.billing import settings_db as billing_settings
 from app.schemas import ChangePasswordRequest, LoginRequest, ProfileOut, RefreshRequest, SignupRequest, TokenPair
 
 router = APIRouter(prefix="/auth", tags=["identity"])
@@ -52,23 +53,30 @@ def _issue(response: Response, profile: Profile) -> TokenPair:
 
 @router.post("/signup", response_model=TokenPair, status_code=status.HTTP_201_CREATED)
 async def signup(body: SignupRequest, request: Request, response: Response, db: Annotated[AsyncSession, Depends(get_db)]):
-    count = (await db.execute(select(func.count()).select_from(Profile))).scalar_one()
-    if int(count or 0) >= 1:
+    """Anyone may make an account (a learner). The very first account of an empty database is the
+    owner's and becomes the admin. SIGNUP_OPEN=false closes registration again (the owner's switch)
+    without touching the accounts that exist."""
+    count = int((await db.execute(select(func.count()).select_from(Profile))).scalar_one() or 0)
+    if count >= 1 and not settings.SIGNUP_OPEN:
         raise _problem(
             status.HTTP_403_FORBIDDEN,
-            "Đăng ký đã đóng",
+            "Đăng ký đang tạm đóng",
             "registration_closed",
-            "Ứng dụng cá nhân chỉ dành cho một tài khoản duy nhất.",
+            "Hiện chưa nhận thêm tài khoản mới. Bạn thử lại sau nhé.",
         )
-    key = abuse.email_key(body.email)
+    # throwaway inboxes, a second account on one inbox, too many accounts from one network today
+    await billing_settings.refresh(db)
+    key = await abuse.check_signup(db, body.email, request)
     profile = Profile(
         email=body.email,
         email_key=key,
         hashed_password=hash_password(body.password),
         display_name=body.display_name,
-        role="admin",
+        role="admin" if count == 0 else "learner",
     )
     db.add(profile)
+    await db.flush()
+    await abuse.remember(db, profile.id, request)
     await db.commit()
     await db.refresh(profile)
     return _issue(response, profile)
