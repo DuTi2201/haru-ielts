@@ -844,3 +844,20 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   gemini-3.5-flash (124 đoạn; 3 đoạn đầu do 3.8-flash). g1-d36=created; frontend đã deploy.
 - Tiếp theo: Ngày 7 (nghe: Working at Milo's Restaurants, Cam 18 Test 2 Part 1; lời trong /tmp/c18a a-106 dòng 5 đến
   a-107 dòng 46).
+
+## Mở đăng ký tài khoản (12/2026)
+
+- Trước đây `POST /auth/signup` trả 403 `registration_closed` ngay khi đã có một tài khoản (commit a49ba86 biến app
+  thành "ứng dụng riêng một người"). Giờ ai cũng đăng ký được; giao diện đăng ký ở `/support-language` (frontend) đã có sẵn
+  và đã xử lý các mã lỗi, không cần sửa.
+- Backend (`app/api/routers/auth.py`): khôi phục kiểm tra chống lạm dụng (`abuse.check_signup`: chặn email tạm, một hộp thư
+  một tài khoản kể cả bí danh `+`, tối đa `signup_per_ip_daily` = 5 tài khoản mỗi mạng mỗi 24 giờ, admin chỉnh được) và
+  `abuse.remember` (lưu dấu trình duyệt, mạng ở dạng băm để đếm giới hạn). Vai trò: tài khoản đầu tiên của CSDL rỗng là
+  `admin`, mọi người sau là `learner`.
+- Công tắc: biến môi trường `SIGNUP_OPEN` (mặc định true). Đặt `SIGNUP_OPEN=false` trong `/opt/haru-ielts/compose.env` rồi
+  `up -d --no-deps api worker` để đóng lại; tài khoản đã có không đổi.
+- Chi phí AI của tài khoản mới vẫn bị chặn theo ngày cho mỗi người: nói 20 phút (`CONVERSATION_DAILY_MINUTES`),
+  thuyết trình 15 lượt, chấm bài viết, dàn ý, bài luận theo `*_PER_DAY`. Tính phí và dùng thử vẫn tắt (`ensure_feature` trả
+  None, `BILLING_ENABLED=false`) và các nguồn tài liệu (nghe, bình luận, đề thật) vẫn mở cho mọi người (`BILLING_PRIVATE_SOURCES=false`).
+  Nếu muốn đóng các nguồn có bản quyền chưa rõ cho người học, đặt `BILLING_PRIVATE_SOURCES=true`.
+- Test: `tests/test_signup_open.py` (5 test, không cần CSDL).
