@@ -13,6 +13,9 @@ x-runtime: &runtime
     DATABASE_URL: postgresql+asyncpg://haru_ielts:${POSTGRES_PASSWORD:?missing POSTGRES_PASSWORD}@db:5432/haru_ielts
     REDIS_URL: redis://redis:6379/0
     BACKUP_GCS_PREFIX: backup-ielts
+    # .env.prod came from Haru (Korean), which sells lesson packs; Haru English has no checkout (billing router detached),
+    # so with billing on a learner could open nothing. Off until the IELTS catalogue exists.
+    BILLING_ENABLED: "false"
   restart: unless-stopped
   logging:
     driver: json-file
