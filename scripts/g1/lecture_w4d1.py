@@ -67,7 +67,7 @@ GENERAL = [
 THREE = [
     {"key": "t1", "wrong": "I like car.", "right": "I like cars.", "why": "Danh từ đếm được không đứng trơ một mình."},
     {"key": "t2", "wrong": "I like a car.", "right": "I like cars.", "why": "Muốn nói thích ô tô nói chung thì dùng số nhiều."},
-    {"key": "t3", "wrong": "I like cars.", "right": "I'd like to have a car.", "why": "Muốn có một chiếc thì mới dùng mạo từ ây."},
+    {"key": "t3", "wrong": "I'd like to have car.", "right": "I'd like to have a car.", "why": "Muốn có một chiếc: thêm mạo từ ây."},
 ]
 
 SOUND = [
@@ -78,8 +78,8 @@ SOUND = [
 ]
 
 PHRASES = [
-    {"key": "p1", "icon": "user_icon", "head": "Nói về nghề", "en": "My cousin works as a waiter.", "vi": "Một người trong nghề."},
-    {"key": "p2", "icon": "drop", "head": "Cơn đau đuôi ache", "en": "I went home early because I had a headache.", "vi": "Một cơn đau: đếm được."},
+    {"key": "p1", "icon": "user_icon", "head": "Nói về nghề", "en": "My brother works as a chef.", "vi": "Một người trong nghề."},
+    {"key": "p2", "icon": "drop", "head": "Đau đầu", "en": "I went home early because I had a headache.", "vi": "headache luôn đếm được."},
     {"key": "p3", "icon": "car", "head": "Bắt một chiếc", "en": "The trains have stopped, so we'll have to take a taxi.", "vi": "Chiếc nào cũng được."},
     {"key": "p4", "icon": "star", "head": "Một khả năng, một vinh dự", "en": "There's a good chance the flight will be delayed.", "vi": "It's an honour to… cũng vậy."},
 ]
@@ -87,7 +87,7 @@ PHRASES = [
 ANSWER = [
     {"key": "q1", "role": "Trả lời thẳng", "tense": "a / an", "en": "I usually take a bus to work.", "vi": "Tôi thường đi làm bằng xe buýt."},
     {"key": "q2", "role": "Nói chung", "tense": "số nhiều", "en": "Buses are cheap, but they are often late.", "vi": "Xe buýt rẻ nhưng hay trễ."},
-    {"key": "q3", "role": "Một chiếc, nhắc lại", "tense": "a rồi the", "en": "I have a bike too, but the bike is quite old.", "vi": "Tôi cũng có xe đạp, nhưng xe khá cũ."},
+    {"key": "q3", "role": "Một chiếc, nhắc lại", "tense": "a rồi the", "en": "I have a bike too, but the bike is quite old.", "vi": "Tôi cũng có xe đạp, nhưng chiếc xe khá cũ."},
     {"key": "q4", "role": "Một chuyến cụ thể", "tense": "a", "en": "Last week I had to take a taxi because I had a headache.", "vi": "Tuần trước tôi phải đi taxi vì bị đau đầu."},
 ]
 
@@ -119,12 +119,12 @@ SITTING_1 = [
         {"say": "Vì vậy, học thuộc lần đầu dùng ây, lần hai dùng the là chưa đủ. Ngữ cảnh đã cho biết là cái nào thì dùng the, kể cả khi mới nhắc lần đầu.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Quy tắc vàng", "title": "Nói chung thì dùng số nhiều",
-     "data": {"rows": GENERAL, "rule": "Danh từ đếm được nói chung luôn để số nhiều, không mạo từ, dù nhắc lần thứ mấy."}, "lines": [
+     "data": {"rows": GENERAL, "rule": "Nói chung về một loại vật đếm được: cách tự nhiên nhất là số nhiều, không mạo từ, dù nhắc lần thứ mấy."}, "lines": [
         {"say": "Quay lại câu hỏi đầu buổi. Thử đặt hai cặp câu cạnh nhau. Cặp thứ nhất nói về chiếc xe của tôi.", "show": "g1"},
         {"en": "I have a car. The car is red.", "vi": "Tôi có một chiếc ô tô. Chiếc xe màu đỏ.", "gap": True, "recap": False},
         {"say": "Cặp thứ hai nói về ô tô nói chung. Để ý câu thứ hai.", "show": "g2"},
         {"en": "I like cars. Cars are very useful.", "vi": "Tôi thích ô tô. Ô tô rất có ích.", "gap": True},
-        {"say": "Câu sau vẫn là cars, không có the. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Danh từ đếm được nói chung luôn để số nhiều, không mạo từ.", "show": "rule"},
+        {"say": "Câu sau vẫn là cars, không có the. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "fix_pairs", "eyebrow": "Ba cách nói", "title": "Câu nào nói đúng ý mình?",
      "data": {"rows": THREE, "rule": "Thích nói chung: số nhiều. Muốn có một chiếc: mạo từ ây."}, "lines": [
@@ -162,19 +162,19 @@ SITTING_2 = [
         {"en": "Our flight leaves from an airport outside the city.", "vi": "Chuyến bay của chúng tôi cất cánh từ một sân bay ngoài thành phố.", "gap": True},
         {"say": "Quay lại trường đại học. Tra phiên âm: âm đầu của university không phải nguyên âm, mà giống âm đầu của từ you. Vì vậy dùng mạo từ ây. Uniform và European cũng thế.", "show": "s2"},
         {"en": "She studies at a university in Seoul.", "vi": "Cô ấy học ở một trường đại học ở Seoul.", "gap": True},
-        {"say": "Chữ unique cũng vậy: một cơ hội có một không hai.", "recap": False},
-        {"en": "The prize is a unique opportunity.", "vi": "Giải thưởng là một cơ hội hiếm có.", "gap": True, "recap": False},
+        {"say": "Chữ unique cũng vậy: một trải nghiệm có một không hai.", "recap": False},
+        {"en": "It was a unique experience.", "vi": "Đó là một trải nghiệm có một không hai.", "gap": True, "recap": False},
         {"say": "Chữ one-way có âm đầu giống từ we, nên cũng dùng mạo từ ây.", "show": "s3"},
         {"en": "I bought a one-way ticket.", "vi": "Tôi mua một vé một chiều.", "gap": True},
         {"say": "Ngược lại, hour và honour viết bằng chữ hát, nhưng chữ hát không đọc. Âm đầu là nguyên âm, nên dùng mạo từ en.", "show": "s4"},
         {"en": "The flight leaves in an hour.", "vi": "Một tiếng nữa chuyến bay cất cánh.", "gap": True},
-        {"say": "Chín phần mười từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm rồi nhìn âm đầu tiên.", "show": "rule"},
+        {"say": "Phần lớn từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm rồi nhìn âm đầu tiên.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Cụm quen", "title": "Bốn cụm luôn có ây hoặc en",
-     "data": {"rows": PHRASES, "rule": "Nghề, cơn đau, bắt một chiếc taxi, một khả năng: học theo cụm, có mạo từ ây hoặc en."}, "lines": [
+     "data": {"rows": PHRASES, "rule": "Nghề, cơn đau đầu, bắt một chiếc taxi, một khả năng: học theo cụm, có mạo từ ây hoặc en."}, "lines": [
         {"say": "Một số cụm luôn có ây hoặc en. Thứ nhất: nói về nghề, sau cụm work as.", "show": "p1"},
-        {"en": "My cousin works as a waiter.", "vi": "Anh họ tôi làm bồi bàn.", "gap": True},
-        {"say": "Thứ hai: cơn đau có đuôi ache, như đau đầu, đau bụng. Đó là một cơn đau, đếm được. Đừng dùng động từ be với nó; dùng have.", "show": "p2"},
+        {"en": "My brother works as a chef.", "vi": "Anh tôi làm đầu bếp.", "gap": True},
+        {"say": "Thứ hai: cơn đau đầu. Headache luôn đếm được, nên có mạo từ ây. Đừng dùng động từ be với nó; dùng have.", "show": "p2"},
         {"en": "I went home early because I had a headache.", "vi": "Tôi về sớm vì bị đau đầu.", "gap": True},
         {"say": "Thứ ba: bắt một chiếc taxi trên đường. Chiếc nào cũng được, nên dùng mạo từ ây.", "show": "p3"},
         {"en": "The trains have stopped, so we'll have to take a taxi.", "vi": "Tàu đã ngừng chạy nên chúng ta phải đi taxi.", "gap": True},

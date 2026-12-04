@@ -578,9 +578,9 @@ SECTIONS += _S37
 B7 = "Destination B2, Unit 7"
 SECTIONS += [
     (41, "A1A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?", "choice", [
-        "Jane had to go home from school because she had «…». | a headache | the headache | headache | Cơn đau đuôi ache (headache, stomach ache) là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
+        "Jane had to go home from school because she had «…». | a headache | the headache | headache | headache luôn là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
         "My cousin works as «…» in a café near where we live. | a waiter | waiter | the waiter | work as + a / an + nghề: một người trong nghề đó. Không bỏ a.",
-        "The underground doesn't run this late so we'll have to take «…». | a taxi | the taxi | taxi | take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a. Khác với xe buýt chạy theo tuyến và giờ cố định.",
+        "The underground doesn't run this late so we'll have to take «…». | a taxi | the taxi | taxi | take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a.",
     ]),
     (41, "A1B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.", "choice", [
         "Oh, I didn't tell you! We've got «…» new English teacher. | a | an | the | không cần từ | Một giáo viên, nhắc lần đầu, người nghe chưa biết là ai → a. new bắt đầu bằng phụ âm nên không dùng an.",

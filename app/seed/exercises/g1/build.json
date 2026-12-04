@@ -7068,17 +7068,17 @@
    "rung": 1,
    "title_vi": "Xếp câu · Tuần 4 · Ngày 1",
    "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
-   "meaning_vi": "Anh họ tôi làm bồi bàn.",
+   "meaning_vi": "Anh tôi làm đầu bếp.",
    "tiles": [
     "as",
     "works",
     "My",
-    "waiter",
+    "chef",
     "a",
-    "cousin"
+    "brother"
    ],
    "answers": [
-    "My cousin works as a waiter"
+    "My brother works as a chef"
    ]
   },
   {
@@ -7132,7 +7132,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "We waited for ( ㉠ ) hour at the airport.",
+   "text": "We waited for ( ㉠ ) (a / an) hour at the airport.",
    "blanks": [
     {
      "id": "㉠",
@@ -7198,7 +7198,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "There's ( ㉠ ) bus stop near my house.",
+   "text": "There's ( ㉠ ) (a / an) bus stop near my house.",
    "blanks": [
     {
      "id": "㉠",

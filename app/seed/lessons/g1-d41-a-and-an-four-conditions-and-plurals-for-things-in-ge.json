@@ -155,8 +155,8 @@
   },
   {
    "pattern": "Nói chung · số nhiều, không mạo từ",
-   "meaning_vi": "Nói về một loại vật nói chung thì dùng số nhiều, không a, không the, dù nhắc lần thứ mấy",
-   "usage_context_vi": "side: Một chiếc, của tôi | I have a car. The car is red. | lần hai dùng the |\nside: Nói chung | I like cars. Cars are useful. | lần hai vẫn là cars |\n!Danh từ đếm được nói chung luôn để số nhiều, không mạo từ.\n## Ba cách nói, một cách đúng\nstep: ~~I like car.~~ | sai: danh từ đếm được không đứng trơ một mình\nstep: I like a car. | không phải ý thích ô tô nói chung\nstep: I like cars. | đúng: thích ô tô nói chung\n## Muốn có một chiếc thì dùng a\nstep: Thích nói chung | I like cars.\nstep: Muốn có một chiếc | I'd like to have a car.",
+   "meaning_vi": "Nói về một loại vật nói chung, cách tự nhiên nhất là số nhiều, không a, không the, dù nhắc lần thứ mấy",
+   "usage_context_vi": "side: Một chiếc, của tôi | I have a car. The car is red. | lần hai dùng the |\nside: Nói chung | I like cars. Cars are useful. | lần hai vẫn là cars |\n!Nói chung về một loại vật đếm được: cách tự nhiên nhất là số nhiều, không mạo từ.\n## Ba cách nói, một cách đúng\nstep: ~~I like car.~~ | sai: danh từ đếm được không đứng trơ một mình\nstep: I like a car. | không phải ý thích ô tô nói chung\nstep: I like cars. | đúng: thích ô tô nói chung\n## Muốn có một chiếc thì dùng a\nstep: Thích nói chung | I like cars.\nstep: Muốn có một chiếc | I'd like to have a car.",
    "contrasts": [],
    "example_en": "I like cars. Cars are very useful.\nBuses are cheaper than taxis.\nI'd like to have a car one day.\nBicycles don't cause pollution.",
    "example_vi": "Tôi thích ô tô. Ô tô rất có ích.\nXe buýt rẻ hơn taxi.\nMột ngày nào đó tôi muốn có một chiếc ô tô.\nXe đạp không gây ô nhiễm.",
@@ -173,27 +173,27 @@
     "why": "Nói chung, so sánh hai loại phương tiện → số nhiều không mạo từ, như taxis."
    },
    "step_vi": "Khi nào dùng",
-   "note_vi": "Lỗi người Việt hay mắc: Nói chung mà dùng số ít: ~~I like car~~, ~~A bicycle doesn't cause pollution~~ (khi muốn nói xe đạp nói chung) → Bicycles don't cause pollution.",
+   "note_vi": "Lỗi người Việt hay mắc: Danh từ đếm được số ít đứng trơ: ~~I like car~~ → I like cars. ~~Bicycle doesn't cause pollution~~ → Bicycles don't cause pollution.",
    "exam_tip_vi": "Writing Task 2 nói chung về phương tiện, con người, thành phố: viết số nhiều không mạo từ (Cars, Young people, Cities)."
   },
   {
    "pattern": "a hay an · theo âm đọc",
    "meaning_vi": "an đứng trước nguyên âm khi đọc; nhìn âm đầu tiên, không nhìn chữ cái đầu",
-   "usage_context_vi": "## an trước nguyên âm khi đọc\npat: an | an + nguyên âm | an airport, an orange car\npat: a | a + phụ âm | a bus, a ticket\n## Chữ u, eu, o nhưng đọc /j/ hoặc /w/: dùng a\nchips: a university /ˌjuː.../; a uniform /ˈjuː.../; a European; a unique chance /ju.../; a one-way ticket /wʌn/\n## Chữ h không đọc: dùng an\nchips: an hour /ˈaʊə/; an honour /ˈɒnə/\n!Chín phần mười từ bắt đầu bằng chữ u, e, o, a, i đi với an. Phần còn lại đọc thành /j/ hoặc /w/, nên dùng a.",
+   "usage_context_vi": "## an trước nguyên âm khi đọc\npat: an | an + nguyên âm | an airport, an orange car\npat: a | a + phụ âm | a bus, a ticket\n## Chữ u, eu, o nhưng đọc /j/ hoặc /w/: dùng a\nchips: a university /ˌjuː.../; a uniform /ˈjuː.../; a European; a unique chance /ju.../; a one-way ticket /wʌn/\n## Chữ h không đọc: dùng an\nchips: an hour /ˈaʊə/; an honour /ˈɒnə/\n!Phần lớn từ bắt đầu bằng chữ u, e, o, a, i đi với an. Phần còn lại đọc thành /j/ hoặc /w/, nên dùng a.",
    "contrasts": [],
    "example_en": "The flight leaves in an hour.\nShe studies at a university in Seoul.\nI bought a one-way ticket.\nIt's an honour to meet you.",
    "example_vi": "Một tiếng nữa chuyến bay cất cánh.\nCô ấy học ở một trường đại học ở Seoul.\nTôi mua một vé một chiều.\nRất vinh dự được gặp bạn.",
    "importance": "must",
    "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
    "check": {
-    "stem": "Our flight leaves from ( ) airport outside the city.",
+    "stem": "There's ( ) airport about 20 km from the city.",
     "options": [
      "an",
      "a",
      "the",
      "no word"
     ],
-    "why": "airport bắt đầu bằng nguyên âm /eə/, nhắc lần đầu, chưa xác định → an."
+    "why": "There's giới thiệu một thứ chưa xác định; airport bắt đầu bằng nguyên âm /eə/ → an."
    },
    "step_vi": "Cấu tạo",
    "note_vi": "Lỗi người Việt hay mắc: Nhìn chữ cái đầu: ~~an university~~ → a university, ~~an European city~~ → a European city, ~~a hour~~ → an hour.",
@@ -202,10 +202,10 @@
   {
    "pattern": "a / an trong các cụm quen",
    "meaning_vi": "Một số cụm luôn có a / an: nói về nghề, cơn đau, bắt một chiếc taxi, một khả năng",
-   "usage_context_vi": "## Học theo cụm\nchips: work as a waiter; She's a doctor.; have a headache; take a taxi; There's a good chance…; It's an honour to…\n## Vì sao có a\nstep: Nghề | work as a waiter: một người trong nghề\nstep: Cơn đau đuôi ache | have a headache, have a stomach ache: một cơn đau\nstep: take a taxi | bắt một chiếc bất kỳ trên đường\n!honour đọc /ˈɒnə/, h không đọc, nên dùng an.",
+   "usage_context_vi": "## Học theo cụm\nchips: work as a chef; She's a doctor.; have a headache; take a taxi; There's a good chance…; It's an honour to…\n## Vì sao có a\nstep: Nghề | work as a chef: một người trong nghề\nstep: Đau đầu | have a headache: headache luôn đếm được\nstep: take a taxi | bắt một chiếc bất kỳ trên đường\n!honour đọc /ˈɒnə/, h không đọc, nên dùng an.",
    "contrasts": [],
-   "example_en": "My cousin works as a waiter.\nI went home early because I had a headache.\nThe trains have stopped, so we'll have to take a taxi.\nThere's a good chance the flight will be delayed.",
-   "example_vi": "Anh họ tôi làm bồi bàn.\nTôi về sớm vì bị đau đầu.\nTàu đã ngừng chạy nên chúng ta phải đi taxi.\nNhiều khả năng chuyến bay sẽ bị hoãn.",
+   "example_en": "My brother works as a chef.\nI went home early because I had a headache.\nThe trains have stopped, so we'll have to take a taxi.\nThere's a good chance the flight will be delayed.",
+   "example_vi": "Anh tôi làm đầu bếp.\nTôi về sớm vì bị đau đầu.\nTàu đã ngừng chạy nên chúng ta phải đi taxi.\nNhiều khả năng chuyến bay sẽ bị hoãn.",
    "importance": "normal",
    "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
    "check": {
@@ -244,12 +244,12 @@
  "coach": {
   "focus_vi": [
    "bốn điều kiện: Dùng a / an khi danh từ đếm được, số ít, nhắc tới lần đầu và chưa xác định là cái nào",
-   "số nhiều, không mạo từ: Nói về một loại vật nói chung thì dùng số nhiều, không a, không the, dù nhắc lần thứ mấy",
+   "số nhiều, không mạo từ: Nói về một loại vật nói chung, cách tự nhiên nhất là số nhiều, không a, không the, dù nhắc lần thứ mấy",
    "theo âm đọc: an đứng trước nguyên âm khi đọc; nhìn âm đầu tiên, không nhìn chữ cái đầu"
   ],
   "watch_out_vi": [
    "Bỏ a trước danh từ đếm được số ít: ~~She is teacher~~ → She is a teacher. ~~I have car~~ → I have a car.",
-   "Nói chung mà dùng số ít: ~~I like car~~, ~~A bicycle doesn't cause pollution~~ (khi muốn nói xe đạp nói chung) → Bicycles don't cause pollution."
+   "Danh từ đếm được số ít đứng trơ: ~~I like car~~ → I like cars. ~~Bicycle doesn't cause pollution~~ → Bicycles don't cause pollution."
   ]
  },
  "exercise_ids": [
@@ -479,7 +479,7 @@
         "vi": "Lần hai vẫn là cars."
        }
       ],
-      "rule": "Danh từ đếm được nói chung luôn để số nhiều, không mạo từ, dù nhắc lần thứ mấy."
+      "rule": "Nói chung về một loại vật đếm được: cách tự nhiên nhất là số nhiều, không mạo từ, dù nhắc lần thứ mấy."
      },
      "lines": [
       {
@@ -502,7 +502,7 @@
        "gap": true
       },
       {
-       "say": "Câu sau vẫn là cars, không có the. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Danh từ đếm được nói chung luôn để số nhiều, không mạo từ.",
+       "say": "Câu sau vẫn là cars, không có the. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.",
        "show": "rule"
       }
      ]
@@ -528,9 +528,9 @@
        },
        {
         "key": "t3",
-        "wrong": "I like cars.",
+        "wrong": "I'd like to have car.",
         "right": "I'd like to have a car.",
-        "why": "Muốn có một chiếc thì mới dùng mạo từ ây."
+        "why": "Muốn có một chiếc: thêm mạo từ ây."
        }
       ],
       "rule": "Thích nói chung: số nhiều. Muốn có một chiếc: mạo từ ây."
@@ -738,12 +738,12 @@
        "gap": true
       },
       {
-       "say": "Chữ unique cũng vậy: một cơ hội có một không hai.",
+       "say": "Chữ unique cũng vậy: một trải nghiệm có một không hai.",
        "recap": false
       },
       {
-       "en": "The prize is a unique opportunity.",
-       "vi": "Giải thưởng là một cơ hội hiếm có.",
+       "en": "It was a unique experience.",
+       "vi": "Đó là một trải nghiệm có một không hai.",
        "gap": true,
        "recap": false
       },
@@ -766,7 +766,7 @@
        "gap": true
       },
       {
-       "say": "Chín phần mười từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm rồi nhìn âm đầu tiên.",
+       "say": "Phần lớn từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm rồi nhìn âm đầu tiên.",
        "show": "rule"
       }
      ]
@@ -782,15 +782,15 @@
         "key": "p1",
         "icon": "user_icon",
         "head": "Nói về nghề",
-        "en": "My cousin works as a waiter.",
+        "en": "My brother works as a chef.",
         "vi": "Một người trong nghề."
        },
        {
         "key": "p2",
         "icon": "drop",
-        "head": "Cơn đau đuôi ache",
+        "head": "Đau đầu",
         "en": "I went home early because I had a headache.",
-        "vi": "Một cơn đau: đếm được."
+        "vi": "headache luôn đếm được."
        },
        {
         "key": "p3",
@@ -807,7 +807,7 @@
         "vi": "It's an honour to… cũng vậy."
        }
       ],
-      "rule": "Nghề, cơn đau, bắt một chiếc taxi, một khả năng: học theo cụm, có mạo từ ây hoặc en."
+      "rule": "Nghề, cơn đau đầu, bắt một chiếc taxi, một khả năng: học theo cụm, có mạo từ ây hoặc en."
      },
      "lines": [
       {
@@ -815,12 +815,12 @@
        "show": "p1"
       },
       {
-       "en": "My cousin works as a waiter.",
-       "vi": "Anh họ tôi làm bồi bàn.",
+       "en": "My brother works as a chef.",
+       "vi": "Anh tôi làm đầu bếp.",
        "gap": true
       },
       {
-       "say": "Thứ hai: cơn đau có đuôi ache, như đau đầu, đau bụng. Đó là một cơn đau, đếm được. Đừng dùng động từ be với nó; dùng have.",
+       "say": "Thứ hai: cơn đau đầu. Headache luôn đếm được, nên có mạo từ ây. Đừng dùng động từ be với nó; dùng have.",
        "show": "p2"
       },
       {
@@ -931,7 +931,7 @@
         "role": "Một chiếc, nhắc lại",
         "tense": "a rồi the",
         "en": "I have a bike too, but the bike is quite old.",
-        "vi": "Tôi cũng có xe đạp, nhưng xe khá cũ."
+        "vi": "Tôi cũng có xe đạp, nhưng chiếc xe khá cũ."
        },
        {
         "key": "q4",

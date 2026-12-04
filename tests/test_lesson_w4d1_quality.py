@@ -151,12 +151,12 @@ def test_gate_the_class_examples_are_taught_in_their_corrected_form():
         (s2, "She studies at a university in Seoul"),
         (s2, "The flight leaves in an hour"),
         (s2, "It's an honour to meet you"),
-        (s2, "My cousin works as a waiter"),
+        (s2, "My brother works as a chef"),
         (s2, "we'll have to take a taxi"),
     ):
         assert sentence in text, sentence
     # the four book items of the day are not read out before the learner does them
-    for book in ("new English teacher", "unique opportunity to travel", "honour to be here", "late for the meeting", "underground"):
+    for book in ("new English teacher", "unique opportunity", "honour to be here", "late for the meeting", "underground", "waiter", "stomach"):
         assert book not in s1 + s2, book
     # the single letters are never left alone in the narration: the voices call them "ây" and "en"
     assert "mạo từ ây" in s1 and "mạo từ en" in s2

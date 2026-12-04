@@ -11170,7 +11170,7 @@
       },
       {
        "id": "3",
-       "text": "The bicycle doesn't cause pollution."
+       "text": "The bicycles don't cause pollution."
       }
      ],
      "answer": "1",
@@ -11260,7 +11260,7 @@
       },
       {
        "id": "3",
-       "text": "She studies at university in Hanoi."
+       "text": "She studies at the university in Hanoi."
       }
      ],
      "answer": "1",
@@ -11282,21 +11282,21 @@
      "options": [
       {
        "id": "1",
-       "text": "My cousin works as the waiter."
+       "text": "My brother works as the chef."
       },
       {
        "id": "2",
-       "text": "My cousin works as a waiter."
+       "text": "My brother works as a chef."
       },
       {
        "id": "3",
-       "text": "My cousin works as waiter."
+       "text": "My brother works as chef."
       }
      ],
      "answer": "2",
      "explanation_vi": "work as + a / an + nghề.",
      "tags": [],
-     "prompt_vi": "Bạn kể về anh họ làm bồi bàn ở một quán cà phê."
+     "prompt_vi": "Bạn kể anh trai làm đầu bếp ở một nhà hàng."
     }
    ]
   },
@@ -11328,13 +11328,13 @@
       }
      ],
      "answer": "1",
-     "explanation_vi": "airport bắt đầu bằng nguyên âm /eə/, nhắc lần đầu, chưa xác định → an.",
+     "explanation_vi": "There's giới thiệu một thứ chưa xác định; airport bắt đầu bằng nguyên âm /eə/ → an.",
      "tags": []
     }
    ],
    "stimulus": {
     "kind": "cloze",
-    "text": "Our flight leaves from ( ) airport outside the city."
+    "text": "There's ( ) airport about 20 km from the city."
    }
   },
   {
@@ -11365,13 +11365,13 @@
       }
      ],
      "answer": "2",
-     "explanation_vi": "uniform đọc /ˈjuː.../, âm đầu /j/ → a.",
+     "explanation_vi": "European đọc /ˌjʊərəˈpiːən/, âm đầu /j/ → a; một thành phố trong nhiều thành phố châu Âu.",
      "tags": []
     }
    ],
    "stimulus": {
     "kind": "cloze",
-    "text": "She wears ( ) uniform at work."
+    "text": "Prague is ( ) European city with a long history."
    }
   },
   {
@@ -11482,7 +11482,7 @@
    ],
    "stimulus": {
     "kind": "cloze",
-    "text": "There's ( ) good chance the train will be late."
+    "text": "There's ( ) good chance it will rain tomorrow."
    }
   },
   {
@@ -11583,7 +11583,7 @@
       }
      ],
      "answer": "3",
-     "explanation_vi": "Cơn đau đuôi ache (headache, stomach ache) là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
+     "explanation_vi": "headache luôn là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
      "tags": [],
      "prompt_vi": "Jane had to go home from school because she had «…»."
     }
@@ -11643,7 +11643,7 @@
       }
      ],
      "answer": "3",
-     "explanation_vi": "take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a. Khác với xe buýt chạy theo tuyến và giờ cố định.",
+     "explanation_vi": "take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a.",
      "tags": [],
      "prompt_vi": "The underground doesn't run this late so we'll have to take «…»."
     }
