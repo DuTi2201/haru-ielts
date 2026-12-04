@@ -166,7 +166,7 @@ def test_gate_each_sitting_teaches_its_own_words():
     for n, words in ((1, set(L.S1_WORDS)), (2, set(L.S2_WORDS))):
         lec = _lecture(n)
         assert {s["headword"] for s in lec.slides if s["kind"] == "word"} == words
-    assert all(DAY.vocab[i].pos == "V" for i in range(5)) and all(DAY.vocab[i].pos == "N" for i in range(5, 10))
+    assert all(DAY.vocab[i].pos == "N" for i in range(5)) and all(DAY.vocab[i].pos == "V" for i in range(5, 10))
 
 
 def test_gate_every_word_has_a_checked_transcription_and_a_note():
