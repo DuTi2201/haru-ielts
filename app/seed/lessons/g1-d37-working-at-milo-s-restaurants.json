@@ -234,7 +234,7 @@
        "show": "hook"
       },
       {
-       "say": "Bảy từ của buổi này là bảy từ bạn sẽ gặp ở nửa đầu bài nghe: công ty tốt ở điểm nào, và họ tìm kiểu người thế nào."
+       "say": "Bảy từ của buổi này là bảy từ bạn sẽ gặp ở nửa đầu bài nghe. Đó là công ty tốt ở điểm nào, cùng kiểu người họ tìm."
       }
      ]
     },
@@ -388,7 +388,7 @@
      "headword": "responsibility",
      "lines": [
       {
-       "say": "Trách nhiệm, nhiệm vụ. Từ này dài, có năm âm tiết, và trọng âm rơi vào âm tiết thứ tư. Nghe kỹ trọng âm để nhận ra nó khi nói nhanh."
+       "say": "Trách nhiệm, nhiệm vụ. Từ này dài, có năm âm tiết. Trọng âm rơi vào âm tiết thứ tư. Nghe kỹ trọng âm để nhận ra nó khi nói nhanh."
       }
      ]
     },
@@ -420,7 +420,7 @@
      "headword": "stock",
      "lines": [
       {
-       "say": "Hàng hóa đang có sẵn trong kho. Còn hàng là in stock, hết hàng là out of stock."
+       "say": "Hàng hóa đang có sẵn trong kho. Cụm in stock nghĩa là còn hàng."
       }
      ]
     },
@@ -538,11 +538,11 @@
      "hook": "Bạn đang xin việc ở một nhà hàng: người tuyển dụng sẽ nói gì với bạn?",
      "lines": [
       {
-       "say": "Bạn đang xin việc ở một nhà hàng. Người tuyển dụng sẽ nói gì với bạn, và bạn phải ghi lại những gì?",
+       "say": "Bạn đang xin việc ở một nhà hàng. Người tuyển dụng sẽ nói gì với bạn? Bạn phải ghi lại những gì?",
        "show": "hook"
       },
       {
-       "say": "Bài nghe hôm nay là một cuộc trò chuyện như vậy, và bạn điền vào ghi chú khi nghe. Bạn đã có từ để nghe; giờ ta chuẩn bị thêm ba việc."
+       "say": "Bài nghe hôm nay là một cuộc trò chuyện như vậy. Bạn điền vào ghi chú khi nghe. Bạn đã có từ để nghe; giờ ta chuẩn bị thêm ba việc."
       }
      ]
     },
@@ -668,11 +668,11 @@
        "show": "r2"
       },
       {
-       "say": "Ghi chú thứ ba nằm trước chữ đường. Đó là một tên riêng, và người nói thường đánh vần tên riêng.",
+       "say": "Ghi chú thứ ba nằm trước chữ đường. Đó là một tên riêng. Người nói thường đánh vần tên riêng.",
        "show": "r3"
       },
       {
-       "say": "Ghi chú thứ tư có động từ đuôi s ngay sau chỗ trống. Chủ ngữ là số ít, nên từ cần điền không có đuôi s.",
+       "say": "Ghi chú thứ tư có động từ opens ngay sau chỗ trống. Động từ chia theo chủ ngữ số ít, nên từ cần điền là danh từ số ít.",
        "show": "r4"
       },
       {
@@ -711,7 +711,7 @@
      },
      "lines": [
       {
-       "say": "Bẫy thứ nhất: người nghe hỏi một điều, và câu trả lời là không.",
+       "say": "Bẫy thứ nhất: người nghe hỏi một điều. Câu trả lời là không.",
        "show": "x1"
       },
       {
@@ -757,7 +757,7 @@
         "key": "c1",
         "head": "Giữ nguyên số nhiều",
         "en": "shifts · not shift",
-        "vi": "Nghe thấy đuôi s thì viết đuôi s."
+        "vi": "Nghe thấy dạng số nhiều thì viết dạng số nhiều."
        },
        {
         "key": "c2",
@@ -782,7 +782,7 @@
      },
      "lines": [
       {
-       "say": "Việc thứ ba là chép. Điểm nằm ở chữ bạn viết ra, nên có bốn quy tắc. Thứ nhất: nghe thấy đuôi s thì viết đuôi s.",
+       "say": "Việc thứ ba là chép. Điểm nằm ở chữ bạn viết ra, nên có bốn quy tắc. Thứ nhất: nghe thấy dạng số nhiều thì viết dạng số nhiều.",
        "show": "c1"
       },
       {
@@ -955,7 +955,7 @@
      },
      "lines": [
       {
-       "say": "Câu bốn: người xin việc kể nơi làm trước phải phục vụ ở mức rất cao, và chị đáp điều đó cũng quan trọng ở công ty này. Tiêu chuẩn cao là về dịch vụ.",
+       "say": "Câu bốn: người xin việc kể nơi làm trước phải phục vụ ở mức rất cao. Chị đáp điều đó cũng quan trọng ở công ty này. Tiêu chuẩn cao là về dịch vụ.",
        "show": "j1"
       },
       {
@@ -963,7 +963,7 @@
        "show": "j2"
       },
       {
-       "say": "Câu sáu: chị đánh vần tên phố, và bạn ghép từng chữ cái lại.",
+       "say": "Câu sáu: chị đánh vần tên phố. Bạn ghép từng chữ cái lại.",
        "show": "j3"
       },
       {
@@ -1070,7 +1070,7 @@
      },
      "lines": [
       {
-       "say": "Lựa chọn dễ nhầm thứ nhất: đồng phục. Người xin việc hỏi, và chị đáp là không. Điều bị từ chối không phải điều công ty cung cấp.",
+       "say": "Lựa chọn dễ nhầm thứ nhất: đồng phục. Người xin việc hỏi. Chị đáp là không. Điều bị từ chối không phải điều công ty cung cấp.",
        "show": "w1"
       },
       {
