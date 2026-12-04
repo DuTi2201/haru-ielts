@@ -20,8 +20,8 @@ import day37 as D  # noqa: E402
 
 BUNDLE = lesson_seed.load_all()
 DAY = next(x.seed for x in BUNDLE.lessons if x.seed.slug.startswith("g1-d37-"))
-SITTINGS = [1, 2, 3, 4]  # words 1, words 2, prepare and listen, go over the answers
-AUTHORED = {1: L.SITTING_1, 2: L.SITTING_2, 3: L.PRE, 4: L.POST}
+SITTINGS = [1, 2, 3, 5]  # words 1, words 2, prepare and listen, (4 = typed answers), go over the answers
+AUTHORED = {1: L.SITTING_1, 2: L.SITTING_2, 3: L.PRE, 5: L.POST}
 
 
 def _lecture(n: int) -> lesson_audio.Lecture:
@@ -156,7 +156,7 @@ def test_gate_every_piece_of_a_picture_is_brought_in_by_a_line(n):
 def test_gate_each_vocabulary_sitting_teaches_its_own_words():
     for n, words in ((1, L.S_WORDS[0]), (2, L.S_WORDS[1])):
         assert [s["headword"] for s in _lecture(n).slides if s["kind"] == "word"] == words
-    for n in (3, 4):
+    for n in (3, 5):
         assert not [s for s in _lecture(n).slides if s["kind"] == "word"]
 
 
