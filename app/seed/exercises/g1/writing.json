@@ -694,6 +694,49 @@
    ]
   },
   {
+   "id": "G1D41M1",
+   "skill": "writing",
+   "type": "write_essay",
+   "number": "M1",
+   "title_vi": "Câu của tôi · Tuần 4 · Ngày 1",
+   "points": 5,
+   "instruction_vi": "Bạn thường đi làm hoặc đi học bằng gì? Trả lời trong ba, bốn câu: một câu về phương tiện của bạn (a / an), một câu nói chung về một loại phương tiện (số nhiều), một câu về một chuyến đi cụ thể. Gõ bằng bàn phím tiếng Anh. Đúng sai chưa quan trọng: quan trọng là câu nói về chính bạn.",
+   "limits": {
+    "min": 8,
+    "max": 40
+   },
+   "prompt_en": "How do you usually travel to work or school? Answer in three or four sentences.",
+   "framework_vi": [
+    "Nghĩ điều bạn muốn nói trước, bằng tiếng Việt cũng được.",
+    "Tự hỏi: việc đó nằm ở đâu trên trục thời gian?",
+    "Chọn thì theo câu trả lời đó rồi mới viết."
+   ],
+   "model_answer_en": "I usually take a bus to work. Buses are cheap, but they are often late. I have a bike too, but the bike is quite old. Last week I had to take a taxi because I had a headache.",
+   "model_note_vi": "Bài mẫu chỉ là một ví dụ. Câu của bạn phải đúng với bạn.",
+   "checklist_vi": [
+    "Mỗi câu có chủ ngữ và động từ đã chia.",
+    "Thì khớp với điều bạn muốn nói.",
+    "Ngôi thứ ba số ít có -s; sau do/does là nguyên thể."
+   ],
+   "rubric": [
+    {
+     "criterion_vi": "Đúng đề, nội dung là của chính bạn",
+     "max": 1,
+     "note_vi": "Fluency and coherence"
+    },
+    {
+     "criterion_vi": "Một chiếc, nhắc lần đầu: a / an; nói chung: số nhiều không mạo từ; nhắc lại: the",
+     "max": 2,
+     "note_vi": "Grammatical range"
+    },
+    {
+     "criterion_vi": "a hay an đúng theo âm đọc; cụm quen đúng: take a taxi, have a headache, work as a…",
+     "max": 2,
+     "note_vi": "Grammatical accuracy"
+    }
+   ]
+  },
+  {
    "id": "G1D5M1",
    "skill": "writing",
    "type": "write_essay",

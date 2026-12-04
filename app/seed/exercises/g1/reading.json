@@ -11061,6 +11061,731 @@
    ]
   },
   {
+   "id": "G1D41I1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I1",
+     "options": [
+      {
+       "id": "1",
+       "text": "I have car. The car is red."
+      },
+      {
+       "id": "2",
+       "text": "I have the car. A car is red."
+      },
+      {
+       "id": "3",
+       "text": "I have a car. The car is red."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Nhắc lần đầu, số ít, đếm được → a car; câu sau chiếc xe đã xác định → the car.",
+     "tags": [],
+     "prompt_vi": "Bạn kể với đồng nghiệp: bạn có một chiếc ô tô, màu đỏ."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I2",
+     "options": [
+      {
+       "id": "1",
+       "text": "The café on the corner is pretty good."
+      },
+      {
+       "id": "2",
+       "text": "Café on the corner is pretty good."
+      },
+      {
+       "id": "3",
+       "text": "A café on the corner is pretty good."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`on the corner` xác định quán nào → the café. a café dùng khi chưa biết là quán nào.",
+     "tags": [],
+     "prompt_vi": "Bạn đang đứng ở góc phố, chỉ vào quán cà phê ngay đó và khen."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I3",
+     "options": [
+      {
+       "id": "1",
+       "text": "I like a car."
+      },
+      {
+       "id": "2",
+       "text": "I like cars."
+      },
+      {
+       "id": "3",
+       "text": "I like car."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Nói chung về một loại vật đếm được → số nhiều, không mạo từ.",
+     "tags": [],
+     "prompt_vi": "Bạn muốn nói bạn thích ô tô nói chung."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I4",
+     "options": [
+      {
+       "id": "1",
+       "text": "Bicycles don't cause pollution."
+      },
+      {
+       "id": "2",
+       "text": "Bicycle doesn't cause pollution."
+      },
+      {
+       "id": "3",
+       "text": "The bicycle doesn't cause pollution."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Nói chung → số nhiều không mạo từ. Bicycle đứng một mình là sai.",
+     "tags": [],
+     "prompt_vi": "Bạn viết bài Task 2: xe đạp, nói chung, không gây ô nhiễm."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I5",
+     "options": [
+      {
+       "id": "1",
+       "text": "I'd like to have a car one day."
+      },
+      {
+       "id": "2",
+       "text": "I'd like to have cars one day."
+      },
+      {
+       "id": "3",
+       "text": "I'd like to have car one day."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Một chiếc, nhắc lần đầu → a car. cars là nhiều chiếc.",
+     "tags": [],
+     "prompt_vi": "Bạn muốn nói một ngày nào đó bạn muốn có một chiếc ô tô."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I6",
+     "options": [
+      {
+       "id": "1",
+       "text": "The flight leaves in hour."
+      },
+      {
+       "id": "2",
+       "text": "The flight leaves in an hour."
+      },
+      {
+       "id": "3",
+       "text": "The flight leaves in a hour."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "hour đọc /ˈaʊə/, h không đọc, âm đầu là nguyên âm → an hour.",
+     "tags": [],
+     "prompt_vi": "Bạn báo với khách: một tiếng nữa chuyến bay cất cánh."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I7",
+     "options": [
+      {
+       "id": "1",
+       "text": "She studies at a university in Hanoi."
+      },
+      {
+       "id": "2",
+       "text": "She studies at an university in Hanoi."
+      },
+      {
+       "id": "3",
+       "text": "She studies at university in Hanoi."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "university đọc /ˌjuː.../, âm đầu /j/ → a university.",
+     "tags": [],
+     "prompt_vi": "Bạn kể em gái học ở một trường đại học ở Hà Nội."
+    }
+   ]
+  },
+  {
+   "id": "G1D41I8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D41I8",
+     "options": [
+      {
+       "id": "1",
+       "text": "My cousin works as the waiter."
+      },
+      {
+       "id": "2",
+       "text": "My cousin works as a waiter."
+      },
+      {
+       "id": "3",
+       "text": "My cousin works as waiter."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "work as + a / an + nghề.",
+     "tags": [],
+     "prompt_vi": "Bạn kể về anh họ làm bồi bàn ở một quán cà phê."
+    }
+   ]
+  },
+  {
+   "id": "G1D41Q1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q1",
+     "options": [
+      {
+       "id": "1",
+       "text": "an"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "no word"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "airport bắt đầu bằng nguyên âm /eə/, nhắc lần đầu, chưa xác định → an.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Our flight leaves from ( ) airport outside the city."
+   }
+  },
+  {
+   "id": "G1D41Q2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q2",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "uniform đọc /ˈjuː.../, âm đầu /j/ → a.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "She wears ( ) uniform at work."
+   }
+  },
+  {
+   "id": "G1D41Q3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q3",
+     "options": [
+      {
+       "id": "1",
+       "text": "Bus"
+      },
+      {
+       "id": "2",
+       "text": "The bus"
+      },
+      {
+       "id": "3",
+       "text": "Buses"
+      },
+      {
+       "id": "4",
+       "text": "A bus"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Nói chung, so sánh hai loại phương tiện → số nhiều không mạo từ, như taxis.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "( ) are cheaper than taxis."
+   }
+  },
+  {
+   "id": "G1D41Q4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q4",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "no word"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "have a headache: cơn đau đuôi ache là danh từ đếm được.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I got off the bus because I had ( ) headache."
+   }
+  },
+  {
+   "id": "G1D41Q5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q5",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "There's a good chance: một khả năng, nhắc lần đầu → a.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "There's ( ) good chance the train will be late."
+   }
+  },
+  {
+   "id": "G1D41Q6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q6",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "An"
+      },
+      {
+       "id": "3",
+       "text": "The"
+      },
+      {
+       "id": "4",
+       "text": "A"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chiếc xe đã nhắc ở câu trước, đã xác định → the.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I have a bike. ( ) bike is blue."
+   }
+  },
+  {
+   "id": "G1D41Q7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D41Q7",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "no word"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "one đọc /wʌn/, âm đầu /w/ → a.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I bought ( ) one-way ticket to Busan."
+   }
+  },
+  {
+   "id": "G1D41KA1A-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (1/3)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?",
+   "questions": [
+    {
+     "id": "G1D41KA1A-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "headache"
+      },
+      {
+       "id": "2",
+       "text": "the headache"
+      },
+      {
+       "id": "3",
+       "text": "a headache"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Cơn đau đuôi ache (headache, stomach ache) là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
+     "tags": [],
+     "prompt_vi": "Jane had to go home from school because she had «…»."
+    }
+   ]
+  },
+  {
+   "id": "G1D41KA1A-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (2/3)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?",
+   "questions": [
+    {
+     "id": "G1D41KA1A-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "waiter"
+      },
+      {
+       "id": "2",
+       "text": "a waiter"
+      },
+      {
+       "id": "3",
+       "text": "the waiter"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "work as + a / an + nghề: một người trong nghề đó. Không bỏ a.",
+     "tags": [],
+     "prompt_vi": "My cousin works as «…» in a café near where we live."
+    }
+   ]
+  },
+  {
+   "id": "G1D41KA1A-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (3/3)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?",
+   "questions": [
+    {
+     "id": "G1D41KA1A-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "taxi"
+      },
+      {
+       "id": "2",
+       "text": "the taxi"
+      },
+      {
+       "id": "3",
+       "text": "a taxi"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a. Khác với xe buýt chạy theo tuyến và giờ cố định.",
+     "tags": [],
+     "prompt_vi": "The underground doesn't run this late so we'll have to take «…»."
+    }
+   ]
+  },
+  {
+   "id": "G1D41KA1B-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (1/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.",
+   "questions": [
+    {
+     "id": "G1D41KA1B-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "an"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Một giáo viên, nhắc lần đầu, người nghe chưa biết là ai → a. new bắt đầu bằng phụ âm nên không dùng an.",
+     "tags": [],
+     "prompt_vi": "Oh, I didn't tell you! We've got «…» new English teacher."
+    }
+   ]
+  },
+  {
+   "id": "G1D41KA1B-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (2/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.",
+   "questions": [
+    {
+     "id": "G1D41KA1B-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      },
+      {
+       "id": "4",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "unique đọc /juˈniːk/: âm đầu là /j/, không phải nguyên âm → a, giống a university.",
+     "tags": [],
+     "prompt_vi": "The prize is «…» unique opportunity to travel the world!"
+    }
+   ]
+  },
+  {
+   "id": "G1D41KA1B-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (3/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.",
+   "questions": [
+    {
+     "id": "G1D41KA1B-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "honour đọc /ˈɒnə(r)/: chữ h không đọc, âm đầu là nguyên âm → an. Cụm cố định: It's an honour to…",
+     "tags": [],
+     "prompt_vi": "It's «…» honour to be here this evening to speak to you."
+    }
+   ]
+  },
+  {
+   "id": "G1D41KA1B-4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (4/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.",
+   "questions": [
+    {
+     "id": "G1D41KA1B-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "There's a good chance…: một khả năng, nhắc lần đầu → a.",
+     "tags": [],
+     "prompt_vi": "There's «…» good chance we'll be late for the meeting."
+    }
+   ]
+  },
+  {
    "id": "G1D5KB18-1",
    "skill": "reading",
    "type": "read_cloze",

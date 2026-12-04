@@ -655,6 +655,62 @@
    ]
   },
   {
+   "id": "G1D41D1",
+   "skill": "listening",
+   "type": "listen_dictation",
+   "title_vi": "Nghe chép · Tuần 4 · Ngày 1",
+   "instruction_vi": "Nghe rồi gõ lại từng câu. Nghe lại bao nhiêu lần cũng được. Sau khi kiểm tra, nghe lại và đọc theo.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "F",
+      "text": "I have a car. The car is red.",
+      "vi": "Tôi có một chiếc ô tô. Chiếc xe màu đỏ."
+     },
+     {
+      "speaker": "M",
+      "text": "Buses are cheaper than taxis.",
+      "vi": "Xe buýt rẻ hơn taxi."
+     },
+     {
+      "speaker": "F",
+      "text": "She studies at a university in Seoul.",
+      "vi": "Cô ấy học ở một trường đại học ở Seoul."
+     }
+    ]
+   },
+   "focus": [
+    {
+     "ko": "board",
+     "vi": "lên (tàu, xe, máy bay)"
+    },
+    {
+     "ko": "delay",
+     "vi": "làm chậm, hoãn lại"
+    },
+    {
+     "ko": "cancel",
+     "vi": "hủy"
+    },
+    {
+     "ko": "rent",
+     "vi": "thuê (nhà, xe)"
+    },
+    {
+     "ko": "overtake",
+     "vi": "vượt (xe khác)"
+    },
+    {
+     "ko": "vehicle",
+     "vi": "phương tiện, xe cộ"
+    }
+   ],
+   "tips_vi": [
+    "Nghe âm cuối: -s của ngôi thứ ba, 's và n't, -ing. Sau khi kiểm tra, nghe lại và nhại theo đúng nhịp."
+   ]
+  },
+  {
    "id": "G1D27L1",
    "skill": "listening",
    "type": "listen_interview",

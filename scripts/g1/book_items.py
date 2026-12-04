@@ -569,3 +569,23 @@ from day35 import SECTIONS as _S35  # noqa: E402  (Week 3 · Day 5: Destination 
 SECTIONS += _S35
 from day37 import SECTIONS as _S37  # noqa: E402  (Week 3 · Day 7: Working at Milo's Restaurants, typed answers)
 SECTIONS += _S37
+
+# ---------------------------------------------------------------- week 4, day 1 (build day 41): Destination B2 Unit 7, A (items 4, 6, 7) and B (items 1, 4, 6, 7)
+# Answers: the book's key (p. 233): A 4 a headache; 6 a waiter; 7 a taxi. B 1 A (a); 4 A (a); 6 B (an); 7 A (a).
+# Reasons follow the course's session 7 (stages 1-2: the four conditions of a, an by sound; stage 6: A4, A6, A7, B1, B4,
+# B6, B7 as corrected in class: a headache is countable, work as a + job, take a taxi = any taxi; unique starts with /j/;
+# the h of honour is silent).
+B7 = "Destination B2, Unit 7"
+SECTIONS += [
+    (41, "A1A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?", "choice", [
+        "Jane had to go home from school because she had «…». | a headache | the headache | headache | Cơn đau đuôi ache (headache, stomach ache) là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
+        "My cousin works as «…» in a café near where we live. | a waiter | waiter | the waiter | work as + a / an + nghề: một người trong nghề đó. Không bỏ a.",
+        "The underground doesn't run this late so we'll have to take «…». | a taxi | the taxi | taxi | take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a. Khác với xe buýt chạy theo tuyến và giờ cố định.",
+    ]),
+    (41, "A1B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.", "choice", [
+        "Oh, I didn't tell you! We've got «…» new English teacher. | a | an | the | không cần từ | Một giáo viên, nhắc lần đầu, người nghe chưa biết là ai → a. new bắt đầu bằng phụ âm nên không dùng an.",
+        "The prize is «…» unique opportunity to travel the world! | a | an | the | không cần từ | unique đọc /juˈniːk/: âm đầu là /j/, không phải nguyên âm → a, giống a university.",
+        "It's «…» honour to be here this evening to speak to you. | an | a | the | không cần từ | honour đọc /ˈɒnə(r)/: chữ h không đọc, âm đầu là nguyên âm → an. Cụm cố định: It's an honour to…",
+        "There's «…» good chance we'll be late for the meeting. | a | an | the | không cần từ | There's a good chance…: một khả năng, nhắc lần đầu → a.",
+    ]),
+]

@@ -7007,6 +7007,211 @@
    "tips_vi": []
   },
   {
+   "id": "G1D41B1",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Tôi có một chiếc ô tô.",
+   "tiles": [
+    "car",
+    "a",
+    "I",
+    "have"
+   ],
+   "answers": [
+    "I have a car"
+   ]
+  },
+  {
+   "id": "G1D41B2",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Tôi thích ô tô.",
+   "tiles": [
+    "cars",
+    "I",
+    "like"
+   ],
+   "answers": [
+    "I like cars"
+   ]
+  },
+  {
+   "id": "G1D41B3",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Một tiếng nữa chuyến bay cất cánh.",
+   "tiles": [
+    "hour",
+    "flight",
+    "in",
+    "an",
+    "leaves",
+    "The"
+   ],
+   "answers": [
+    "The flight leaves in an hour"
+   ]
+  },
+  {
+   "id": "G1D41B4",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Anh họ tôi làm bồi bàn.",
+   "tiles": [
+    "as",
+    "works",
+    "My",
+    "waiter",
+    "a",
+    "cousin"
+   ],
+   "answers": [
+    "My cousin works as a waiter"
+   ]
+  },
+  {
+   "id": "G1D41B5",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Chúng ta sẽ phải đi taxi.",
+   "tiles": [
+    "have",
+    "a",
+    "take",
+    "to",
+    "We'll",
+    "taxi"
+   ],
+   "answers": [
+    "We'll have to take a taxi"
+   ]
+  },
+  {
+   "id": "G1D41F1",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "The bus can carry fifty ( ㉠ ) (passenger).",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "passengers"
+     ],
+     "common_errors_vi": "Nhiều hành khách → số nhiều: passengers."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D41F2",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "We waited for ( ㉠ ) hour at the airport.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "an"
+     ],
+     "common_errors_vi": "hour: h không đọc, âm đầu là nguyên âm → an."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D41F3",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "( ㉠ ) (bicycle) are better for the environment than cars.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Bicycles"
+     ],
+     "common_errors_vi": "Nói chung → số nhiều, không mạo từ, viết hoa đầu câu."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D41F4",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "My sister wants to work as ( ㉠ ) engineer.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "an"
+     ],
+     "common_errors_vi": "work as + a / an + nghề; engineer bắt đầu bằng nguyên âm → an."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D41F5",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "There's ( ㉠ ) bus stop near my house.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "a"
+     ],
+     "common_errors_vi": "Một trạm, nhắc lần đầu, chưa xác định → a."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
    "id": "G1D5KA18-1",
    "skill": "build",
    "type": "write_fill",
