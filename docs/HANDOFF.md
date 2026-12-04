@@ -922,3 +922,30 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   - 1080×1700: lâu đài 440px bên trái, lộ trình 536px bên phải.
   - 1440×900: tương tự.
   - 390px: lộ trình xếp dưới lâu đài.
+
+## Tuần 4 · Ngày 1: A và an (build day 41, lesson id 71)
+
+- **Kế hoạch tuần**: `docs/WEEK4_PLAN.md`.
+  - Nguồn của tuần là ghi chú Buổi 7 (mạo từ). Buổi 8 (câu điều kiện, Media) thuộc Tuần 5.
+  - Bài đọc Ngày 6: *An ideal city*. Bài nghe Ngày 7: làm lại *Transport survey* với câu hỏi mới. Hai lựa chọn này người dùng chốt ngày 05/12.
+- **Files**:
+  - `scripts/g1/days.txt`: khối `#D 41`, gồm 4 thẻ, 10 từ (board, delay, cancel, rent, overtake / vehicle, passenger, journey, fare, airport), 8 câu I, 7 câu Q, 5 câu B, 5 câu F, 3 câu D, 1 câu M.
+  - `scripts/g1/lecture_w4d1.py`: 2 bài giảng.
+  - `book_items.py`: các section `A1A`, `A1B` (B2 Unit 7: A câu 4, 6, 7; B câu 1, 4, 6, 7; đáp án sách).
+  - `tests/test_lesson_w4d1_quality.py`.
+- **Đăng ký mới trong `build.py`**: `TOPIC_BY_WEEK[4] = "Tuần 4 · Giao thông (Transportation)"`, `BOOK_BY_WEEK[4]` (Unit 7), `EDITOR_BY_WEEK[4]`, `DAYNO[41]=1`, `WEEK[41]=4`, `WEEK2[41]=W4D1`.
+- **Seed test**: 71 bài, Tuần 4 = 1.
+- **Frontend**: WORD_PICTURE cho 8 từ. `cancel` và `vehicle` đã có sẵn nên không thêm.
+- **Lời giảng**: giọng đọc không đọc được chữ cái đứng một mình, nên lời giảng gọi hai mạo từ này là "mạo từ ây" và "mạo từ en" (giọng Việt đọc). Ví dụ có a/an chỉ nằm trong câu tiếng Anh.
+- **Rà soát (senior), đã sửa**:
+  - các câu có hai đáp án đều đúng: *The bicycle…* (the + số ít chỉ cả loại), *at university* (kiểu Anh), *the airport…*, *wear uniform*;
+  - câu F thiếu gợi ý nên nhận cả *one*: đã thêm "(a / an)";
+  - *stomach ache* trong tiếng Anh–Anh thường không đếm được: chỉ dạy *a headache*;
+  - đổi "luôn số nhiều" thành "cách tự nhiên nhất là số nhiều";
+  - bỏ con số "chín phần mười" vì không có nguồn;
+  - bỏ câu của sách bị đọc trước (*waiter*, *unique opportunity*): thay bằng *My brother works as a chef*, *It was a unique experience*;
+  - "bồi bàn" → "đầu bếp" (đổi theo ví dụ mới).
+- **Kiểm tra**:
+  - Toàn bộ test giống 31 lỗi cũ.
+  - Xem trước bài giảng không có lỗi tràn khung hay chồng chữ. Nhãn 10px viết hoa là kiểu chung của các ngày trước.
+  - Audio s1 405 s, s2 530 s, đã kiểm bằng `verify41.py`.

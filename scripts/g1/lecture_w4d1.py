@@ -185,7 +185,7 @@ SITTING_2 = [
     ]},
     {"kind": "word", "headword": "vehicle", "lines": [{"say": "Trước câu Speaking, học năm danh từ về đi lại. Từ thứ nhất: phương tiện, xe cộ. Chữ hát ở giữa không đọc."}]},
     {"kind": "word", "headword": "passenger", "lines": [{"say": "Từ thứ hai: hành khách. Câu ví dụ dùng số nhiều, vì có năm mươi người."}]},
-    {"kind": "word", "headword": "journey", "lines": [{"say": "Từ thứ ba: chuyến đi, hành trình. Câu ví dụ có mạo từ en trước hour."}]},
+    {"kind": "word", "headword": "journey", "lines": [{"say": "Từ thứ ba: chuyến đi, hành trình. Câu ví dụ nói chuyến đi làm mất một tiếng đồng hồ."}]},
     {"kind": "word", "headword": "fare", "lines": [{"say": "Từ thứ tư: tiền vé tàu, xe. Câu ví dụ nói về giá vé nói chung, nên dùng số nhiều."}]},
     {"kind": "word", "headword": "airport", "lines": [{"say": "Từ cuối: sân bay. Âm đầu là nguyên âm, nên dùng mạo từ en."}]},
     {"kind": "scene", "visual": "speaking_answer", "eyebrow": "IELTS Speaking Part 1", "title": "Một chiếc thì ây, nói chung thì số nhiều",
