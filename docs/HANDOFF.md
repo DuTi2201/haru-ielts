@@ -904,3 +904,21 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   - Toàn bộ test giống 31 lỗi cũ.
   - Xem trước bài giảng không có lỗi tràn khung hay chồng chữ. Chữ 10,5px trong story_strip là kiểu chung của các ngày trước.
   - Audio 4 bài giảng (s1 259 s, s2 276 s, s3 198 s, s5 213 s) đã kiểm bằng `verify37.py`.
+
+## /today cho tài khoản mới và màn hình máy tính (04/12/2026, tối)
+
+- **Nguyên nhân thẻ "Buổi hôm nay" biến mất**:
+  - Container chạy với `BILLING_ENABLED=true`, vì `.env.prod` lấy từ Haru Korean.
+  - Router billing của bản IELTS đã tách ra, nên học viên không mua được gói nào.
+  - Với cấu hình đó, học viên chỉ mở được bài có sort_order ≤ 19. Trước đây đó là Unit 1–19; sau khi các Unit chuyển xuống sau khóa (1001+), tài khoản mới không mở được bài nào.
+- **Đã sửa**:
+  - `deploy/docker-compose.ielts.yml` đặt `BILLING_ENABLED: "false"` (8f10844).
+  - Đã kiểm tra: tài khoản học viên mới giờ nhận Tuần 1 · Ngày 1.
+  - Khi làm catalogue giá cho IELTS thì gỡ dòng này.
+- **Frontend** (ef14bcc):
+  - Màn hình rộng (≥1024px) luôn chia hai cột. Cột phải là `WeekPath` (src/components/today/WeekPath.tsx): các ngày của tuần đang học, đánh dấu ngày đã xong, ngày học tiếp và ngày bị khóa, kèm liên kết tới lộ trình đầy đủ.
+  - Khi không có bài nào được xếp, `TodaySession` hiện nút "Mở lộ trình" thay vì không hiện gì.
+- **Kiểm tra bố cục** (Playwright, dữ liệu thật của tài khoản học viên):
+  - 1080×1700: lâu đài 440px bên trái, lộ trình 536px bên phải.
+  - 1440×900: tương tự.
+  - 390px: lộ trình xếp dưới lâu đài.
