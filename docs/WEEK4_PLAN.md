@@ -12,7 +12,7 @@ Tên sách, số trang, tên người dạy chỉ ghi ở file này và trong `s
 ## Quyết định (05/12)
 
 - **Buổi 8 thuộc Tuần 5, không thuộc Tuần 4.** Nội dung Buổi 8 gồm câu điều kiện hỗn hợp, B2 Unit 9 bài C/G/H/I, C1 Unit 10 Communication and media và phần tổng ôn trước bài kiểm tra; đúng Week 5 (The Media) của syllabus. Tuần 4 chỉ dựa vào Buổi 7.
-- **Chưa có ghi chú lớp cho từ vựng C1 Unit 8 và phần chữa B2 bài C, E** (Buổi 7 giao về nhà; buổi chữa không có ghi chú). Ngày 4 và Ngày 5 làm theo sách và đáp án tự giải. Senior review kiểm từng câu. Ở Ngày 4, quy tắc nào chưa có trong Buổi 7 (danh từ không đếm được dạng `news`, `information`, `advice`, `clothes`) lấy từ bảng lý thuyết trang 42 của sách.
+- **Buổi 9 (nhận ngày 05/12) chữa nốt phần của Tuần 4**: lượng từ, B2 bài C, D, E, C1 Unit 8 bài A–D. Ngày 4 và Ngày 5 làm theo Buổi 9. Từ chặng 5 Buổi 9 trở đi là câu điều kiện 0–3, thuộc Tuần 5.
 - **Bài đọc Ngày 6: An ideal city** (Cam 18 Test 2 Passage 3, câu 27–40). Người dùng chọn ngày 05/12, theo chủ đề tuần.
   - Bài có giao thông và quy hoạch đô thị: kênh đào, chở hàng, đường phố, *efficient transport infrastructure*.
   - Bài có nhiều mạo từ đúng nội dung tuần: thập kỷ (*the 1920s and 1930s*), thế kỷ (*the 15th century*), *the Renaissance*, sông (*the Ticino River*), châu lục không có `the` (*Europe and Asia*), danh từ trừu tượng không mạo từ (*urbanism*, *humanity*). Bài cũng có cấu trúc `the + N` xác định qua ngữ cảnh.
@@ -72,26 +72,52 @@ Chính
 
 Bài: A câu 2, 5, 8, 9; B câu 3, 9.
 
-## Ngày 4 · Gộp lại: đếm được và không đếm được, tìm chữ thừa, sửa mười lỗi (bài C, E; lý thuyết trang 42)
+## Ngày 4 · Gộp lại: đếm được và không đếm được, lượng từ, tìm chữ thừa, sửa mười lỗi (Buổi 9, chặng 1–3; bài C, E)
 
 Chính
-- Danh từ không đếm được thì không dùng `a`, không thêm -s, động từ chia số ít: *news, information, advice, knowledge, luggage, furniture, homework*.
-  - *The news is good*; *Much information*, không viết *many informations*.
-- Một số danh từ luôn ở số nhiều và chia động từ số nhiều: *clothes, jeans, scissors, trousers*. Ví dụ *My new clothes are dirty*; muốn nói một cái thì dùng *a pair of jeans*.
-- Một số danh từ đổi nghĩa theo đếm được hay không: *a glass* (cái cốc) / *glass* (kính, vật liệu); *hair* (cả mái tóc) / *a hair* (một sợi). Bài E dùng cặp này.
-- Bài C (tìm chữ thừa, đoạn *Being in the news*): luyện quy trình ba bước trên một đoạn văn liền mạch.
+- **Lượng từ** (Buổi 9, chặng 1). Bài G, H của sách không có trong syllabus nên không làm; phần lý thuyết thầy ôn vẫn được dạy.
+  - `many` + số nhiều; `much` + không đếm được; `a lot of / lots of` + cả hai loại (sai: *lot of*).
+  - `a few / a little`: ít nhưng đủ. `few / little`: ít, không đủ (*We have few cars left*).
+  - Writing: thay vì nói nhiều hay ít, nói việc gì được làm. Ví dụ: *a policy that regulates shared lanes* thay cho *many policies*. Cần nói số lượng thì dùng *a significant number of*. Xem điểm cần chỉnh 13.
+- **Danh từ không đếm được và danh từ luôn số nhiều** (chặng 2–3, bài D và E). Bài D chỉ dùng làm ví dụ, không đưa vào bài tập (không có trong syllabus).
+  - *news, information, knowledge, advice, luggage, fame, hair* (cả mái tóc), chất liệu (*made of glass / wood / metal*): không có `a`, không thêm -s, động từ chia số ít.
+  - *clothes, jeans*: luôn số nhiều. *glasses* là cặp kính.
+  - `another` chỉ đi với danh từ đếm được số ít: *another car*. Với *news* thì dùng *more news* hoặc *other news*.
+- **Danh từ chính và danh từ đi sau** (chặng 2, bài C): trong *the loss of privacy*, *the demand for scandal*, `the` thuộc danh từ chính. Danh từ đi sau tự chọn mạo từ theo nghĩa của nó: *privacy*, *scandal* là khái niệm chung nên không có mạo từ. Xem điểm cần chỉnh 14.
+- **Viết chặt và viết lược**: *of a tragedy or of a serious crime* (chặt), *of a tragedy or serious crime* (lược, mượn văn nói). Lược không phải sai. Viết Task 2 nên giữ dạng chặt.
+- **Đọc theo nội dung, không soi từng cụm**: bài E có *the visitors* đúng vì *aliens* đã được nhắc trước đó. Quy trình hai bước của thầy:
+  1. kiểm đếm được / không đếm được và hòa hợp chủ ngữ với động từ;
+  2. đọc lại mạch đoạn văn để biết danh từ đã được xác định chưa.
 
-Bài: C (10 dòng), E (10 lỗi).
+Bài: C (10 dòng), E (10 lỗi). Đáp án và lời giải theo phần chữa của Buổi 9; chỗ lệch với sách thì ghi "đáp án bài thi".
 
-## Ngày 5 · Từ vựng: chuyển động và giao thông (C1&C2 Unit 8, bài A–D)
+## Ngày 5 · Từ vựng: chuyển động và giao thông (C1&C2 Unit 8, bài A–D; Buổi 9, chặng 3–5)
 
-- 14 từ, chia hai buổi, ưu tiên động từ và danh từ dùng được trong IELTS (Writing Task 1 và 2 về giao thông, di cư; Listening Part 1 và 2):
-  - nhóm đi lại: *commute, destination, route, approach, accelerate, descend, migrate*;
-  - nhóm người và chuyển động: *emigrate, immigrant, refugee, wander, slip, grab, legroom*.
-  - Danh sách chốt khi viết file, kiểm tra số lần xuất hiện trong Cam 18.
-- Phân biệt từ gần nghĩa theo cách sách dạy: *emigrate / immigrate / migrate*, *slip / slide / skid / trip*, *wander / roam / drift*.
-- Bài: A (chọn lọc), B (đoạn 3 và 5), C (đoạn *Let the plane take the strain*), D (chọn lọc).
-- Chưa có ghi chú lớp: không có câu chuyện hay mẹo của thầy cho ngày này. Bài giảng theo phương pháp chung: câu chuyện trước, tự đoán trước khi đưa quy tắc, có hình minh họa.
+**Cách lọc từ của thầy** (chặng 4–5): chia hai mức.
+- **Học để dùng**: *ascend, descend, accelerate, commute, destination, route*.
+- **Chỉ cần nhận ra**: *clamber*, các động từ tả dáng đi hẹp như *creep, stride, hop*. *immigrant, refugee* có thật nhưng IELTS ít hỏi thẳng về nhập cư.
+
+**14 từ, hai buổi**, ưu tiên động từ và danh từ:
+- Buổi 1, chuyển động: *grab, slip, wander, approach, accelerate, ascend, descend*. Ở đây *slip* là người trượt chân, khác *skid* (bánh xe trượt) và *trip over* (vấp vào vật cản).
+- Buổi 2, giao thông: *commute, destination, route, migrate, legroom, pedestrian, cargo*. *route* đọc /ruːt/ theo Anh–Anh.
+- Danh sách chốt khi viết file, kiểm tra số lần xuất hiện trong Cam 18. *recognize*: *clamber, creep, stride* (nếu đưa vào).
+
+**Phân tích từ theo cách thầy chữa bài** (lời giảng dạy cách nghĩ, không chỉ cho nghĩa):
+1. Nhìn chủ thể để chọn động từ:
+   - tên trộm đi rón rén: *crept*, không phải *stepped*;
+   - người trượt trên sàn: *slipped*; xe trượt bánh: *skidded*;
+   - mời khách: *Step this way* (cụm cố định).
+2. Giới từ đi kèm: *emigrate from*, *migrate to*, *commute to and from work*.
+3. Cặp từ dễ nhầm (bài D):
+   - *quay / pier*; *pedestrian / passer-by*;
+   - *steer* (lái xe, tàu) / *pilot* (lái máy bay); *hitchhiker / hiker*;
+   - *single / return* (Anh–Anh; *round trip* là Anh–Mỹ); *load / cargo*.
+4. Mẹo nhớ của thầy: *velocity* là chữ v của vận tốc trong môn Vật lý.
+5. Phát âm thầy sửa: *clutched* /klʌtʃt/, *leapt* /lept/, *roam*, *bounce*, *quay* /kiː/, *the 1950s* đọc *the nineteen fifties*.
+
+**Bài**: A (chọn lọc, theo đáp án đã chữa), B (đoạn 1–4), C (đoạn *Officeways*), D (chọn lọc).
+
+**Không dạy ở ngày này**: mệnh đề rút gọn chung chủ ngữ (*clutching a baby*) và quá khứ hoàn thành với *before*. Hai điểm này chỉ nêu ngắn trong lời giải câu A3 và A16, vì không phải trọng tâm của tuần.
 
 ## Ngày 6 · Đọc: An ideal city (Cam 18 Test 2 Passage 3, câu 27–40)
 
@@ -138,6 +164,14 @@ Lời thoại giữ nguyên, câu hỏi thay hoàn toàn. Không lặp lại 10 
 11. *catch the bus*: sách ghi *catch a/the bus* đều được. Bài A câu 3 chỉ cho chọn *bus / the bus* nên đáp án là *the bus*. Lý do của thầy (tuyến cố định, giờ cố định) giữ làm cách nhớ.
 12. *coffee*: không đếm được khi nói chất (bột, đồ uống nói chung), đếm được khi gọi một cốc (*two coffees, please*). Bài B câu 3 dùng nghĩa chất.
 
+13. "Tránh `many`, `much`, `a lot of` trong Writing" là quá tay. *many* và *much* vẫn dùng bình thường trong văn học thuật (*many countries*, *much of the population*); *a lot of / lots of* thì thân mật hơn. Giữ ý chính của thầy: nói cụ thể việc gì, bao nhiêu thì tốt hơn nói chung chung là nhiều hay ít.
+14. "Nói *the government of a country*, không nói *the government of the country*" là sai. *the government of the country* đúng khi đã biết là nước nào. Quy tắc đúng: danh từ đi sau *of / for* tự chọn mạo từ theo nghĩa của nó. *the loss of privacy*: *privacy* là khái niệm chung. *the population of the city*: thành phố đã xác định.
+15. *quay* và *key* đọc giống nhau (/kiː/). Không có chuyện một từ âm dài, một từ âm ngắn.
+16. "Có *before* thì người bản xứ hầu như luôn dùng quá khứ hoàn thành" là quá tay. Vì *before* đã cho biết thứ tự nên quá khứ đơn cũng đúng và rất thường gặp (*They marched for two days before they came…*). Quá khứ hoàn thành nhấn vào việc đã kéo dài hoặc đã xong trước đó. Bài A câu 16 giữ đáp án *had marched*.
+17. *indoors* là trạng từ (*stay indoors*), *indoor* là tính từ (*an indoor pool*). Không phải "có s hay không tùy ngữ cảnh".
+18. Bài C dòng 7 (*under a most stress*): đáp án sách bỏ *a*. Cách nói tự nhiên là *under the most stress*, nhưng bài chỉ cho bỏ một chữ. Lời giải ghi rõ điều này.
+19. Ví dụ *I like him, wanting to dance with him* không tự nhiên. Không dùng ví dụ này. Mệnh đề rút gọn chỉ minh họa bằng câu của bài: *A man ran from the burning house, clutching a baby in his arms.*
+
 ## Tuần 5 (ghi lại để không lẫn)
 
-Buổi 8 gồm câu điều kiện 0–3, hỗn hợp 3–2 và 2–3, đảo ngữ; B2 Unit 9 bài C, G, H, I; C1&C2 Unit 10 bài A–D (*assert, insist on, confide in, disclose, convey, jargon, vague, ambiguous…*). Nội dung này là nguồn cho Tuần 5 (The Media). Bài kiểm tra 5 chuyên đề ngữ pháp và 5 unit từ vựng là Week 6 của syllabus.
+Buổi 9, chặng 5–7 (câu điều kiện 0, 1, 2, 3; `if` chỉ là liên từ "nếu" khác câu điều kiện) và Buổi 8 gồm câu điều kiện 0–3, hỗn hợp 3–2 và 2–3, đảo ngữ; B2 Unit 9 bài C, G, H, I; C1&C2 Unit 10 bài A–D (*assert, insist on, confide in, disclose, convey, jargon, vague, ambiguous…*). Nội dung này là nguồn cho Tuần 5 (The Media). Khi làm Tuần 5 cần chỉnh: "were = 0%, was = 5–10%" không phải quy tắc chuẩn (were trang trọng hơn và bắt buộc trong *If I were you*); *If I am becoming a good student* không tự nhiên. Bài kiểm tra 5 chuyên đề ngữ pháp và 5 unit từ vựng là Week 6 của syllabus.
