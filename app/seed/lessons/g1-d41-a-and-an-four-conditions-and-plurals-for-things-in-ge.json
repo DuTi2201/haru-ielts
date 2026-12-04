@@ -388,7 +388,7 @@
        "gap": true
       },
       {
-       "say": "Câu đầu giới thiệu chiếc xe lần đầu. Sang câu sau, người nghe đã biết là xe nào, nên dùng the."
+       "say": "Câu đầu giới thiệu chiếc xe lần đầu. Sang câu sau, người nghe đã biết là xe nào, nên dùng đờ."
       },
       {
        "say": "Thứ tư: chưa xác định. Người nghe chưa biết đó là cái nào.",
@@ -452,7 +452,7 @@
        "gap": true
       },
       {
-       "say": "Vì vậy, học thuộc lần đầu dùng ây, lần hai dùng the là chưa đủ. Ngữ cảnh đã cho biết là cái nào thì dùng the, kể cả khi mới nhắc lần đầu.",
+       "say": "Vì vậy, học thuộc lần đầu dùng ây, lần hai dùng đờ là chưa đủ. Ngữ cảnh đã cho biết là cái nào thì dùng đờ, kể cả khi mới nhắc lần đầu.",
        "show": "rule"
       }
      ]
@@ -502,7 +502,7 @@
        "gap": true
       },
       {
-       "say": "Câu sau vẫn là cars, không có the. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.",
+       "say": "Câu sau vẫn là cars, không có đờ. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.",
        "show": "rule"
       }
      ]
@@ -597,7 +597,7 @@
      "headword": "cancel",
      "lines": [
       {
-       "say": "Từ thứ ba: hủy. Câu ví dụ có the, vì chuyến tàu cuối là một chuyến đã xác định."
+       "say": "Từ thứ ba: hủy. Câu ví dụ có đờ, vì chuyến tàu cuối là một chuyến đã xác định."
       }
      ]
     },
@@ -974,7 +974,7 @@
        "show": "q2"
       },
       {
-       "say": "Câu ba: giới thiệu chiếc xe đạp của mình, rồi nhắc lại nó bằng the."
+       "say": "Câu ba: giới thiệu chiếc xe đạp của mình, rồi nhắc lại nó bằng đờ."
       },
       {
        "en": "I have a bike too, but the bike is quite old.",
@@ -992,7 +992,7 @@
        "show": "q4"
       },
       {
-       "say": "Kể về một chiếc, nhắc lần đầu: ây hoặc en. Nói chung về một loại phương tiện: số nhiều. Nhắc lại chiếc đã nói: the. Hãy viết lại bốn câu này cho đúng với chính bạn.",
+       "say": "Kể về một chiếc, nhắc lần đầu: ây hoặc en. Nói chung về một loại phương tiện: số nhiều. Nhắc lại chiếc đã nói: đờ. Hãy viết lại bốn câu này cho đúng với chính bạn.",
        "show": "rule"
       }
      ]

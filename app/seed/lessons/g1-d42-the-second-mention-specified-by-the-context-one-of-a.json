@@ -319,11 +319,11 @@
      "hook": "Nhiều chiếc vé thì có dùng the được không?",
      "lines": [
       {
-       "say": "Bạn mua mấy chiếc vé tàu, rồi phát hiện vé bị sai. Câu sau, bạn có viết the trước chữ vé ở số nhiều được không?",
+       "say": "Bạn mua mấy chiếc vé tàu, rồi phát hiện vé bị sai. Câu sau, bạn có viết đờ trước chữ vé ở số nhiều được không?",
        "show": "hook"
       },
       {
-       "say": "Buổi này học the cho cả số ít và số nhiều, rồi những cách một danh từ được xác định mà không cần nhắc lại."
+       "say": "Buổi này học đờ cho cả số ít và số nhiều, rồi những cách một danh từ được xác định mà không cần nhắc lại."
       }
      ]
     },
@@ -360,7 +360,7 @@
      },
      "lines": [
       {
-       "say": "Lỗi hay gặp nhất với the: nghĩ the chỉ đi với số ít. Bắt đầu với một chiếc xe. Câu đầu giới thiệu, câu sau nhắc lại.",
+       "say": "Lỗi hay gặp nhất với đờ: nghĩ đờ chỉ đi với số ít. Bắt đầu với một chiếc xe. Câu đầu giới thiệu, câu sau nhắc lại.",
        "show": "a1"
       },
       {
@@ -369,7 +369,7 @@
        "gap": true
       },
       {
-       "say": "Giờ là nhiều chiếc vé. Câu sau vẫn dùng the, vì người nghe đã biết là những chiếc vé nào.",
+       "say": "Giờ là nhiều chiếc vé. Câu sau vẫn dùng đờ, vì người nghe đã biết là những chiếc vé nào.",
        "show": "a2"
       },
       {
@@ -387,7 +387,7 @@
        "gap": true
       },
       {
-       "say": "Đã xác định thì dùng the. Số ít, số nhiều hay danh từ không đếm được đều vậy.",
+       "say": "Đã xác định thì dùng đờ. Số ít, số nhiều hay danh từ không đếm được đều vậy.",
        "show": "rule"
       }
      ]
@@ -427,7 +427,7 @@
      },
      "lines": [
       {
-       "say": "Có khi danh từ mới xuất hiện lần đầu mà vẫn dùng the. Con chó nào? Con chó canh chính ngôi nhà của tôi, không phải con chó nhà hàng xóm.",
+       "say": "Có khi danh từ mới xuất hiện lần đầu mà vẫn dùng đờ. Con chó nào? Con chó canh chính ngôi nhà của tôi, không phải con chó nhà hàng xóm.",
        "show": "c1"
       },
       {
@@ -436,7 +436,7 @@
        "gap": true
       },
       {
-       "say": "Đồ uống nào? Đồ uống ở Việt Nam. Danh từ số nhiều, vẫn có the.",
+       "say": "Đồ uống nào? Đồ uống ở Việt Nam. Danh từ số nhiều, vẫn có đờ.",
        "show": "c2"
       },
       {
@@ -454,7 +454,7 @@
        "gap": true
       },
       {
-       "say": "Một danh từ khác trong câu đã cho biết là cái nào, thì dùng the, kể cả khi mới nhắc lần đầu. Tiếng Việt cũng xác định như vậy, nhưng không có mạo từ tương đương the, nên người Việt rất hay quên the khi viết.",
+       "say": "Một danh từ khác trong câu đã cho biết là cái nào, thì dùng đờ, kể cả khi mới nhắc lần đầu. Tiếng Việt cũng xác định như vậy, nhưng không có mạo từ tương đương đờ, nên người Việt rất hay quên đờ khi viết.",
        "show": "rule"
       }
      ]
@@ -508,7 +508,7 @@
        "recap": false
       },
       {
-       "say": "Hai người nói về hai chính phủ khác nhau, mà ai cũng dùng the. Vì sao? Mỗi người hiểu ngầm đó là chính phủ nước mình. Người nói đã xác định giúp người nghe.",
+       "say": "Hai người nói về hai chính phủ khác nhau, mà ai cũng dùng đờ. Vì sao? Mỗi người hiểu ngầm đó là chính phủ nước mình. Người nói đã xác định giúp người nghe.",
        "show": "rule"
       }
      ]
@@ -557,7 +557,7 @@
        "gap": true
       },
       {
-       "say": "Câu sau nói về số tiền nào? Chính khoản hoàn thuế vừa nói, nên dùng the.",
+       "say": "Câu sau nói về số tiền nào? Chính khoản hoàn thuế vừa nói, nên dùng đờ.",
        "show": "n2"
       },
       {
@@ -575,7 +575,7 @@
        "gap": true
       },
       {
-       "say": "Các câu nối với nhau qua danh từ, không qua động từ. Đó là một phần của tiêu chí liên kết trong IELTS Writing. Bỏ the ở đây là đứt mạch của đoạn văn.",
+       "say": "Các câu nối với nhau qua danh từ, không qua động từ. Đó là một phần của tiêu chí liên kết trong IELTS Writing. Bỏ đờ ở đây là đứt mạch của đoạn văn.",
        "show": "rule"
       }
      ]
@@ -621,7 +621,7 @@
      "headword": "navigate",
      "lines": [
       {
-       "say": "Từ cuối: tìm đường. Câu ví dụ có the, vì đó là thành phố bạn đang ở."
+       "say": "Từ cuối: tìm đường. Câu ví dụ có đờ, vì đó là thành phố bạn đang ở."
       }
      ]
     },
@@ -629,7 +629,7 @@
      "kind": "recap",
      "lines": [
       {
-       "say": "Vé bị sai: the tickets, có the dù là số nhiều. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
+       "say": "Vé bị sai: the tickets, có đờ dù là số nhiều. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
        "show": "title"
       }
      ]
@@ -639,7 +639,7 @@
      "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.",
      "lines": [
       {
-       "say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học thứ duy nhất và các nhóm có the.",
+       "say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học thứ duy nhất và các nhóm có đờ.",
        "show": "title"
       }
      ]
@@ -677,11 +677,11 @@
      "hook": "the moon thì có the, sao Mars thì không: vì sao?",
      "lines": [
       {
-       "say": "Người ta nói the moon, the sun, nhưng lại nói Mars, Jupiter, không có the. Vì sao lại khác nhau như vậy?",
+       "say": "Người ta nói the moon, the sun, nhưng lại nói Mars, Jupiter, không có đờ. Vì sao lại khác nhau như vậy?",
        "show": "hook"
       },
       {
-       "say": "Buổi này học thứ duy nhất, các nhóm luôn có the, rồi một mẹo cho bài nghe."
+       "say": "Buổi này học thứ duy nhất, các nhóm luôn có đờ, rồi một mẹo cho bài nghe."
       }
      ]
     },
@@ -711,7 +711,7 @@
      },
      "lines": [
       {
-       "say": "Mặt trăng, mặt trời, trái đất, biển: với con người, mỗi thứ chỉ có một, nên luôn có the.",
+       "say": "Mặt trăng, mặt trời, trái đất, biển: với con người, mỗi thứ chỉ có một, nên luôn có đờ.",
        "show": "u1"
       },
       {
@@ -725,7 +725,7 @@
        "gap": true
       },
       {
-       "say": "Còn sao Hỏa, sao Mộc thì không có the. Nhìn từ xa, trái đất cũng chỉ là một chấm sáng giữa hàng tỷ thiên thể. Chỉ những thứ gắn với đời sống con người mới thành duy nhất; các hành tinh khác chỉ có tên riêng.",
+       "say": "Còn sao Hỏa, sao Mộc thì không có đờ. Nhìn từ xa, trái đất cũng chỉ là một chấm sáng giữa hàng tỷ thiên thể. Chỉ những thứ gắn với đời sống con người mới thành duy nhất; các hành tinh khác chỉ có tên riêng.",
        "show": "u2"
       },
       {
@@ -734,7 +734,7 @@
        "gap": true
       },
       {
-       "say": "Mặt trời, mặt trăng, trái đất, biển: có the. Tên các hành tinh khác: không có the.",
+       "say": "Mặt trời, mặt trăng, trái đất, biển: có đờ. Tên các hành tinh khác: không có đờ.",
        "show": "rule"
       }
      ]
@@ -786,7 +786,7 @@
      },
      "lines": [
       {
-       "say": "Một số nhóm thường đi với the, không cần xét ngữ cảnh. Nhóm một: chơi nhạc cụ.",
+       "say": "Một số nhóm thường đi với đờ, không cần xét ngữ cảnh. Nhóm một: chơi nhạc cụ.",
        "show": "g1"
       },
       {
@@ -804,7 +804,7 @@
        "gap": true
       },
       {
-       "say": "Nhóm ba: thập kỷ. Những năm chín mươi là từ năm một nghìn chín trăm chín mươi đến hết năm chín mươi chín. Luôn có the đứng trước, đuôi ét đứng sau.",
+       "say": "Nhóm ba: thập kỷ. Những năm chín mươi là từ năm một nghìn chín trăm chín mươi đến hết năm chín mươi chín. Luôn có đờ đứng trước, đuôi ét đứng sau.",
        "show": "g3"
       },
       {
@@ -813,7 +813,7 @@
        "gap": true
       },
       {
-       "say": "Nhóm bốn: the cộng một tính từ để chỉ một nhóm người, như người giàu, người già. Cụm này mang nghĩa số nhiều nhưng không thêm đuôi ét.",
+       "say": "Nhóm bốn: đờ cộng một tính từ để chỉ một nhóm người, như người giàu, người già. Cụm này mang nghĩa số nhiều nhưng không thêm đuôi ét.",
        "show": "g4"
       },
       {
@@ -822,7 +822,7 @@
        "gap": true
       },
       {
-       "say": "Nhóm năm: đại dương, biển, sông, dãy núi, cùng một số vùng như đồng bằng sông Cửu Long. Châu lục thì ngược lại: không có the.",
+       "say": "Nhóm năm: đại dương, biển, sông, dãy núi, cùng một số vùng như đồng bằng sông Cửu Long. Châu lục thì ngược lại: không có đờ.",
        "show": "g5"
       },
       {
@@ -837,7 +837,7 @@
        "recap": false
       },
       {
-       "say": "Năm nhóm này có the. Châu lục, thành phố và một ngọn núi đơn lẻ thì không có the.",
+       "say": "Năm nhóm này có đờ. Châu lục, thành phố và một ngọn núi đơn lẻ thì không có đờ.",
        "show": "rule"
       }
      ]
@@ -856,7 +856,7 @@
      "headword": "platform",
      "lines": [
       {
-       "say": "Từ thứ hai: sân ga. Số của sân ga đứng phía sau và không có the."
+       "say": "Từ thứ hai: sân ga. Số của sân ga đứng phía sau và không có đờ."
       }
      ]
     },
@@ -874,7 +874,7 @@
      "headword": "port",
      "lines": [
       {
-       "say": "Từ thứ tư: cảng biển. Đề nghe cho hai từ thì the cộng một danh từ vẫn nằm trong giới hạn."
+       "say": "Từ thứ tư: cảng biển. Đề nghe cho hai từ thì đờ cộng một danh từ vẫn nằm trong giới hạn."
       }
      ]
     },
@@ -883,7 +883,7 @@
      "headword": "coast",
      "lines": [
       {
-       "say": "Từ cuối: bờ biển. Câu ví dụ có the, vì đó là bờ biển của vùng đang nói tới."
+       "say": "Từ cuối: bờ biển. Câu ví dụ có đờ, vì đó là bờ biển của vùng đang nói tới."
       }
      ]
     },
@@ -950,7 +950,7 @@
        "show": "q1"
       },
       {
-       "say": "Câu hai: nhắc lại chiếc phà bằng the. Cảnh nào? Cảnh trên chuyến phà đó, nên cũng có the."
+       "say": "Câu hai: nhắc lại chiếc phà bằng đờ. Cảnh nào? Cảnh trên chuyến phà đó, nên cũng có đờ."
       },
       {
        "en": "The ferry was slow, but the views were beautiful.",
@@ -977,7 +977,7 @@
        "show": "q4"
       },
       {
-       "say": "Nhắc lần đầu: ây. Nhắc lại, hay xác định bằng cụm phía sau: the. Thứ duy nhất như mặt trời, biển: the. Hãy kể lại chuyến đi của chính bạn theo bốn bước này.",
+       "say": "Nhắc lần đầu: ây. Nhắc lại, hay xác định bằng cụm phía sau: đờ. Thứ duy nhất như mặt trời, biển: đờ. Hãy kể lại chuyến đi của chính bạn theo bốn bước này.",
        "show": "rule"
       }
      ]
@@ -986,7 +986,7 @@
      "kind": "recap",
      "lines": [
       {
-       "say": "Mặt trăng có the vì duy nhất với con người; sao Hỏa thì không. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
+       "say": "Mặt trăng có đờ vì duy nhất với con người; sao Hỏa thì không. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
        "show": "title"
       }
      ]

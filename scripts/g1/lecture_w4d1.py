@@ -14,6 +14,8 @@ only as not the way to say one likes cars in general.
 Narration: the single letters a and an cannot be read by the voices on their own; the narration calls them "mạo từ ây"
 and "mạo từ en" and the English examples carry them inside English sentences.
 
+Narration: the article the is called "mạo từ đờ" when the Vietnamese voice reads it on its own (it read "thể" for the).
+
 Pronunciations: Oxford Learner's Dictionaries, British English, read 2026-12-05. A word without a checked entry has none.
 """
 
@@ -104,7 +106,7 @@ SITTING_1 = [
         {"say": "Thứ hai: số ít. Một chiếc xe, không phải nhiều chiếc.", "show": "c2"},
         {"say": "Thứ ba: nhắc tới lần đầu. Nghe hai câu này.", "show": "c3"},
         {"en": "I have a car. The car is red.", "vi": "Tôi có một chiếc ô tô. Chiếc xe màu đỏ.", "gap": True},
-        {"say": "Câu đầu giới thiệu chiếc xe lần đầu. Sang câu sau, người nghe đã biết là xe nào, nên dùng the."},
+        {"say": "Câu đầu giới thiệu chiếc xe lần đầu. Sang câu sau, người nghe đã biết là xe nào, nên dùng đờ."},
         {"say": "Thứ tư: chưa xác định. Người nghe chưa biết đó là cái nào.", "show": "c4"},
         {"en": "There's a bus stop near here.", "vi": "Gần đây có một trạm xe buýt.", "gap": True},
         {"say": "Thiếu một điều kiện là không dùng mạo từ ây. Đủ cả bốn mới dùng.", "show": "rule"},
@@ -116,7 +118,7 @@ SITTING_1 = [
         {"en": "There's a good café in this town.", "vi": "Thị trấn này có một quán cà phê ngon.", "gap": True},
         {"say": "Bây giờ hai người đang đứng ở góc phố, quán ở ngay đó. Bạn mới nhắc tới quán lần đầu, nhưng chỗ đứng đã cho biết là quán nào.", "show": "k2"},
         {"en": "The café on the corner is pretty good.", "vi": "Quán cà phê ở góc phố khá ngon.", "gap": True},
-        {"say": "Vì vậy, học thuộc lần đầu dùng ây, lần hai dùng the là chưa đủ. Ngữ cảnh đã cho biết là cái nào thì dùng the, kể cả khi mới nhắc lần đầu.", "show": "rule"},
+        {"say": "Vì vậy, học thuộc lần đầu dùng ây, lần hai dùng đờ là chưa đủ. Ngữ cảnh đã cho biết là cái nào thì dùng đờ, kể cả khi mới nhắc lần đầu.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Quy tắc vàng", "title": "Nói chung thì dùng số nhiều",
      "data": {"rows": GENERAL, "rule": "Nói chung về một loại vật đếm được: cách tự nhiên nhất là số nhiều, không mạo từ, dù nhắc lần thứ mấy."}, "lines": [
@@ -124,7 +126,7 @@ SITTING_1 = [
         {"en": "I have a car. The car is red.", "vi": "Tôi có một chiếc ô tô. Chiếc xe màu đỏ.", "gap": True, "recap": False},
         {"say": "Cặp thứ hai nói về ô tô nói chung. Để ý câu thứ hai.", "show": "g2"},
         {"en": "I like cars. Cars are very useful.", "vi": "Tôi thích ô tô. Ô tô rất có ích.", "gap": True},
-        {"say": "Câu sau vẫn là cars, không có the. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.", "show": "rule"},
+        {"say": "Câu sau vẫn là cars, không có đờ. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "fix_pairs", "eyebrow": "Ba cách nói", "title": "Câu nào nói đúng ý mình?",
      "data": {"rows": THREE, "rule": "Thích nói chung: số nhiều. Muốn có một chiếc: mạo từ ây."}, "lines": [
@@ -139,7 +141,7 @@ SITTING_1 = [
     ]},
     {"kind": "word", "headword": "board", "lines": [{"say": "Năm động từ của buổi này đều về đi lại. Từ thứ nhất: lên tàu, lên xe, lên máy bay."}]},
     {"kind": "word", "headword": "delay", "lines": [{"say": "Từ thứ hai: làm chậm, hoãn lại. Thường gặp ở thể bị động, khi chuyến bay bị hoãn."}]},
-    {"kind": "word", "headword": "cancel", "lines": [{"say": "Từ thứ ba: hủy. Câu ví dụ có the, vì chuyến tàu cuối là một chuyến đã xác định."}]},
+    {"kind": "word", "headword": "cancel", "lines": [{"say": "Từ thứ ba: hủy. Câu ví dụ có đờ, vì chuyến tàu cuối là một chuyến đã xác định."}]},
     {"kind": "word", "headword": "rent", "lines": [{"say": "Từ thứ tư: thuê nhà, thuê xe. Câu ví dụ có mạo từ ây: một chiếc xe, nhắc lần đầu."}]},
     {"kind": "word", "headword": "overtake", "lines": [{"say": "Từ cuối: vượt một xe đang đi cùng chiều."}]},
     {"kind": "recap", "lines": [
@@ -199,11 +201,11 @@ SITTING_2 = [
         {"en": "I usually take a bus to work.", "vi": "Tôi thường đi làm bằng xe buýt.", "gap": True, "show": "q1"},
         {"say": "Câu hai: nói chung về xe buýt, nên dùng số nhiều."},
         {"en": "Buses are cheap, but they are often late.", "vi": "Xe buýt rẻ nhưng hay trễ.", "gap": True, "show": "q2"},
-        {"say": "Câu ba: giới thiệu chiếc xe đạp của mình, rồi nhắc lại nó bằng the."},
+        {"say": "Câu ba: giới thiệu chiếc xe đạp của mình, rồi nhắc lại nó bằng đờ."},
         {"en": "I have a bike too, but the bike is quite old.", "vi": "Tôi cũng có xe đạp, nhưng chiếc xe khá cũ.", "gap": True, "show": "q3"},
         {"say": "Câu bốn: một chuyến đi cụ thể, với hai cụm quen vừa học."},
         {"en": "Last week I had to take a taxi because I had a headache.", "vi": "Tuần trước tôi phải đi taxi vì bị đau đầu.", "gap": True, "show": "q4"},
-        {"say": "Kể về một chiếc, nhắc lần đầu: ây hoặc en. Nói chung về một loại phương tiện: số nhiều. Nhắc lại chiếc đã nói: the. Hãy viết lại bốn câu này cho đúng với chính bạn.", "show": "rule"},
+        {"say": "Kể về một chiếc, nhắc lần đầu: ây hoặc en. Nói chung về một loại phương tiện: số nhiều. Nhắc lại chiếc đã nói: đờ. Hãy viết lại bốn câu này cho đúng với chính bạn.", "show": "rule"},
     ]},
     {"kind": "recap", "lines": [
         {"say": "Một trường đại học: âm đầu giống từ you, nên dùng mạo từ ây. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},

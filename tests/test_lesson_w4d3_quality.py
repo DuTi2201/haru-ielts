@@ -149,7 +149,7 @@ def test_gate_the_class_examples_are_taught_in_their_corrected_form():
         (s1, "The love I have for my family is very strong"),  # corrected from "The love for him"
         (s1, "a speck of dust"),  # corrected from "a grain of dust"
         (s1, "There's a hair in my soup"),  # a hair is right for one strand
-        (s2, "Children go to school at six"),
+        (s2, "Children start school at the age of six"),
         (s2, "I went to the school to see the head teacher"),
         (s2, "I go to work by bus"),
         (s2, "Cars cause pollution"),

@@ -14,6 +14,8 @@ than "a grain of dust"; "Vegetable can be a great source of nutrition" and "mult
 The day's book items (A 2, 5, 8, 9; B 3, 9) are not read out: no cricket, prison, chemistry, listening to music, being out
 of coffee or sleeping at night in the lectures.
 
+Narration: the article the is called "mạo từ đờ" when the Vietnamese voice reads it on its own (it read "thể" for the).
+
 Pronunciations: Oxford Learner's Dictionaries, British English, read 2026-12-05.
 """
 
@@ -66,14 +68,14 @@ MATERIAL = [
 ]
 
 PURPOSE = [
-    {"key": "p1", "icon": "book", "head": "Đi học", "en": "Children go to school at six.", "vi": "Là học sinh: không mạo từ."},
+    {"key": "p1", "icon": "book", "head": "Đi học", "en": "Children start school at the age of six.", "vi": "Là học sinh: không mạo từ."},
     {"key": "p2", "icon": "user_icon", "head": "Đến ngôi trường", "en": "I went to the school to see the head teacher.", "vi": "Là khách: the school."},
     {"key": "p3", "icon": "plus_heart", "head": "Đi chữa bệnh", "en": "She went to hospital after the accident.", "vi": "Là bệnh nhân, kiểu Anh: không mạo từ."},
     {"key": "p4", "icon": "car", "head": "Đi lại", "en": "I go to work by bus.", "vi": "go home, on foot, by train: không mạo từ."},
 ]
 
 STEPS = [
-    {"key": "s1", "head": "Bước 1", "en": "Traffic is a big problem in big cities.", "vi": "Nhóm không mạo từ? Có: dừng ở đây."},
+    {"key": "s1", "head": "Bước 1", "en": "Traffic is a big problem in big cities.", "vi": "Nhóm không mạo từ, dùng theo nghĩa chung? Có: không mạo từ."},
     {"key": "s2", "head": "Bước 2", "en": "The traffic on our street is getting worse.", "vi": "Đã xác định? Có: the."},
     {"key": "s3", "head": "Bước 3 · nói chung", "en": "Cars cause pollution.", "vi": "Chưa xác định, nói chung: số nhiều."},
     {"key": "s4", "head": "Bước 3 · một cái", "en": "I bought a car last year.", "vi": "Một cái, nhắc lần đầu: a / an."},
@@ -88,7 +90,7 @@ ANSWER = [
 
 SITTING_1 = [
     {"kind": "title", "hook": "Education is important hay The education is important?", "lines": [
-        {"say": "Bạn mở đầu bài viết: giáo dục là điều quan trọng. Có cần the trước chữ giáo dục không?", "show": "hook"},
+        {"say": "Bạn mở đầu bài viết: giáo dục là điều quan trọng. Có cần đờ trước chữ giáo dục không?", "show": "hook"},
         {"say": "Buổi này học khi nào không dùng mạo từ nào cả: với khái niệm nói chung, rồi với chất liệu và đồ dạng hạt."},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Bản chất", "title": "Một từ, ba nghĩa",
@@ -96,21 +98,21 @@ SITTING_1 = [
               "rule": "Khái niệm nói chung: không mạo từ. Một nền, một quá trình: a. Đã xác định: the."}, "lines": [
         {"say": "Thử với chữ giáo dục. Nghĩa thứ nhất: giáo dục nói chung, một khái niệm. Không có mạo từ nào cả.", "show": "e1"},
         {"en": "Education is important.", "vi": "Giáo dục là điều quan trọng.", "gap": True},
-        {"say": "Nghĩa thứ hai: việc học hành của một người, như một nền tảng người đó có được. Lúc này đếm được, có mạo từ ây.", "show": "e2"},
+        {"say": "Nghĩa thứ hai: việc học hành của một người, như một nền tảng người đó có được. Lúc này dùng với mạo từ ây, thường kèm một tính từ, nhưng không có số nhiều.", "show": "e2"},
         {"en": "She had a good education.", "vi": "Cô ấy được học hành tử tế.", "gap": True},
-        {"say": "Nghĩa thứ ba: việc học của chính cô ấy, đã được xác định bằng cụm phía sau. Dùng the.", "show": "e3"},
-        {"en": "The education she received was excellent.", "vi": "Việc học cô ấy nhận được rất xuất sắc.", "gap": True},
-        {"say": "Cùng một từ, ba cách dùng. Khái niệm nói chung thì không có mạo từ. Mở đầu bài viết bằng chữ giáo dục nói chung, không viết the.", "show": "rule"},
+        {"say": "Nghĩa thứ ba: việc học của chính cô ấy, đã được xác định bằng cụm phía sau. Dùng đờ.", "show": "e3"},
+        {"en": "The education she received was excellent.", "vi": "Nền giáo dục cô ấy được hưởng rất tốt.", "gap": True},
+        {"say": "Cùng một từ, ba cách dùng. Khái niệm nói chung thì không có mạo từ. Mở đầu bài viết bằng chữ giáo dục nói chung, không viết đờ.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Ranh giới", "title": "Trừu tượng mà đã xác định thì dùng the",
      "data": {"rows": ABSTRACT, "rule": "Danh từ trừu tượng nói chung: không mạo từ. Đã xác định bằng ngữ cảnh hay cụm phía sau: the."}, "lines": [
         {"say": "Âm nhạc nói chung giúp bạn thư giãn: không có mạo từ.", "show": "m1"},
         {"en": "Music helps me relax.", "vi": "Âm nhạc giúp tôi thư giãn.", "gap": True},
-        {"say": "Nhạc của một bộ phim cụ thể thì đã được xác định: dùng the.", "show": "m2"},
+        {"say": "Nhạc của một bộ phim cụ thể thì đã được xác định: dùng đờ.", "show": "m2"},
         {"en": "The music in this film is beautiful.", "vi": "Nhạc trong bộ phim này rất hay.", "gap": True},
         {"say": "Tình cảm cũng vậy. Tình yêu nói chung không có mạo từ; tình yêu dành riêng cho gia đình mình thì đã xác định.", "show": "m3"},
         {"en": "The love I have for my family is very strong.", "vi": "Tình yêu tôi dành cho gia đình rất lớn.", "gap": True},
-        {"say": "Môn học và môn thể thao cũng là khái niệm, nên không có mạo từ: giỏi toán, thích bóng đá. Danh từ trừu tượng nói chung không có mạo từ; đã xác định thì dùng the.", "show": "rule"},
+        {"say": "Môn học và môn thể thao cũng là khái niệm, nên không có mạo từ: giỏi toán, thích bóng đá. Danh từ trừu tượng nói chung không có mạo từ; đã xác định thì dùng đờ.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Chất liệu", "title": "Quá nhỏ, quá nhiều để đếm",
      "data": {"cols": ["Nhóm", "Ví dụ", "Ghi nhớ"], "rows": MATERIAL,
@@ -125,13 +127,13 @@ SITTING_1 = [
         {"en": "Her hair is long. There's a hair in my soup.", "vi": "Tóc cô ấy dài. Có một sợi tóc trong bát canh của tôi.", "gap": True},
         {"say": "Hạt nhỏ, dạng bột, hành lý, giao thông: không có mạo từ ây, không thêm đuôi ét. Muốn đếm thì mượn đơn vị.", "show": "rule"},
     ]},
-    {"kind": "word", "headword": "traffic", "lines": [{"say": "Năm danh từ của buổi này đều không đếm được. Từ thứ nhất: giao thông, xe cộ trên đường."}]},
+    {"kind": "word", "headword": "traffic", "lines": [{"say": "Năm danh từ của buổi này đều dùng không đếm được trong câu ví dụ. Từ thứ nhất: giao thông, xe cộ trên đường."}]},
     {"kind": "word", "headword": "luggage", "lines": [{"say": "Từ thứ hai: hành lý. Câu ví dụ đếm bằng đơn vị một kiện."}]},
     {"kind": "word", "headword": "fuel", "lines": [{"say": "Từ thứ ba: nhiên liệu."}]},
     {"kind": "word", "headword": "congestion", "lines": [{"say": "Từ thứ tư: sự ùn tắc. Câu ví dụ đứng đầu câu, không có mạo từ."}]},
     {"kind": "word", "headword": "petrol", "lines": [{"say": "Từ cuối: xăng, cách gọi của người Anh."}]},
     {"kind": "recap", "lines": [
-        {"say": "Giáo dục nói chung: không có the. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
+        {"say": "Giáo dục nói chung: không có đờ. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
     ]},
     {"kind": "end", "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.", "lines": [
         {"say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học nơi chốn theo mục đích, rồi ba bước chọn mạo từ.", "show": "title"},
@@ -140,39 +142,39 @@ SITTING_1 = [
 
 SITTING_2 = [
     {"kind": "title", "hook": "go to school hay go to the school: khác nhau thế nào?", "lines": [
-        {"say": "Trường học đếm được, vậy mà khi nói đi học, người ta không dùng mạo từ trước school. Nhưng có lúc lại dùng the. Khác nhau ở đâu?", "show": "hook"},
+        {"say": "Trường học đếm được, vậy mà khi nói đi học, người ta không dùng mạo từ trước school. Nhưng có lúc lại dùng đờ. Khác nhau ở đâu?", "show": "hook"},
         {"say": "Buổi này học nơi chốn theo mục đích, rồi ba bước để chọn mạo từ cho bất kỳ danh từ nào."},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Mục đích", "title": "Đi học hay đến ngôi trường?",
-     "data": {"rows": PURPOSE, "rule": "Nói về mục đích (đi học, đi chữa bệnh, đi làm, đi lại): không mạo từ. Nói về tòa nhà, với tư cách khách: the."}, "lines": [
-        {"say": "Trẻ em đi học: đây là khái niệm đi học, không phải đến một ngôi trường nào. Không có mạo từ.", "show": "p1"},
-        {"en": "Children go to school at six.", "vi": "Trẻ em đi học lúc sáu tuổi.", "gap": True},
-        {"say": "Phụ huynh đến trường để gặp hiệu trưởng: lúc này là đến một tòa nhà, với tư cách khách. Dùng the.", "show": "p2"},
+     "data": {"rows": PURPOSE, "rule": "Nói về mục đích (đi học, đi chữa bệnh, đi làm) và các cụm đi lại cố định: không mạo từ. Nói về tòa nhà, với tư cách khách: the."}, "lines": [
+        {"say": "Trẻ em bắt đầu đi học: đây là khái niệm đi học, không phải đến một ngôi trường nào. Không có mạo từ.", "show": "p1"},
+        {"en": "Children start school at the age of six.", "vi": "Trẻ em bắt đầu đi học từ năm sáu tuổi.", "gap": True},
+        {"say": "Phụ huynh đến trường để gặp hiệu trưởng: lúc này là đến một tòa nhà, với tư cách khách. Dùng đờ.", "show": "p2"},
         {"en": "I went to the school to see the head teacher.", "vi": "Tôi đến trường để gặp hiệu trưởng.", "gap": True},
-        {"say": "Bệnh viện cũng vậy. Vào viện để chữa bệnh, người Anh không dùng mạo từ; người Mỹ thường dùng the. Đến bệnh viện thăm người ốm thì dùng the.", "show": "p3"},
+        {"say": "Bệnh viện cũng vậy. Vào viện để chữa bệnh, người Anh không dùng mạo từ; người Mỹ thường dùng đờ. Đến bệnh viện thăm người ốm thì dùng đờ.", "show": "p3"},
         {"en": "She went to hospital after the accident.", "vi": "Cô ấy phải vào viện sau vụ tai nạn.", "gap": True},
-        {"say": "Chủ đề của tuần là đi lại. Đi làm, về nhà, đi bộ, đi bằng xe buýt: đều không có mạo từ.", "show": "p4"},
+        {"say": "Chủ đề của tuần là đi lại. Đi làm cũng nói về mục đích. Về nhà, đi bộ, đi bằng xe buýt là các cụm cố định. Tất cả đều không có mạo từ.", "show": "p4"},
         {"en": "I go to work by bus.", "vi": "Tôi đi làm bằng xe buýt.", "gap": True},
         {"en": "We usually go home on foot.", "vi": "Chúng tôi thường đi bộ về nhà.", "gap": True, "recap": False},
-        {"say": "Nói về mục đích thì không có mạo từ. Nói về tòa nhà, hay đến đó với tư cách khách, thì dùng the.", "show": "rule"},
+        {"say": "Nói về mục đích thì không có mạo từ. Nói về tòa nhà, hay đến đó với tư cách khách, thì dùng đờ.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Quy trình", "title": "Ba bước chọn mạo từ",
      "data": {"cols": ["Bước", "Ví dụ", "Hỏi gì"], "rows": STEPS,
               "rule": "Đi đủ ba bước theo thứ tự: nhóm không mạo từ, đã xác định, rồi nói chung hay một cái."}, "lines": [
-        {"say": "Gộp ba ngày lại thành một quy trình. Bước một: danh từ có thuộc nhóm không mạo từ không? Khái niệm chung, chất liệu, nơi chốn theo mục đích. Có thì dừng ở đây.", "show": "s1"},
+        {"say": "Gộp ba ngày lại thành một quy trình. Bước một: danh từ có thuộc nhóm không mạo từ không? Khái niệm chung, chất liệu, nơi chốn theo mục đích. Nếu có, lại đang dùng theo nghĩa chung, thì không dùng mạo từ. Nếu đã được xác định thì sang bước hai.", "show": "s1"},
         {"en": "Traffic is a big problem in big cities.", "vi": "Giao thông là một vấn đề lớn ở các thành phố lớn.", "gap": True},
-        {"say": "Bước hai: nếu không, danh từ đã được xác định chưa? Nhắc lần hai, qua ngữ cảnh, thứ duy nhất, nhóm cố định. Có thì dùng the, số ít hay số nhiều đều vậy.", "show": "s2"},
+        {"say": "Bước hai: nếu không, danh từ đã được xác định chưa? Nhắc lần hai, qua ngữ cảnh, thứ duy nhất, nhóm cố định. Có thì dùng đờ, số ít hay số nhiều đều vậy.", "show": "s2"},
         {"en": "The traffic on our street is getting worse.", "vi": "Giao thông trên phố chúng tôi ngày càng tệ.", "gap": True},
         {"say": "Bước ba: chưa xác định. Nói chung về một loại vật đếm được thì dùng số nhiều.", "show": "s3"},
         {"en": "Cars cause pollution.", "vi": "Ô tô gây ô nhiễm.", "gap": True},
         {"say": "Còn nói về một cái, nhắc lần đầu, thì dùng ây hoặc en theo âm đọc.", "show": "s4"},
         {"en": "I bought a car last year.", "vi": "Năm ngoái tôi mua một chiếc ô tô.", "gap": True},
-        {"say": "Đi đủ ba bước theo thứ tự. Đừng nhảy thẳng tới quy tắc lần đầu ây, lần hai the. Viết xong một đoạn, soát từng danh từ theo ba bước này.", "show": "rule"},
+        {"say": "Đi đủ ba bước theo thứ tự. Đừng nhảy thẳng tới quy tắc lần đầu ây, lần hai đờ. Viết xong một đoạn, soát từng danh từ theo ba bước này.", "show": "rule"},
     ]},
     {"kind": "word", "headword": "cycle", "lines": [{"say": "Trước câu Speaking, học năm động từ cho bài viết về giao thông. Từ thứ nhất: đạp xe."}]},
     {"kind": "word", "headword": "emit", "lines": [{"say": "Từ thứ hai: thải ra. Danh từ của nó, khí thải, thường dùng ở số nhiều."}]},
-    {"kind": "word", "headword": "pollute", "lines": [{"say": "Từ thứ ba: làm ô nhiễm. Câu ví dụ có the, vì không khí là thứ đã xác định quanh ta."}]},
-    {"kind": "word", "headword": "invest", "lines": [{"say": "Từ thứ tư: đầu tư. Luôn đi cùng giới từ in."}]},
+    {"kind": "word", "headword": "pollute", "lines": [{"say": "Từ thứ ba: làm ô nhiễm. Câu ví dụ có đờ, vì không khí là thứ đã xác định quanh ta."}]},
+    {"kind": "word", "headword": "invest", "lines": [{"say": "Từ thứ tư: đầu tư. Thường đi với giới từ in."}]},
     {"kind": "word", "headword": "reduce", "lines": [{"say": "Từ cuối: giảm. Câu ví dụ có hai danh từ không đếm được, không có mạo từ."}]},
     {"kind": "scene", "visual": "speaking_answer", "eyebrow": "IELTS Speaking Part 3", "title": "Bàn về khái niệm chung",
      "data": {"question": "Should cities spend more money on public transport?", "question_vi": "Thành phố có nên chi nhiều tiền hơn cho giao thông công cộng không?",
@@ -187,12 +189,12 @@ SITTING_2 = [
         {"en": "Traffic is a serious problem, and cars pollute the air.", "vi": "Giao thông là vấn đề nghiêm trọng, và ô tô làm ô nhiễm không khí.", "gap": True, "show": "q2"},
         {"say": "Câu ba: xe buýt nói chung ở số nhiều, đi làm bằng xe buýt thì không có mạo từ."},
         {"en": "Buses reduce congestion, and many people go to work by bus.", "vi": "Xe buýt giảm ùn tắc, và nhiều người đi làm bằng xe buýt.", "gap": True, "show": "q3"},
-        {"say": "Câu bốn: xe buýt của thành phố tôi, đã xác định, nên dùng the."},
+        {"say": "Câu bốn: xe buýt của thành phố tôi, đã xác định, nên dùng đờ."},
         {"en": "In my city, the buses are old and slow.", "vi": "Ở thành phố tôi, xe buýt cũ và chậm.", "gap": True, "show": "q4"},
-        {"say": "Khái niệm chung: không mạo từ. Nói chung về một loại vật: số nhiều. Thứ đã xác định: the. Hãy trả lời câu hỏi này bằng ý kiến của chính bạn.", "show": "rule"},
+        {"say": "Khái niệm chung: không mạo từ. Nói chung về một loại vật: số nhiều. Thứ đã xác định: đờ. Hãy trả lời câu hỏi này bằng ý kiến của chính bạn.", "show": "rule"},
     ]},
     {"kind": "recap", "lines": [
-        {"say": "Đi học thì không có mạo từ; đến ngôi trường với tư cách khách thì dùng the. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
+        {"say": "Đi học thì không có mạo từ; đến ngôi trường với tư cách khách thì dùng đờ. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
     ]},
     {"kind": "end", "next": "Tiếp theo: học thẻ và từ, làm bài, rồi buổi 3 để xếp câu, nghe chép và viết.", "lines": [
         {"say": "Hết phần giảng của ngày ba. Bạn học các thẻ và từ trong app, làm bài, rồi sang buổi ba để xếp câu, nghe chép và viết về giao thông công cộng.", "show": "title"},

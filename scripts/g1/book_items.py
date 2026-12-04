@@ -619,7 +619,7 @@ SECTIONS += [
         "People play «…» in South Africa, Australia and Sri Lanka. | cricket | the cricket | a cricket | Môn thể thao nói chung → không mạo từ: play cricket, play football.",
         "The robber was sent to «…» for a total of three years. | prison | the prison | a prison | be sent to prison: bị đi tù, nói về mục đích, khái niệm → không mạo từ. the prison là chính tòa nhà nhà tù.",
         "I like to listen to «…» in my free time. | music | the music | a music | Âm nhạc nói chung → không mạo từ. the music chỉ dùng khi đã xác định (the music in this film).",
-        "My favourite subject at school is «…». | chemistry | the chemistry | a chemistry | Môn học → không mạo từ. the chemistry chỉ dùng khi nói một mối liên hệ hay phản ứng cụ thể (the chemistry between them).",
+        "My favourite subject at school is «…». | chemistry | the chemistry | a chemistry | Môn học → không mạo từ. the chemistry thường dùng khi nói một mối liên hệ hay một ngành cụ thể (the chemistry between them, the chemistry of carbon).",
     ]),
     (43, "A3B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ».", "choice", [
         "We're out of «…» coffee, so could you get some from the supermarket? | không cần từ | a | an | the | coffee ở đây là cà phê bột, một chất như cát hay gạo → không đếm được, không mạo từ. two coffees chỉ dùng khi gọi hai cốc.",
