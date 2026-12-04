@@ -633,7 +633,7 @@
      "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.",
      "lines": [
       {
-       "say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học khi nào dùng mạo từ en thay cho mạo từ ây, và các cụm quen có hai mạo từ này.",
+       "say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học khi nào dùng mạo từ en thay cho mạo từ ây, cùng các cụm quen có hai mạo từ này.",
        "show": "title"
       }
      ]
@@ -766,7 +766,7 @@
        "gap": true
       },
       {
-       "say": "Chín phần mười từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm, và nhìn âm đầu tiên.",
+       "say": "Chín phần mười từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm rồi nhìn âm đầu tiên.",
        "show": "rule"
       }
      ]
@@ -838,7 +838,7 @@
        "gap": true
       },
       {
-       "say": "Thứ tư: một khả năng, và một vinh dự. Honour đọc như đã học, chữ hát không đọc, nên dùng en.",
+       "say": "Thứ tư: một khả năng hay một vinh dự. Honour đọc như đã học, chữ hát không đọc, nên dùng en.",
        "show": "p4"
       },
       {
@@ -1020,7 +1020,7 @@
   },
   {
    "title_vi": "Buổi 3 · vận dụng: xếp câu, gõ, nghe chép, viết",
-   "can_do_vi": "Sau buổi này bạn tự xếp và gõ đúng câu có a / an và số nhiều nói chung, nghe chép được câu có a / an, và viết vài câu về cách bạn đi lại.",
+   "can_do_vi": "Sau buổi này bạn tự xếp và gõ đúng câu có a / an và số nhiều nói chung, nghe chép được câu có a / an rồi viết vài câu về cách bạn đi lại.",
    "use_vi": "Mạo từ không có chỗ cho tùy chọn: ngữ cảnh quyết định. Writing Task 2 nói chung về một loại vật bằng số nhiều (Cars cause pollution), không viết a car hay the car. Listening: khi không nghe rõ âm s cu",
    "vocab": [],
    "check": [
