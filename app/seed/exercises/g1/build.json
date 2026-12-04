@@ -12305,6 +12305,227 @@
    "tips_vi": []
   },
   {
+   "id": "G1D37KLT-1",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (1/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "( ㉠ ) provided for all staff",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "training"
+     ],
+     "common_errors_vi": "`all employees get training – even temporary staff`. Chữ quanh chỗ trống: sau là `provided`, trước là đầu dòng: cần một danh từ chỉ thứ được cung cấp."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-2",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (2/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "( ㉠ ) during weekdays at all Milo's Restaurants",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "discount"
+     ],
+     "common_errors_vi": "`you can get a discount at any of their restaurants`; cuối tuần thì không (`Even at weekends? No`)."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-3",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (3/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "( ㉠ ) provided after midnight",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "taxi"
+     ],
+     "common_errors_vi": "`after midnight, the company will pay for you to get a taxi home`."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-4",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (4/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "Must care about maintaining a high standard of ( ㉠ ).",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "service"
+     ],
+     "common_errors_vi": "`a really high level of service`; chị xác nhận `that will be equally important at Milo's`. Sau `standard of` cần một danh từ."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-5",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (5/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "Must have a qualification in ( ㉠ ).",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "English"
+     ],
+     "common_errors_vi": "`you'll need to have a certificate in English`. Viết hoa chữ E như trong bài (tên ngôn ngữ)."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-6",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (6/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "Location: ( ㉠ ) Street",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Wivenhoe"
+     ],
+     "common_errors_vi": "`The first one is in Wivenhoe Street`. Chị đánh vần `W-I-V-E-N-H-O-E`: ghép đúng từng chữ cái."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-7",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (7/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "Making sure ( ㉠ ) is clean",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "equipment"
+     ],
+     "common_errors_vi": "`checking all the procedures for cleaning the equipment are being followed`. `is clean` là số ít, nên equipment (không đếm được), không phải procedures."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-8",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (8/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "Starting salary: £ ( ㉠ ) per hour",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "9.75",
+      "£9.75"
+     ],
+     "common_errors_vi": "`to begin with, you'd be getting £9.75`. Hai con số còn lại là bẫy: 9.50 (việc cũ) và 11.25 (sau ba tháng)."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-9",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (9/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "Maintaining stock and organising ( ㉠ )",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "deliveries"
+     ],
+     "common_errors_vi": "`sorting out all the deliveries`. Giữ nguyên số nhiều: `delivery` là sai dạng từ."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D37KLT-10",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Sách · Gõ đáp án: ghi chú về công việc ở Milo's Restaurants (một từ, hoặc một từ và/hoặc một số) (10/10)",
+   "points": 3,
+   "instruction_vi": "Sau khi nghe và chọn đáp án ở bài nghe, gõ lại từ đúng như trong đề thật: chép đúng từ trong bài, đúng chính tả, giữ nguyên số nhiều. Câu 8 gõ con số (dấu £ đã in sẵn trong ghi chú).",
+   "text": "No work on a ( ㉠ ) once a month",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Sunday"
+     ],
+     "common_errors_vi": "`you do get one Sunday off every four weeks`. Thứ Hai là ngày nhà hàng đóng cửa mỗi tuần."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
    "id": "G1D8KV2-1",
    "skill": "build",
    "type": "write_fill",

@@ -567,3 +567,5 @@ SECTIONS += [
 from day35 import SECTIONS as _S35  # noqa: E402  (Week 3 · Day 5: Destination C1&C2 Unit 6, exercises A-D)
 
 SECTIONS += _S35
+from day37 import SECTIONS as _S37  # noqa: E402  (Week 3 · Day 7: Working at Milo's Restaurants, typed answers)
+SECTIONS += _S37

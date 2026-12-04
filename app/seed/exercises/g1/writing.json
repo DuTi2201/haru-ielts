@@ -1045,6 +1045,32 @@
    ]
   },
   {
+   "id": "G1D37M1",
+   "skill": "writing",
+   "type": "write_essay",
+   "number": "M1",
+   "title_vi": "Câu của tôi · Tuần 3 · Ngày 7",
+   "points": 5,
+   "instruction_vi": "Viết 3–5 câu về công việc đầu tiên bạn muốn có: bạn muốn công ty cung cấp những phúc lợi nào và bạn sẽ làm gì để được nhận. Dùng ít nhất ba từ của bài (provide, vacancy, requirement, reference, employee, responsibility...) và ít nhất một câu với will. Gõ bằng bàn phím tiếng Anh. Đúng sai chưa quan trọng: quan trọng là câu nói về chính bạn và dùng từ bạn chọn.",
+   "limits": {
+    "min": 8,
+    "max": 50
+   },
+   "prompt_en": "Write 3–5 sentences about the first job you would like: what the company will provide and what you will do to get it.",
+   "framework_vi": [
+    "Chọn 5 đến 10 từ bạn thích nhất trong bài hôm nay.",
+    "Nghĩ điều bạn muốn nói về chính mình, bằng tiếng Việt cũng được.",
+    "Gõ hai câu có dùng ít nhất hai từ đã chọn; từ C1 thì thêm một từ B2 đồng nghĩa ở câu kia."
+   ],
+   "model_answer_en": "Next year I am going to look for a vacancy at a hotel. I think the company will provide training for every new employee, and I will ask my teacher for a reference. My main responsibility will be to welcome guests, so good English is a requirement.",
+   "model_note_vi": "Bài mẫu chỉ là một ví dụ. Câu của bạn phải đúng với bạn.",
+   "checklist_vi": [
+    "Mỗi câu có chủ ngữ và động từ đã chia.",
+    "Có dùng từ của bài hôm nay, đúng từ loại.",
+    "Câu nói về chính bạn, không chép câu mẫu."
+   ]
+  },
+  {
    "id": "G1D8M1",
    "skill": "writing",
    "type": "write_essay",

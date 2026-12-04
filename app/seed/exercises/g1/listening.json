@@ -1073,6 +1073,475 @@
    ]
   },
   {
+   "id": "G1D37L1",
+   "skill": "listening",
+   "type": "listen_interview",
+   "title_vi": "Nghe kỹ · Working at Milo's Restaurants (Part 1, câu 1–10)",
+   "instruction_vi": "Nghe một nhân viên tuyển dụng nói chuyện với người đang tìm việc ở nhà hàng. Đọc ghi chú trước khi nghe, nghe lại bao nhiêu lần cũng được. Trong đề thật bạn tự điền một từ hoặc một con số; ở đây chọn đáp án đúng trước, bài sau gõ lại. Âm thanh do app đọc lại lời thoại.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "F",
+      "text": "So, I understand you're interested in restaurant work?",
+      "vi": "Vậy là tôi hiểu anh quan tâm đến công việc nhà hàng?"
+     },
+     {
+      "speaker": "M",
+      "text": "Yes. I've got a bit of experience and I can provide references.",
+      "vi": "Vâng. Tôi có một chút kinh nghiệm và có thể cung cấp thư giới thiệu."
+     },
+     {
+      "speaker": "F",
+      "text": "That's good. I can check all that later. Now, Milo's Restaurants have some vacancies at the moment. They're a really good company to work for. Lots of benefits.",
+      "vi": "Tốt quá. Chuyện đó tôi sẽ kiểm tra sau. Bây giờ, chuỗi nhà hàng Milo's đang có một số vị trí tuyển dụng. Đó là một công ty rất tốt để làm việc, có nhiều phúc lợi."
+     },
+     {
+      "speaker": "M",
+      "text": "Oh right.",
+      "vi": "À vâng."
+     },
+     {
+      "speaker": "F",
+      "text": "Yes. They've got a very good reputation for looking after staff. For example, all employees get training – even temporary staff.",
+      "vi": "Vâng. Họ có tiếng rất tốt về việc chăm lo cho nhân viên. Ví dụ, mọi nhân viên đều được đào tạo, kể cả nhân viên tạm thời."
+     },
+     {
+      "speaker": "M",
+      "text": "Oh really? That's quite unusual, isn't it?",
+      "vi": "Thật à? Như vậy khá hiếm, đúng không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Certainly is.",
+      "vi": "Đúng là hiếm."
+     },
+     {
+      "speaker": "M",
+      "text": "And do staff get free uniforms too?",
+      "vi": "Còn nhân viên có được phát đồng phục miễn phí không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Um ... you just need to wear a white T-shirt and black trousers, it says here. So I guess not ... But another benefit of working for a big company like this is that you can get a discount at any of their restaurants.",
+      "vi": "Ừm... ở đây ghi là anh chỉ cần mặc áo phông trắng và quần đen. Nên chắc là không... Nhưng một phúc lợi khác khi làm cho một công ty lớn như thế này là anh được giảm giá ở bất kỳ nhà hàng nào của họ."
+     },
+     {
+      "speaker": "M",
+      "text": "Even at weekends?",
+      "vi": "Cả vào cuối tuần ạ?"
+     },
+     {
+      "speaker": "F",
+      "text": "No, but you'll be working then anyway.",
+      "vi": "Không, nhưng dù sao anh cũng sẽ đi làm vào lúc đó."
+     },
+     {
+      "speaker": "M",
+      "text": "Oh yes. I suppose so. Most of their restaurants are in the city centre, aren't they? So, easy to get to by bus?",
+      "vi": "À đúng. Chắc vậy. Phần lớn nhà hàng của họ ở trung tâm thành phố, đúng không? Vậy đi xe buýt tới đó dễ chứ?"
+     },
+     {
+      "speaker": "F",
+      "text": "Yes. That's right. But if you have to do a late shift and finish work after midnight, the company will pay for you to get a taxi home.",
+      "vi": "Vâng, đúng vậy. Nhưng nếu anh phải làm ca muộn và tan làm sau nửa đêm, công ty sẽ trả tiền để anh đi taxi về nhà."
+     },
+     {
+      "speaker": "M",
+      "text": "I probably won't need one. I think I'd use my bike.",
+      "vi": "Chắc tôi sẽ không cần. Tôi nghĩ tôi sẽ đi xe đạp."
+     },
+     {
+      "speaker": "F",
+      "text": "OK. Now, they do have some quite specific requirements for the kind of person they're looking for. Milo's is a young, dynamic company and they're really keen on creating a strong team. It's really important that you can fit in and get on well with everyone.",
+      "vi": "Được rồi. Bây giờ, họ có một số yêu cầu khá cụ thể về kiểu người họ tìm. Milo's là một công ty trẻ, năng động, và họ rất chú trọng xây dựng một đội ngũ mạnh. Điều rất quan trọng là anh hòa nhập được và hòa thuận với mọi người."
+     },
+     {
+      "speaker": "M",
+      "text": "Yeah. I've got no problem with that. It sounds good, actually. The last place I worked for was quite demanding too. We had to make sure we gave a really high level of service.",
+      "vi": "Vâng. Tôi không có vấn đề gì với chuyện đó. Nghe cũng hay đấy chứ. Nơi tôi làm gần nhất cũng khá khắt khe. Chúng tôi phải đảm bảo phục vụ ở mức rất cao."
+     },
+     {
+      "speaker": "F",
+      "text": "That's good to hear because that will be equally important at Milo's. I know they want people who have an eye for detail.",
+      "vi": "Vậy thì tốt, vì điều đó cũng quan trọng không kém ở Milo's. Tôi biết họ muốn những người tinh ý với chi tiết."
+     },
+     {
+      "speaker": "M",
+      "text": "That's fine. I'm very used to working in that kind of environment.",
+      "vi": "Được thôi. Tôi rất quen với môi trường làm việc như vậy."
+     },
+     {
+      "speaker": "F",
+      "text": "Perfect. So the only other thing that's required is good communication skills, so you'll need to have a certificate in English.",
+      "vi": "Tuyệt. Vậy yêu cầu duy nhất còn lại là kỹ năng giao tiếp tốt, nên anh sẽ cần có chứng chỉ tiếng Anh."
+     },
+     {
+      "speaker": "M",
+      "text": "Sure.",
+      "vi": "Chắc chắn rồi."
+     },
+     {
+      "speaker": "F",
+      "text": "OK. Let's have a look at the current job vacancies at Milo's. The first one is in Wivenhoe Street.",
+      "vi": "Được rồi. Ta xem các vị trí đang tuyển ở Milo's. Vị trí đầu tiên ở phố Wivenhoe."
+     },
+     {
+      "speaker": "M",
+      "text": "Sorry, where?",
+      "vi": "Xin lỗi, ở đâu ạ?"
+     },
+     {
+      "speaker": "F",
+      "text": "Wivenhoe. W-I-V-E-N-H-O-E. It's quite central, just off Cork Street.",
+      "vi": "Wivenhoe. W-I-V-E-N-H-O-E. Khá gần trung tâm, ngay cạnh phố Cork."
+     },
+     {
+      "speaker": "M",
+      "text": "Oh right.",
+      "vi": "À vâng."
+     },
+     {
+      "speaker": "F",
+      "text": "They're looking for a breakfast supervisor.",
+      "vi": "Họ đang tìm một người giám sát ca bữa sáng."
+     },
+     {
+      "speaker": "M",
+      "text": "That would be OK.",
+      "vi": "Vậy thì được."
+     },
+     {
+      "speaker": "F",
+      "text": "So you're probably familiar with the kind of responsibilities involved. Obviously checking that all the portions are correct, etc., and then things like checking all the procedures for cleaning the equipment are being followed.",
+      "vi": "Vậy chắc anh quen với những trách nhiệm của vị trí này. Dĩ nhiên là kiểm tra các suất ăn đều đúng quy cách, v.v., rồi những việc như kiểm tra mọi quy trình vệ sinh thiết bị có đang được tuân thủ."
+     },
+     {
+      "speaker": "M",
+      "text": "OK. And what about the salary? In my last job I was getting £9.50 per hour. I was hoping to get a bit more than that.",
+      "vi": "Vâng. Còn lương thì sao ạ? Ở công việc trước tôi nhận 9,50 bảng một giờ. Tôi hy vọng được hơn một chút."
+     },
+     {
+      "speaker": "F",
+      "text": "Well, to begin with, you'd be getting £9.75 but that goes up to £11.25 after three months.",
+      "vi": "Ừ, lúc đầu anh sẽ nhận 9,75 bảng, nhưng sau ba tháng sẽ tăng lên 11,25 bảng."
+     },
+     {
+      "speaker": "M",
+      "text": "That's not too bad. And I suppose it's a very early start?",
+      "vi": "Cũng không tệ. Và chắc là bắt đầu rất sớm?"
+     },
+     {
+      "speaker": "F",
+      "text": "Mmm. That's the only unattractive thing about this job. But then you have the afternoons and evenings free. So the restaurant starts serving breakfast from 7 a.m. And you'd have to be there at 5.30 to set everything up. But you'd be finished at 12.30.",
+      "vi": "Ừm. Đó là điểm duy nhất kém hấp dẫn của công việc này. Nhưng đổi lại anh rảnh cả buổi chiều và buổi tối. Nhà hàng bắt đầu phục vụ bữa sáng từ bảy giờ. Anh phải có mặt lúc 5 giờ 30 để chuẩn bị mọi thứ. Nhưng 12 giờ 30 là anh xong."
+     },
+     {
+      "speaker": "M",
+      "text": "Mmm. Well, as you say, there are advantages to that.",
+      "vi": "Ừm. Vâng, như chị nói, như vậy cũng có cái lợi."
+     },
+     {
+      "speaker": "F",
+      "text": "Now, you might also be interested in the job at the City Road branch. That's for a junior chef, so again a position of responsibility.",
+      "vi": "Bây giờ, có thể anh cũng quan tâm đến công việc ở chi nhánh City Road. Đó là vị trí phụ bếp, nên cũng là một vị trí có trách nhiệm."
+     },
+     {
+      "speaker": "M",
+      "text": "I might prefer that, actually.",
+      "vi": "Thật ra tôi có thể thích việc đó hơn."
+     },
+     {
+      "speaker": "F",
+      "text": "Right, well obviously this role would involve supporting the sous chef and other senior staff. And you'd be responsible for making sure there's enough stock each week – and sorting out all the deliveries.",
+      "vi": "Được, dĩ nhiên vai trò này gồm hỗ trợ bếp phó và các nhân viên cấp cao khác. Và anh sẽ chịu trách nhiệm đảm bảo mỗi tuần đủ hàng tồn, và sắp xếp tất cả các đợt giao hàng."
+     },
+     {
+      "speaker": "M",
+      "text": "I've never done that before, but I imagine it's fairly straightforward, once you get the hang of it.",
+      "vi": "Tôi chưa từng làm việc đó, nhưng tôi nghĩ cũng khá đơn giản, một khi đã quen tay."
+     },
+     {
+      "speaker": "F",
+      "text": "Yes, and you'd be working alongside more experienced staff to begin with, so I'm sure it wouldn't be a problem. The salary's slightly higher here. It's an annual salary of £23,000.",
+      "vi": "Vâng, và lúc đầu anh sẽ làm cùng những nhân viên nhiều kinh nghiệm hơn, nên tôi chắc sẽ không thành vấn đề. Lương ở đây cao hơn một chút. Đó là mức lương năm 23.000 bảng."
+     },
+     {
+      "speaker": "M",
+      "text": "Right.",
+      "vi": "Vâng."
+     },
+     {
+      "speaker": "F",
+      "text": "I know that if they like you, it's likely you'll be promoted quite quickly. So that's worth thinking about.",
+      "vi": "Tôi biết nếu họ ưng anh, nhiều khả năng anh sẽ được thăng chức khá nhanh. Nên cũng đáng để cân nhắc."
+     },
+     {
+      "speaker": "M",
+      "text": "Yes. It does sound interesting. What are the hours like?",
+      "vi": "Vâng. Nghe thú vị đấy. Giờ làm thế nào ạ?"
+     },
+     {
+      "speaker": "F",
+      "text": "The usual, I think. There's a lot of evening and weekend work, but they're closed on Mondays. But you do get one Sunday off every four weeks. So would you like me to send off your ...",
+      "vi": "Bình thường, tôi nghĩ vậy. Có nhiều ca buổi tối và cuối tuần, nhưng họ đóng cửa vào thứ Hai. Và cứ bốn tuần anh được nghỉ một ngày Chủ nhật. Vậy anh có muốn tôi gửi đi..."
+     }
+    ]
+   },
+   "questions": [
+    {
+     "id": "G1D37L1Q1",
+     "prompt_en": "Câu 1 · Phúc lợi: ( ) provided for all staff",
+     "options": [
+      {
+       "id": "1",
+       "text": "uniforms"
+      },
+      {
+       "id": "2",
+       "text": "training"
+      },
+      {
+       "id": "3",
+       "text": "meals"
+      },
+      {
+       "id": "4",
+       "text": "references"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`all employees get training – even temporary staff`: training được cung cấp cho mọi nhân viên (`all staff` = `all employees`). Bẫy: uniforms là điều anh ấy hỏi, và chị trả lời `I guess not`; references là việc anh ấy sẽ cung cấp, không phải công ty.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q2",
+     "prompt_en": "Câu 2 · Phúc lợi: ( ) during weekdays at all Milo's Restaurants",
+     "options": [
+      {
+       "id": "1",
+       "text": "bonus"
+      },
+      {
+       "id": "2",
+       "text": "holiday"
+      },
+      {
+       "id": "3",
+       "text": "overtime"
+      },
+      {
+       "id": "4",
+       "text": "discount"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "`you can get a discount at any of their restaurants` (`all Milo's Restaurants` = `any of their restaurants`). Anh hỏi `Even at weekends?` và chị đáp `No`, nên chỉ giảm giá vào ngày thường (`during weekdays`). Nghe hết cả hai lượt thoại trước khi chốt.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q3",
+     "prompt_en": "Câu 3 · Phúc lợi: ( ) provided after midnight",
+     "options": [
+      {
+       "id": "1",
+       "text": "bus"
+      },
+      {
+       "id": "2",
+       "text": "bike"
+      },
+      {
+       "id": "3",
+       "text": "taxi"
+      },
+      {
+       "id": "4",
+       "text": "meal"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`after midnight, the company will pay for you to get a taxi home`: công ty trả tiền (`provided`) cho taxi. Bẫy: bus là cách đến nhà hàng; bike là điều anh ấy tự định dùng (`I think I'd use my bike`), không phải công ty cung cấp.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q4",
+     "prompt_en": "Câu 4 · Người cần có: must care about maintaining a high standard of ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "hygiene"
+      },
+      {
+       "id": "2",
+       "text": "detail"
+      },
+      {
+       "id": "3",
+       "text": "teamwork"
+      },
+      {
+       "id": "4",
+       "text": "service"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "Anh nói nơi làm trước phải `give a really high level of service`; chị đáp `that will be equally important at Milo's`: tiêu chuẩn cao về service. Bẫy: detail là một yêu cầu khác (`an eye for detail`); teamwork là yêu cầu ở câu đứng trước (`a strong team`).",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q5",
+     "prompt_en": "Câu 5 · Người cần có: must have a qualification in ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "catering"
+      },
+      {
+       "id": "2",
+       "text": "English"
+      },
+      {
+       "id": "3",
+       "text": "management"
+      },
+      {
+       "id": "4",
+       "text": "communication"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`you'll need to have a certificate in English` (`qualification` = `certificate`). Bẫy: `good communication skills` là lý do, không phải môn của chứng chỉ.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q6",
+     "prompt_en": "Câu 6 · Vị trí đầu tiên ở ( ) Street",
+     "options": [
+      {
+       "id": "1",
+       "text": "Cork"
+      },
+      {
+       "id": "2",
+       "text": "City"
+      },
+      {
+       "id": "3",
+       "text": "Wivenhoe"
+      },
+      {
+       "id": "4",
+       "text": "Milo"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`The first one is in Wivenhoe Street`, rồi chị đánh vần `W-I-V-E-N-H-O-E`. Bẫy: Cork Street chỉ là phố bên cạnh (`just off Cork Street`); City Road là chi nhánh của việc thứ hai.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q7",
+     "prompt_en": "Câu 7 · Trách nhiệm: making sure ( ) is clean",
+     "options": [
+      {
+       "id": "1",
+       "text": "equipment"
+      },
+      {
+       "id": "2",
+       "text": "procedures"
+      },
+      {
+       "id": "3",
+       "text": "uniforms"
+      },
+      {
+       "id": "4",
+       "text": "portions"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`checking all the procedures for cleaning the equipment are being followed`: thứ phải sạch là equipment. Bẫy: portions (suất ăn) chỉ phải đúng quy cách; procedures là thứ được tuân thủ, không phải thứ được làm sạch. Cũng để ý: chỗ trống đi với `is`, nên cần danh từ số ít.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q8",
+     "prompt_en": "Câu 8 · Lương khởi điểm: £ ( ) per hour",
+     "options": [
+      {
+       "id": "1",
+       "text": "23,000"
+      },
+      {
+       "id": "2",
+       "text": "9.50"
+      },
+      {
+       "id": "3",
+       "text": "9.75"
+      },
+      {
+       "id": "4",
+       "text": "11.25"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`to begin with, you'd be getting £9.75`. Bẫy ba con số: 9.50 là lương ở công việc cũ của anh; 11.25 là mức sau ba tháng (`goes up to`); 23,000 là lương năm của việc thứ hai.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q9",
+     "prompt_en": "Câu 9 · Trách nhiệm: maintaining stock and organising ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "orders"
+      },
+      {
+       "id": "2",
+       "text": "shifts"
+      },
+      {
+       "id": "3",
+       "text": "deliveries"
+      },
+      {
+       "id": "4",
+       "text": "staff"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`making sure there's enough stock each week – and sorting out all the deliveries` (`organising` = `sorting out`). Khi gõ lại, giữ đúng số nhiều: deliveries.",
+     "tags": []
+    },
+    {
+     "id": "G1D37L1Q10",
+     "prompt_en": "Câu 10 · Điều kiện: no work on a ( ) once a month",
+     "options": [
+      {
+       "id": "1",
+       "text": "Sunday"
+      },
+      {
+       "id": "2",
+       "text": "Friday"
+      },
+      {
+       "id": "3",
+       "text": "Monday"
+      },
+      {
+       "id": "4",
+       "text": "Saturday"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`they're closed on Mondays. But you do get one Sunday off every four weeks` (`once a month` = `every four weeks`). Bẫy: thứ Hai là ngày nhà hàng đóng cửa mọi tuần, không phải ngày nghỉ mỗi tháng một lần.",
+     "tags": []
+    }
+   ]
+  },
+  {
    "id": "G1D11L1",
    "skill": "listening",
    "type": "listen_interview",
