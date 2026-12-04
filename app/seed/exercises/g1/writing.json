@@ -737,6 +737,49 @@
    ]
   },
   {
+   "id": "G1D42M1",
+   "skill": "writing",
+   "type": "write_essay",
+   "number": "M1",
+   "title_vi": "Câu của tôi · Tuần 4 · Ngày 2",
+   "points": 5,
+   "instruction_vi": "Kể về một chuyến đi biển hoặc đi thành phố khác. Viết ba, bốn câu: nhắc một thứ lần đầu rồi nhắc lại bằng the, một danh từ xác định bằng cụm phía sau (the hotel we stayed in), và một thứ duy nhất hoặc một tên riêng có the (the sea, the coast, the Mekong Delta). Gõ bằng bàn phím tiếng Anh. Đúng sai chưa quan trọng: quan trọng là câu nói về chính bạn.",
+   "limits": {
+    "min": 8,
+    "max": 40
+   },
+   "prompt_en": "Describe a trip you took to the sea or to another city. Write three or four sentences.",
+   "framework_vi": [
+    "Nghĩ điều bạn muốn nói trước, bằng tiếng Việt cũng được.",
+    "Tự hỏi: việc đó nằm ở đâu trên trục thời gian?",
+    "Chọn thì theo câu trả lời đó rồi mới viết."
+   ],
+   "model_answer_en": "Last summer we took a ferry to an island near Ha Long. The ferry was slow, but the views were beautiful. The hotel we stayed in was right on the coast, and in the evening we watched the sun go down over the sea.",
+   "model_note_vi": "Bài mẫu chỉ là một ví dụ. Câu của bạn phải đúng với bạn.",
+   "checklist_vi": [
+    "Mỗi câu có chủ ngữ và động từ đã chia.",
+    "Thì khớp với điều bạn muốn nói.",
+    "Ngôi thứ ba số ít có -s; sau do/does là nguyên thể."
+   ],
+   "rubric": [
+    {
+     "criterion_vi": "Đúng đề, nội dung là của chính bạn",
+     "max": 1,
+     "note_vi": "Fluency and coherence"
+    },
+    {
+     "criterion_vi": "Nhắc lần đầu: a / an; nhắc lại hoặc xác định bằng cụm phía sau: the; thứ duy nhất: the",
+     "max": 2,
+     "note_vi": "Grammatical range"
+    },
+    {
+     "criterion_vi": "the đúng với số ít và số nhiều; tên riêng đúng (the sea, the coast; Asia, Mars không có the)",
+     "max": 2,
+     "note_vi": "Grammatical accuracy"
+    }
+   ]
+  },
+  {
    "id": "G1D5M1",
    "skill": "writing",
    "type": "write_essay",

@@ -11786,6 +11786,731 @@
    ]
   },
   {
+   "id": "G1D42I1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I1",
+     "options": [
+      {
+       "id": "1",
+       "text": "My dad bought me the car. A car was blue."
+      },
+      {
+       "id": "2",
+       "text": "My dad bought me car. Car was blue."
+      },
+      {
+       "id": "3",
+       "text": "My dad bought me a car. The car was blue."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Lần đầu: a car; câu sau đã biết là xe nào → the car.",
+     "tags": [],
+     "prompt_vi": "Bạn kể: bố mua cho bạn một chiếc xe, chiếc xe màu xanh."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I2",
+     "options": [
+      {
+       "id": "1",
+       "text": "Bags on the floor are mine."
+      },
+      {
+       "id": "2",
+       "text": "The bags on the floor are mine."
+      },
+      {
+       "id": "3",
+       "text": "A bags on the floor are mine."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`on the floor` xác định túi nào → the, dù là số nhiều. a không đi với số nhiều.",
+     "tags": [],
+     "prompt_vi": "Bạn đang chỉ mấy cái túi trên sàn và nói chúng là của bạn."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I3",
+     "options": [
+      {
+       "id": "1",
+       "text": "Vietnam is cheap; the drinks are around one dollar."
+      },
+      {
+       "id": "2",
+       "text": "Vietnam is cheap; the drink are around one dollar."
+      },
+      {
+       "id": "3",
+       "text": "Vietnam is cheap; a drinks are around one dollar."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Đồ uống ở Việt Nam: xác định qua Vietnam → the drinks, số nhiều, động từ are.",
+     "tags": [],
+     "prompt_vi": "Bạn đi du lịch Việt Nam và khen đồ uống ở đó rẻ."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I4",
+     "options": [
+      {
+       "id": "1",
+       "text": "Some people save the money."
+      },
+      {
+       "id": "2",
+       "text": "Some people save a money."
+      },
+      {
+       "id": "3",
+       "text": "Some people save moneys."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "money không đếm được, không đi với a, không thêm s; đã nói ở câu trước → the money.",
+     "tags": [],
+     "prompt_vi": "Bạn viết tiếp sau câu về tiền hoàn thuế: có người để dành số tiền đó."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I5",
+     "options": [
+      {
+       "id": "1",
+       "text": "A moon is bright tonight."
+      },
+      {
+       "id": "2",
+       "text": "Moon is bright tonight."
+      },
+      {
+       "id": "3",
+       "text": "The moon is bright tonight."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Thứ duy nhất trong đời sống con người → the moon.",
+     "tags": [],
+     "prompt_vi": "Bạn ngắm trời đêm và nói trăng hôm nay sáng."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I6",
+     "options": [
+      {
+       "id": "1",
+       "text": "She wants to send people to Mars."
+      },
+      {
+       "id": "2",
+       "text": "She wants to send people to the Mars."
+      },
+      {
+       "id": "3",
+       "text": "She wants to send people to a Mars."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Tên hành tinh (trừ the earth) không có the.",
+     "tags": [],
+     "prompt_vi": "Bạn kể về một nhà khoa học muốn đưa người lên Sao Hỏa."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I7",
+     "options": [
+      {
+       "id": "1",
+       "text": "My sister plays pianos."
+      },
+      {
+       "id": "2",
+       "text": "My sister plays the piano."
+      },
+      {
+       "id": "3",
+       "text": "My sister plays a piano."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Chơi nhạc cụ: play the + nhạc cụ.",
+     "tags": [],
+     "prompt_vi": "Bạn kể em gái bạn biết chơi đàn piano."
+    }
+   ]
+  },
+  {
+   "id": "G1D42I8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 2",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D42I8",
+     "options": [
+      {
+       "id": "1",
+       "text": "The government should help old."
+      },
+      {
+       "id": "2",
+       "text": "The government should help the olds."
+      },
+      {
+       "id": "3",
+       "text": "The government should help the old."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Nhóm người: the + tính từ, không thêm s.",
+     "tags": [],
+     "prompt_vi": "Bạn viết Task 2: chính phủ nên giúp người già."
+    }
+   ]
+  },
+  {
+   "id": "G1D42Q1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q1",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "no word"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chiếc xe đã nhắc ở vế trước → the.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "My dad bought me a bike, but ( ) bike was too small."
+   }
+  },
+  {
+   "id": "G1D42Q2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q2",
+     "options": [
+      {
+       "id": "1",
+       "text": "The"
+      },
+      {
+       "id": "2",
+       "text": "A"
+      },
+      {
+       "id": "3",
+       "text": "no word"
+      },
+      {
+       "id": "4",
+       "text": "An"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`we stayed in` cho biết khách sạn nào → the.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "( ) hotel we stayed in was very quiet."
+   }
+  },
+  {
+   "id": "G1D42Q3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q3",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "no word"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Xác định qua người nói: chính phủ nước mình → the government.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I don't trust anyone, especially ( ) government."
+   }
+  },
+  {
+   "id": "G1D42Q4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q4",
+     "options": [
+      {
+       "id": "1",
+       "text": "A"
+      },
+      {
+       "id": "2",
+       "text": "no word"
+      },
+      {
+       "id": "3",
+       "text": "The"
+      },
+      {
+       "id": "4",
+       "text": "An"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Thứ duy nhất → the sun.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "( ) sun rises in the east."
+   }
+  },
+  {
+   "id": "G1D42Q5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q5",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "no word"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Thập kỷ: in the + năm + s.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Smartphones became popular in ( ) 2010s."
+   }
+  },
+  {
+   "id": "G1D42Q6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q6",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Tên đại dương có the: the Pacific.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Our ship sailed across ( ) Pacific."
+   }
+  },
+  {
+   "id": "G1D42Q7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D42Q7",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "no word"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Tên châu lục không có the.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Japan is in ( ) Asia."
+   }
+  },
+  {
+   "id": "G1D42KA2A-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (1/3)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?",
+   "questions": [
+    {
+     "id": "G1D42KA2A-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "evening"
+      },
+      {
+       "id": "2",
+       "text": "the evening"
+      },
+      {
+       "id": "3",
+       "text": "an evening"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Buổi trong ngày sau in: in the morning, in the afternoon, in the evening. Khác với every evening, at night (không có the).",
+     "tags": [],
+     "prompt_vi": "I love this time in «…» when the sun is going down."
+    }
+   ]
+  },
+  {
+   "id": "G1D42KA2A-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (2/3)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?",
+   "questions": [
+    {
+     "id": "G1D42KA2A-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "bus"
+      },
+      {
+       "id": "2",
+       "text": "the bus"
+      },
+      {
+       "id": "3",
+       "text": "buses"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. Đề chỉ cho chọn bus hoặc the bus, nên đáp án là the bus; bus đứng một mình là sai vì bus đếm được.",
+     "tags": [],
+     "prompt_vi": "It's too far to walk so I think I'll catch «…»."
+    }
+   ]
+  },
+  {
+   "id": "G1D42KA2A-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (3/3)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?",
+   "questions": [
+    {
+     "id": "G1D42KA2A-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "in the 1920"
+      },
+      {
+       "id": "2",
+       "text": "in 1920s"
+      },
+      {
+       "id": "3",
+       "text": "in the 1920s"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Thập kỷ: in the + năm + s. in the 1920s là từ 1920 đến 1929.",
+     "tags": [],
+     "prompt_vi": "Jazz music appeared in America «…»."
+    }
+   ]
+  },
+  {
+   "id": "G1D42KA2B-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (1/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?",
+   "questions": [
+    {
+     "id": "G1D42KA2B-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "không cần từ"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`you asked to borrow` cho biết là chiếc DVD nào → the.",
+     "tags": [],
+     "prompt_vi": "Here's «…» DVD you asked to borrow."
+    }
+   ]
+  },
+  {
+   "id": "G1D42KA2B-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (2/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?",
+   "questions": [
+    {
+     "id": "G1D42KA2B-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      },
+      {
+       "id": "4",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`in your bedroom window` xác định tấm kính nào → the. Ở đây glass là tấm kính cụ thể, không phải chất liệu kính nói chung.",
+     "tags": [],
+     "prompt_vi": "It looks like «…» glass in your bedroom window is cracked."
+    }
+   ]
+  },
+  {
+   "id": "G1D42KA2B-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (3/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?",
+   "questions": [
+    {
+     "id": "G1D42KA2B-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "không cần từ"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Tên biển luôn có the: the Mediterranean (đọc /ˌmedɪtəˈreɪniən/).",
+     "tags": [],
+     "prompt_vi": "Reports are coming in of a major oil spill in «…» Mediterranean."
+    }
+   ]
+  },
+  {
+   "id": "G1D42KA2B-4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (4/4)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?",
+   "questions": [
+    {
+     "id": "G1D42KA2B-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "không cần từ"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Tên hành tinh (trừ the earth) không có the: Venus, Mars, Jupiter.",
+     "tags": [],
+     "prompt_vi": "Do you think that they'll ever send a manned mission to «…» Venus?"
+    }
+   ]
+  },
+  {
    "id": "G1D5KB18-1",
    "skill": "reading",
    "type": "read_cloze",

@@ -1,0 +1,1047 @@
+{
+ "slug": "g1-d42-the-second-mention-specified-by-the-context-one-of-a",
+ "title": "Tuần 4 · Ngày 2 · The: nhắc lần hai, xác định qua ngữ cảnh, thứ duy nhất và các nhóm cố định",
+ "title_en": "The: second mention, specified by the context, one of a kind, and fixed groups",
+ "topic": "Tuần 4 · Giao thông (Transportation)",
+ "track": "beginner",
+ "level": 4,
+ "sort_order": 142,
+ "summary": "Dùng the cho cả danh từ số ít lẫn số nhiều khi danh từ được nhắc lần hai hoặc được xác định qua ngữ cảnh, qua người nói hay qua câu trước; dùng the với thứ duy nhất (the sun, the moon) và các nhóm cố định (nhạc cụ, tổ chức công, thập kỷ, the + tính từ, biển và sông). Thẻ: số ít và số nhiều, nhắc lần hai; xác định qua ngữ cảnh và người nói; thứ duy nhất; các nhóm cố định.",
+ "vocab": [
+  {
+   "headword": "park",
+   "pos": "V",
+   "meaning_vi": "đỗ (xe)",
+   "example_en": "You can't park here.",
+   "example_vi": "Bạn không được đỗ xe ở đây.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/pɑːk/",
+   "note_vi": "park a car: đỗ xe. Danh từ: a car park (bãi đỗ xe, kiểu Anh)."
+  },
+  {
+   "headword": "brake",
+   "pos": "V",
+   "meaning_vi": "phanh",
+   "example_en": "The driver braked suddenly.",
+   "example_vi": "Người lái xe phanh gấp.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/breɪk/",
+   "note_vi": "Động từ và danh từ cùng dạng: brake hard, the brakes. Đừng nhầm với break (làm vỡ), cùng cách đọc."
+  },
+  {
+   "headword": "queue",
+   "pos": "V",
+   "meaning_vi": "xếp hàng",
+   "example_en": "We queued for an hour at the ticket office.",
+   "example_vi": "Chúng tôi xếp hàng một tiếng ở quầy vé.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/kjuː/",
+   "note_vi": "queue for something: xếp hàng chờ. Kiểu Anh dùng queue; kiểu Mỹ nói stand in line."
+  },
+  {
+   "headword": "transport",
+   "pos": "V",
+   "meaning_vi": "vận chuyển, chở",
+   "example_en": "The ship transports cars to Europe.",
+   "example_vi": "Con tàu chở ô tô sang châu Âu.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/trænˈspɔːt/",
+   "note_vi": "Động từ nhấn âm thứ hai: trans-PORT. Danh từ nhấn âm đầu và không đếm được: public transport."
+  },
+  {
+   "headword": "navigate",
+   "pos": "V",
+   "meaning_vi": "tìm đường, điều khiển hướng đi",
+   "example_en": "The app helps you navigate the city.",
+   "example_vi": "Ứng dụng giúp bạn tìm đường trong thành phố.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈnævɪɡeɪt/",
+   "note_vi": "Tìm đường hoặc điều khiển hướng đi. Danh từ: navigation."
+  },
+  {
+   "headword": "ferry",
+   "pos": "N",
+   "meaning_vi": "phà",
+   "example_en": "We took the ferry to the island.",
+   "example_vi": "Chúng tôi đi phà ra đảo.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈferi/",
+   "note_vi": "take the ferry / go by ferry: đi phà."
+  },
+  {
+   "headword": "platform",
+   "pos": "N",
+   "meaning_vi": "sân ga",
+   "example_en": "The train leaves from platform 4.",
+   "example_vi": "Tàu khởi hành từ sân ga số 4.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈplætfɔːm/",
+   "note_vi": "the train leaves from platform 4: số sân ga đứng sau, không có the."
+  },
+  {
+   "headword": "motorway",
+   "pos": "N",
+   "meaning_vi": "đường cao tốc",
+   "example_en": "The motorway was closed after the accident.",
+   "example_vi": "Đường cao tốc bị đóng sau vụ tai nạn.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈməʊtəweɪ/",
+   "note_vi": "Đường cao tốc ở Anh. Kiểu Mỹ: highway hoặc freeway."
+  },
+  {
+   "headword": "harbour",
+   "pos": "N",
+   "meaning_vi": "bến cảng",
+   "example_en": "The boats are in the harbour.",
+   "example_vi": "Thuyền đang ở trong cảng.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈhɑːbə(r)/",
+   "note_vi": "Kiểu Anh viết harbour, kiểu Mỹ viết harbor."
+  },
+  {
+   "headword": "coast",
+   "pos": "N",
+   "meaning_vi": "bờ biển",
+   "example_en": "We drove along the coast.",
+   "example_vi": "Chúng tôi lái xe dọc bờ biển.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/kəʊst/",
+   "note_vi": "on the coast: ở vùng ven biển; along the coast: dọc bờ biển."
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "the · số ít và số nhiều, nhắc lần hai",
+   "meaning_vi": "the dùng cho cả số ít lẫn số nhiều; danh từ được nhắc lần hai thì người nghe đã biết là cái nào",
+   "usage_context_vi": "## the đi với cả số ít và số nhiều\nside: Số ít | My dad bought me a car. The car was blue. | lần hai |\nside: Số nhiều | We bought some tickets, but the tickets were wrong. | lần hai |\n!the không chỉ dành cho số ít. Đã xác định thì số ít, số nhiều, không đếm được đều dùng the.\n## Xác định ngay trong câu\nchips: the hotel we stayed in; the train to Busan; the bags on the floor",
+   "contrasts": [],
+   "example_en": "My dad bought me a car. The car was blue.\nWe bought some tickets, but the tickets were wrong.\nThe hotel we stayed in was lovely.\nThe bags on the floor are mine.",
+   "example_vi": "Bố mua cho tôi một chiếc ô tô. Chiếc xe màu xanh.\nChúng tôi mua mấy cái vé, nhưng vé bị sai.\nKhách sạn chúng tôi ở rất đẹp.\nMấy cái túi trên sàn là của tôi.",
+   "importance": "must",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "My dad bought me a bike, but ( ) bike was too small.",
+    "options": [
+     "the",
+     "a",
+     "an",
+     "no word"
+    ],
+    "why": "Chiếc xe đã nhắc ở vế trước → the."
+   },
+   "step_vi": "Khi nào dùng",
+   "note_vi": "Lỗi người Việt hay mắc: Nghĩ the chỉ đi với số ít: ~~The tickets~~ không sai; ~~Tickets we bought were wrong~~ → The tickets we bought were wrong.",
+   "exam_tip_vi": "Cụm phía sau danh từ (we stayed in, to Busan, on the floor) thường cho biết là cái nào: đó là dấu hiệu dùng the."
+  },
+  {
+   "pattern": "the · xác định qua ngữ cảnh và người nói",
+   "meaning_vi": "Không cần nhắc lần hai: chỗ đứng, câu trước, hay chính người nói cũng đủ cho người nghe biết là cái nào",
+   "usage_context_vi": "## Qua ngữ cảnh trong câu\nstep: my house | I keep my house safe. The dog guarding it is always on alert.\nstep: Vietnam | Vietnam is cheap for tourists; the drinks are around one dollar.\nstep: Hanoi | Many people in Hanoi hate the heat in summer.\n## Qua người nói\nside: Người nói | I don't trust anyone, especially the government. | chính phủ nước mình |\n!Nói giữa một nhóm người nhiều nước, ai cũng hiểu the government là chính phủ nước mình.\n## Qua câu trước: nối câu bằng danh từ\nstep: Câu 1 | Many people get a tax refund every year.\nstep: Câu 2 | Some save the money; others think the amount is too small.",
+   "contrasts": [],
+   "example_en": "I keep my house safe. The dog guarding it is always on alert.\nVietnam is cheap for tourists; the drinks are around one dollar.\nI don't trust anyone, especially the government.\nSome save the money; others think the amount is too small.",
+   "example_vi": "Tôi giữ nhà an toàn. Con chó canh nhà lúc nào cũng cảnh giác.\nViệt Nam rẻ với khách du lịch; đồ uống khoảng một đô la.\nTôi không tin ai cả, nhất là chính phủ.\nCó người để dành số tiền đó; có người cho rằng khoản ấy quá nhỏ.",
+   "importance": "must",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "I don't trust anyone, especially ( ) government.",
+    "options": [
+     "the",
+     "a",
+     "an",
+     "no word"
+    ],
+    "why": "Xác định qua người nói: chính phủ nước mình → the government."
+   },
+   "step_vi": "Ranh giới",
+   "note_vi": "Lỗi người Việt hay mắc: Bỏ the khi câu trước đã xác định: ~~Some save money~~ (khi đang nói về tiền hoàn thuế) → Some save the money.",
+   "exam_tip_vi": "Writing Task 2: nối câu bằng danh từ (a refund → the money → the amount) giúp bài liền mạch, đúng tiêu chí Coherence and Cohesion."
+  },
+  {
+   "pattern": "the · thứ duy nhất",
+   "meaning_vi": "the sun, the moon, the earth, the sea: thứ duy nhất trong đời sống con người; các hành tinh khác không có the",
+   "usage_context_vi": "side: Có the | The moon is bright tonight. | duy nhất với con người |\nside: Không the | Mars is called the red planet. | một hành tinh trong rất nhiều |\nchips: the sun; the moon; the earth; the sea; the sky\n!Mars, Jupiter, Saturn: tên riêng của hành tinh, không có the.",
+   "contrasts": [],
+   "example_en": "The moon is bright tonight.\nThe sun rises in the east.\nMars is called the red planet.\nWe drove along the coast to the sea.",
+   "example_vi": "Tối nay trăng sáng.\nMặt trời mọc ở đằng đông.\nSao Hỏa được gọi là hành tinh đỏ.\nChúng tôi lái xe dọc bờ biển ra biển.",
+   "importance": "normal",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "( ) sun rises in the east.",
+    "options": [
+     "The",
+     "A",
+     "An",
+     "no word"
+    ],
+    "why": "Thứ duy nhất → the sun."
+   },
+   "step_vi": "Khi nào dùng",
+   "note_vi": "Lỗi người Việt hay mắc: Thêm the trước tên hành tinh: ~~the Mars~~, ~~the Jupiter~~ → Mars, Jupiter.",
+   "exam_tip_vi": "Speaking Part 1 về thiên nhiên, bầu trời: the sun, the moon, the stars luôn có the."
+  },
+  {
+   "pattern": "the · các nhóm cố định",
+   "meaning_vi": "Nhạc cụ, tổ chức công, thập kỷ, the + tính từ chỉ nhóm người, biển, sông, vùng: luôn có the; châu lục thì không",
+   "usage_context_vi": "pat: Nhạc cụ | play the + nhạc cụ | She plays the piano.\npat: Tổ chức công | the police, the fire brigade | Call the police!\npat: Thập kỷ | in the + năm + s | in the 1990s\npat: Nhóm người | the + tính từ (không thêm s) | the rich, the old, the young\npat: Biển, sông, vùng, dãy núi | the + tên | the Pacific, the River Thames, the Mekong Delta, the Alps\n## Không có the\nchips: Asia; Europe; Africa; Paris; Mount Everest\n!the 1990s là từ 1990 đến 1999. the rich là người giàu nói chung, động từ chia số nhiều: The rich pay more tax.",
+   "contrasts": [],
+   "example_en": "She plays the piano every evening.\nSomeone called the police.\nCars became cheaper in the 1990s.\nThe government should help the old.",
+   "example_vi": "Tối nào cô ấy cũng chơi đàn piano.\nCó người đã gọi cảnh sát.\nÔ tô rẻ hơn vào những năm 1990.\nChính phủ nên giúp người già.",
+   "importance": "normal",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "Smartphones became popular in ( ) 2010s.",
+    "options": [
+     "the",
+     "a",
+     "an",
+     "no word"
+    ],
+    "why": "Thập kỷ: in the + năm + s."
+   },
+   "step_vi": "Cấu tạo",
+   "note_vi": "Lỗi người Việt hay mắc: ~~the Asia~~ → Asia. ~~the olds~~ → the old. ~~in 1990s~~ → in the 1990s.",
+   "exam_tip_vi": "Listening: đề cho NO MORE THAN TWO WORDS mà đáp án là the + danh từ (the harbour) thì viết đủ hai từ."
+  }
+ ],
+ "notes": [
+  {
+   "title": "Mục tiêu của ngày",
+   "body": "• Dùng the cho cả số ít và số nhiều khi đã xác định\n• Nhận ra danh từ được xác định qua ngữ cảnh, người nói, hay câu trước\n• Dùng the với the sun, the moon, nhưng không với Mars, Jupiter\n• Dùng đúng the với nhạc cụ, tổ chức công, thập kỷ, the + tính từ, biển và sông",
+   "kind": "goal"
+  },
+  {
+   "title": "Bài của sách nằm trong app",
+   "body": "• Đọc bảng Definite article, phần the trong Articles in phrases and expressions (khoảng 10 phút)\n• Bài A · câu 1, 3, 10 và B · câu 2, 5, 8, 10 (7 câu, khoảng 8 phút)\n• Các bài này đã có sẵn trong app, ở các buổi \"Bài trong sách\" cuối ngày, kèm đáp án của sách và lời giải thích từng câu. Nếu có sách giấy, bạn có thể làm trên sách trước rồi chấm lại trong app. Sau khi học thẻ, với mỗi câu sai hãy tự nói lại câu đó theo ý muốn nói.",
+   "kind": "language"
+  },
+  {
+   "title": "Dùng ở đâu trong IELTS",
+   "body": "Writing Task 2: một bài viết liền mạch nối các câu bằng danh từ (a tax refund → the money → the amount); thiếu the là đứt mạch. Listening: đề cho hai từ mà đáp án là the + danh từ thì bỏ the là mất chữ của bài.",
+   "kind": "language"
+  }
+ ],
+ "bank": "g1",
+ "coach": {
+  "focus_vi": [
+   "số ít và số nhiều, nhắc lần hai: the dùng cho cả số ít lẫn số nhiều; danh từ được nhắc lần hai thì người nghe đã biết là cái nào",
+   "xác định qua ngữ cảnh và người nói: Không cần nhắc lần hai: chỗ đứng, câu trước, hay chính người nói cũng đủ cho người nghe biết là cái nào",
+   "thứ duy nhất: the sun, the moon, the earth, the sea: thứ duy nhất trong đời sống con người; các hành tinh khác không có the"
+  ],
+  "watch_out_vi": [
+   "Nghĩ the chỉ đi với số ít: ~~The tickets~~ không sai; ~~Tickets we bought were wrong~~ → The tickets we bought were wrong.",
+   "Bỏ the khi câu trước đã xác định: ~~Some save money~~ (khi đang nói về tiền hoàn thuế) → Some save the money."
+  ]
+ },
+ "exercise_ids": [
+  "G1D42I1",
+  "G1D42I2",
+  "G1D42I3",
+  "G1D42I4",
+  "G1D42I5",
+  "G1D42I6",
+  "G1D42I7",
+  "G1D42I8",
+  "G1D42Q1",
+  "G1D42Q2",
+  "G1D42Q3",
+  "G1D42Q4",
+  "G1D42Q5",
+  "G1D42Q6",
+  "G1D42Q7",
+  "G1D42KA2A-1",
+  "G1D42KA2A-2",
+  "G1D42KA2A-3",
+  "G1D42KA2B-1",
+  "G1D42KA2B-2",
+  "G1D42KA2B-3",
+  "G1D42KA2B-4",
+  "G1D42B1",
+  "G1D42B2",
+  "G1D42B3",
+  "G1D42B4",
+  "G1D42B5",
+  "G1D42F1",
+  "G1D42F2",
+  "G1D42F3",
+  "G1D42F4",
+  "G1D42F5",
+  "G1D42D1",
+  "G1D42M1"
+ ],
+ "sessions": [
+  {
+   "title_vi": "Buổi 1 · the với số ít và số nhiều, xác định qua ngữ cảnh",
+   "can_do_vi": "Sau buổi này bạn dùng the cho cả số ít và số nhiều khi danh từ đã được nhắc, hoặc được xác định qua ngữ cảnh, người nói hay câu trước.",
+   "use_vi": "Writing Task 2: một bài viết liền mạch nối các câu bằng danh từ (a tax refund → the money → the amount); thiếu the là đứt mạch. Listening: đề cho hai từ mà đáp án là the + danh từ thì bỏ the là mất ch",
+   "vocab": [
+    "park",
+    "brake",
+    "queue",
+    "transport",
+    "navigate"
+   ],
+   "grammar": [
+    "the · số ít và số nhiều, nhắc lần hai",
+    "the · xác định qua ngữ cảnh và người nói"
+   ],
+   "check": [
+    "G1D42I1",
+    "G1D42I2",
+    "G1D42Q1",
+    "G1D42Q2",
+    "G1D42I3",
+    "G1D42I4",
+    "G1D42Q3"
+   ],
+   "lecture": [
+    {
+     "kind": "title",
+     "hook": "Nhiều chiếc vé thì có dùng the được không?",
+     "lines": [
+      {
+       "say": "Bạn mua mấy chiếc vé tàu, rồi phát hiện vé bị sai. Câu sau, bạn có viết the trước chữ vé ở số nhiều được không?",
+       "show": "hook"
+      },
+      {
+       "say": "Buổi này học the cho cả số ít và số nhiều, rồi những cách một danh từ được xác định mà không cần nhắc lại."
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "picture_cards",
+     "eyebrow": "Bản chất",
+     "title": "the dùng cho cả số ít và số nhiều",
+     "data": {
+      "rows": [
+       {
+        "key": "a1",
+        "icon": "car",
+        "head": "Số ít",
+        "en": "My dad bought me a car. The car was blue.",
+        "vi": "Lần hai: the car."
+       },
+       {
+        "key": "a2",
+        "icon": "checklist",
+        "head": "Số nhiều",
+        "en": "We bought some tickets, but the tickets were wrong.",
+        "vi": "Lần hai: the tickets."
+       },
+       {
+        "key": "a3",
+        "icon": "magnifier",
+        "head": "Xác định ngay trong câu",
+        "en": "The hotel we stayed in was lovely.",
+        "vi": "Cụm phía sau cho biết là cái nào."
+       }
+      ],
+      "rule": "Đã xác định thì dùng the, số ít, số nhiều hay không đếm được đều vậy."
+     },
+     "lines": [
+      {
+       "say": "Lỗi hay gặp nhất với the: nghĩ the chỉ đi với số ít. Bắt đầu với một chiếc xe. Câu đầu giới thiệu, câu sau nhắc lại.",
+       "show": "a1"
+      },
+      {
+       "en": "My dad bought me a car. The car was blue.",
+       "vi": "Bố mua cho tôi một chiếc ô tô. Chiếc xe màu xanh.",
+       "gap": true
+      },
+      {
+       "say": "Giờ là nhiều chiếc vé. Câu sau vẫn dùng the, vì người nghe đã biết là những chiếc vé nào.",
+       "show": "a2"
+      },
+      {
+       "en": "We bought some tickets, but the tickets were wrong.",
+       "vi": "Chúng tôi mua mấy chiếc vé, nhưng vé bị sai.",
+       "gap": true
+      },
+      {
+       "say": "Không cần nhắc lần hai. Cụm đứng ngay sau danh từ cũng cho biết là cái nào: khách sạn mà chúng tôi đã ở.",
+       "show": "a3"
+      },
+      {
+       "en": "The hotel we stayed in was lovely.",
+       "vi": "Khách sạn chúng tôi ở rất đẹp.",
+       "gap": true
+      },
+      {
+       "say": "Đã xác định thì dùng the. Số ít, số nhiều hay danh từ không đếm được đều vậy.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "ref_table",
+     "eyebrow": "Ranh giới",
+     "title": "Xác định qua ngữ cảnh trong câu",
+     "data": {
+      "cols": [
+       "Nhờ",
+       "Câu",
+       "Nghĩa là"
+      ],
+      "rows": [
+       {
+        "key": "c1",
+        "head": "my house",
+        "en": "I keep my house safe. The dog guarding it is always on alert.",
+        "vi": "Con chó canh nhà mình."
+       },
+       {
+        "key": "c2",
+        "head": "Vietnam",
+        "en": "Vietnam is cheap for tourists; the drinks are around one dollar.",
+        "vi": "Đồ uống ở Việt Nam."
+       },
+       {
+        "key": "c3",
+        "head": "Hanoi",
+        "en": "Many people in Hanoi hate the heat in summer.",
+        "vi": "Cái nóng của Hà Nội."
+       }
+      ],
+      "rule": "Một danh từ khác trong câu đã cho biết là cái nào: dùng the, kể cả khi mới nhắc lần đầu."
+     },
+     "lines": [
+      {
+       "say": "Có khi danh từ mới xuất hiện lần đầu mà vẫn dùng the. Con chó nào? Con chó canh chính ngôi nhà của tôi, không phải con chó nhà hàng xóm.",
+       "show": "c1"
+      },
+      {
+       "en": "I keep my house safe. The dog guarding it is always on alert.",
+       "vi": "Tôi giữ nhà an toàn. Con chó canh nhà lúc nào cũng cảnh giác.",
+       "gap": true
+      },
+      {
+       "say": "Đồ uống nào? Đồ uống ở Việt Nam. Danh từ số nhiều, vẫn có the.",
+       "show": "c2"
+      },
+      {
+       "en": "Vietnam is cheap for tourists; the drinks are around one dollar.",
+       "vi": "Việt Nam rẻ với khách du lịch; đồ uống khoảng một đô la.",
+       "gap": true
+      },
+      {
+       "say": "Cái nóng nào? Cái nóng mùa hè của Hà Nội.",
+       "show": "c3"
+      },
+      {
+       "en": "Many people in Hanoi hate the heat in summer.",
+       "vi": "Nhiều người ở Hà Nội ghét cái nóng mùa hè.",
+       "gap": true
+      },
+      {
+       "say": "Một danh từ khác trong câu đã cho biết là cái nào, thì dùng the, kể cả khi mới nhắc lần đầu. Tiếng Việt cũng xác định như vậy, nhưng không có chữ nào đứng trước danh từ, nên người Việt rất hay quên the khi viết.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "chat_dialogue",
+     "eyebrow": "Người nói",
+     "title": "Chính phủ nào?",
+     "data": {
+      "names": {
+       "A": "Anh Raj",
+       "B": "Anh Tom"
+      },
+      "turns": [
+       {
+        "key": "s1",
+        "who": "A",
+        "tag": "Một người Ấn Độ",
+        "en": "I don't trust anyone, especially the government.",
+        "vi": "Tôi không tin ai cả, nhất là chính phủ."
+       },
+       {
+        "key": "s2",
+        "who": "B",
+        "tag": "Một người Anh gật đầu",
+        "en": "The government never listens to us.",
+        "vi": "Chính phủ chẳng bao giờ nghe dân."
+       }
+      ],
+      "rule": "Người nói và người nghe cùng hiểu là cái nào: dùng the. Ai cũng hiểu chính phủ là chính phủ nước mình."
+     },
+     "lines": [
+      {
+       "say": "Một nhóm bạn đến từ nhiều nước ngồi nói chuyện. Một người Ấn Độ nói.",
+       "show": "s1"
+      },
+      {
+       "en": "I don't trust anyone, especially the government.",
+       "vi": "Tôi không tin ai cả, nhất là chính phủ.",
+       "gap": true
+      },
+      {
+       "say": "Một người Anh gật đầu và đáp lại.",
+       "show": "s2"
+      },
+      {
+       "en": "The government never listens to us.",
+       "vi": "Chính phủ chẳng bao giờ nghe dân.",
+       "gap": true,
+       "recap": false
+      },
+      {
+       "say": "Hai người nói về hai chính phủ khác nhau, mà ai cũng dùng the. Vì sao? Mỗi người hiểu ngầm đó là chính phủ nước mình. Người nói đã xác định giúp người nghe.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "ref_table",
+     "eyebrow": "IELTS Writing",
+     "title": "Nối câu bằng danh từ",
+     "data": {
+      "cols": [
+       "Câu",
+       "Ví dụ",
+       "Vì sao"
+      ],
+      "rows": [
+       {
+        "key": "n1",
+        "head": "Câu 1",
+        "en": "Many people get a tax refund every year.",
+        "vi": "Danh từ mới: a tax refund."
+       },
+       {
+        "key": "n2",
+        "head": "Câu 2",
+        "en": "Some save the money.",
+        "vi": "the money: chính khoản hoàn thuế đó."
+       },
+       {
+        "key": "n3",
+        "head": "Câu 3",
+        "en": "Others think the amount is too small to matter.",
+        "vi": "the amount: số tiền của khoản đó."
+       }
+      ],
+      "rule": "Câu trước giới thiệu, câu sau nhắc lại bằng the: các câu nối với nhau qua danh từ."
+     },
+     "lines": [
+      {
+       "say": "Trong một đoạn văn học thuật, câu đầu giới thiệu một khoản tiền hoàn thuế.",
+       "show": "n1"
+      },
+      {
+       "en": "Many people get a tax refund every year.",
+       "vi": "Nhiều người được hoàn thuế mỗi năm.",
+       "gap": true
+      },
+      {
+       "say": "Câu sau nói về số tiền nào? Chính khoản hoàn thuế vừa nói, nên dùng the.",
+       "show": "n2"
+      },
+      {
+       "en": "Some save the money.",
+       "vi": "Có người để dành số tiền đó.",
+       "gap": true
+      },
+      {
+       "say": "Câu sau nữa vẫn nói về khoản đó: con số của nó.",
+       "show": "n3"
+      },
+      {
+       "en": "Others think the amount is too small to matter.",
+       "vi": "Có người cho rằng khoản ấy quá nhỏ để đáng bận tâm.",
+       "gap": true
+      },
+      {
+       "say": "Các câu nối với nhau qua danh từ, không qua động từ. Đó là một phần của tiêu chí liên kết trong IELTS Writing. Bỏ the ở đây là đứt mạch của đoạn văn.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "park",
+     "lines": [
+      {
+       "say": "Năm động từ của buổi này đều về xe cộ. Từ thứ nhất: đỗ xe."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "brake",
+     "lines": [
+      {
+       "say": "Từ thứ hai: phanh. Cách đọc giống hệt từ làm vỡ, nhưng viết khác."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "queue",
+     "lines": [
+      {
+       "say": "Từ thứ ba: xếp hàng. Năm chữ cái, mà chỉ đọc một âm tiết."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "transport",
+     "lines": [
+      {
+       "say": "Từ thứ tư: vận chuyển. Khi là động từ, trọng âm rơi vào âm tiết thứ hai."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "navigate",
+     "lines": [
+      {
+       "say": "Từ cuối: tìm đường. Câu ví dụ có the, vì đó là thành phố bạn đang ở."
+      }
+     ]
+    },
+    {
+     "kind": "recap",
+     "lines": [
+      {
+       "say": "Vé bị sai: the tickets, có the dù là số nhiều. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
+       "show": "title"
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.",
+     "lines": [
+      {
+       "say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học thứ duy nhất và các nhóm luôn có the.",
+       "show": "title"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title_vi": "Buổi 2 · thứ duy nhất và các nhóm luôn có the",
+   "can_do_vi": "Sau buổi này bạn dùng đúng the với thứ duy nhất và các nhóm cố định, và biết khi nào tên riêng không có the.",
+   "use_vi": "Writing Task 2: một bài viết liền mạch nối các câu bằng danh từ (a tax refund → the money → the amount); thiếu the là đứt mạch. Listening: đề cho hai từ mà đáp án là the + danh từ thì bỏ the là mất ch",
+   "vocab": [
+    "ferry",
+    "platform",
+    "motorway",
+    "harbour",
+    "coast"
+   ],
+   "grammar": [
+    "the · thứ duy nhất",
+    "the · các nhóm cố định"
+   ],
+   "check": [
+    "G1D42I5",
+    "G1D42I6",
+    "G1D42Q4",
+    "G1D42I7",
+    "G1D42I8",
+    "G1D42Q5",
+    "G1D42Q6",
+    "G1D42Q7"
+   ],
+   "lecture": [
+    {
+     "kind": "title",
+     "hook": "the moon thì có the, sao Mars thì không: vì sao?",
+     "lines": [
+      {
+       "say": "Người ta nói the moon, the sun, nhưng lại nói Mars, Jupiter, không có the. Vì sao lại khác nhau như vậy?",
+       "show": "hook"
+      },
+      {
+       "say": "Buổi này học thứ duy nhất, các nhóm luôn có the, rồi một mẹo cho bài nghe."
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "picture_cards",
+     "eyebrow": "Thứ duy nhất",
+     "title": "Duy nhất với con người",
+     "data": {
+      "rows": [
+       {
+        "key": "u1",
+        "icon": "star",
+        "head": "Có the",
+        "en": "The moon is bright tonight.",
+        "vi": "Thứ duy nhất trong đời sống con người."
+       },
+       {
+        "key": "u2",
+        "icon": "rocket",
+        "head": "Không the",
+        "en": "Mars is called the red planet.",
+        "vi": "Tên riêng của một hành tinh."
+       }
+      ],
+      "rule": "the sun, the moon, the earth, the sea: duy nhất trong đời sống con người. Các hành tinh khác chỉ có tên riêng."
+     },
+     "lines": [
+      {
+       "say": "Mặt trăng, mặt trời, trái đất, biển: với con người, mỗi thứ chỉ có một, nên luôn có the.",
+       "show": "u1"
+      },
+      {
+       "en": "The moon is bright tonight.",
+       "vi": "Tối nay trăng sáng.",
+       "gap": true
+      },
+      {
+       "en": "The sun rises in the east.",
+       "vi": "Mặt trời mọc ở đằng đông.",
+       "gap": true
+      },
+      {
+       "say": "Còn sao Hỏa, sao Mộc thì không có the. Nhìn từ xa, trái đất cũng chỉ là một chấm sáng giữa hàng tỷ thiên thể. Chỉ những thứ gắn với đời sống con người mới thành duy nhất; các hành tinh khác chỉ có tên riêng.",
+       "show": "u2"
+      },
+      {
+       "en": "Mars is called the red planet.",
+       "vi": "Sao Hỏa được gọi là hành tinh đỏ.",
+       "gap": true
+      },
+      {
+       "say": "Mặt trời, mặt trăng, trái đất, biển: có the. Tên các hành tinh khác: không có the.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "ref_table",
+     "eyebrow": "Nhóm cố định",
+     "title": "Năm nhóm luôn có the",
+     "data": {
+      "cols": [
+       "Nhóm",
+       "Ví dụ",
+       "Ghi nhớ"
+      ],
+      "rows": [
+       {
+        "key": "g1",
+        "head": "Nhạc cụ",
+        "en": "She plays the piano.",
+        "vi": "play the + nhạc cụ"
+       },
+       {
+        "key": "g2",
+        "head": "Tổ chức công",
+        "en": "Someone called the police.",
+        "vi": "the police, the fire brigade"
+       },
+       {
+        "key": "g3",
+        "head": "Thập kỷ",
+        "en": "Cars became cheaper in the 1990s.",
+        "vi": "Từ 1990 đến 1999"
+       },
+       {
+        "key": "g4",
+        "head": "Nhóm người",
+        "en": "The government should help the old.",
+        "vi": "the + tính từ, không thêm s"
+       },
+       {
+        "key": "g5",
+        "head": "Biển, sông, vùng",
+        "en": "We sailed across the Pacific.",
+        "vi": "Châu lục thì không: Asia"
+       }
+      ],
+      "rule": "Nhạc cụ, tổ chức công, thập kỷ, nhóm người, biển, sông và vùng: luôn có the. Châu lục, thành phố, núi đơn lẻ: không có the."
+     },
+     "lines": [
+      {
+       "say": "Một số nhóm luôn đi với the, không cần xét ngữ cảnh. Nhóm một: chơi nhạc cụ.",
+       "show": "g1"
+      },
+      {
+       "en": "She plays the piano.",
+       "vi": "Cô ấy chơi đàn piano.",
+       "gap": true
+      },
+      {
+       "say": "Nhóm hai: các tổ chức công, như cảnh sát hay đội cứu hỏa.",
+       "show": "g2"
+      },
+      {
+       "en": "Someone called the police.",
+       "vi": "Có người đã gọi cảnh sát.",
+       "gap": true
+      },
+      {
+       "say": "Nhóm ba: thập kỷ. Những năm chín mươi là từ năm một nghìn chín trăm chín mươi đến hết năm chín mươi chín. Luôn có the đứng trước, đuôi ét đứng sau.",
+       "show": "g3"
+      },
+      {
+       "en": "Cars became cheaper in the 1990s.",
+       "vi": "Ô tô rẻ hơn vào những năm 1990.",
+       "gap": true
+      },
+      {
+       "say": "Nhóm bốn: the cộng một tính từ để chỉ một nhóm người, như người giàu, người già. Nghĩa là số nhiều nhưng không thêm đuôi ét.",
+       "show": "g4"
+      },
+      {
+       "en": "The government should help the old.",
+       "vi": "Chính phủ nên giúp người già.",
+       "gap": true
+      },
+      {
+       "say": "Nhóm năm: đại dương, biển, sông, vùng địa lý, dãy núi. Châu lục thì ngược lại: không có the.",
+       "show": "g5"
+      },
+      {
+       "en": "We sailed across the Pacific.",
+       "vi": "Chúng tôi đi thuyền băng qua Thái Bình Dương.",
+       "gap": true
+      },
+      {
+       "en": "Japan is in Asia.",
+       "vi": "Nhật Bản ở châu Á.",
+       "gap": true,
+       "recap": false
+      },
+      {
+       "say": "Năm nhóm này luôn có the. Châu lục, thành phố và một ngọn núi đơn lẻ thì không có the.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "ferry",
+     "lines": [
+      {
+       "say": "Trước câu Speaking, học năm danh từ về bến bãi và đường sá. Từ thứ nhất: phà."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "platform",
+     "lines": [
+      {
+       "say": "Từ thứ hai: sân ga. Số của sân ga đứng phía sau và không có the."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "motorway",
+     "lines": [
+      {
+       "say": "Từ thứ ba: đường cao tốc, cách gọi của người Anh."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "harbour",
+     "lines": [
+      {
+       "say": "Từ thứ tư: bến cảng. Bài nghe hay có đáp án hai từ dạng này, the cộng một danh từ: viết đủ cả the."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "coast",
+     "lines": [
+      {
+       "say": "Từ cuối: bờ biển. Câu ví dụ có the, vì đó là bờ biển của vùng đang nói tới."
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "speaking_answer",
+     "eyebrow": "IELTS Speaking Part 2",
+     "title": "Kể một chuyến đi bằng the",
+     "data": {
+      "question": "Describe a trip you took to the sea.",
+      "question_vi": "Kể về một chuyến đi biển của bạn.",
+      "short": "I went to the sea.",
+      "parts": [
+       {
+        "key": "q1",
+        "role": "Nhắc lần đầu",
+        "tense": "a",
+        "en": "Last summer we took a ferry to an island near Ha Long.",
+        "vi": "Hè năm ngoái chúng tôi đi phà ra một hòn đảo gần Hạ Long."
+       },
+       {
+        "key": "q2",
+        "role": "Nhắc lại",
+        "tense": "the",
+        "en": "The ferry was slow, but the views were beautiful.",
+        "vi": "Phà chạy chậm nhưng cảnh rất đẹp."
+       },
+       {
+        "key": "q3",
+        "role": "Xác định bằng cụm phía sau",
+        "tense": "the",
+        "en": "The hotel we stayed in was right on the coast.",
+        "vi": "Khách sạn chúng tôi ở nằm ngay bờ biển."
+       },
+       {
+        "key": "q4",
+        "role": "Thứ duy nhất",
+        "tense": "the",
+        "en": "We watched the sun go down over the sea.",
+        "vi": "Chúng tôi ngắm mặt trời lặn trên biển."
+       }
+      ],
+      "rule": "Nhắc lần đầu: a. Nhắc lại, hay xác định bằng cụm phía sau: the. Thứ duy nhất như mặt trời, biển: the."
+     },
+     "lines": [
+      {
+       "say": "Đề nói kể về một chuyến đi biển."
+      },
+      {
+       "en": "Describe a trip you took to the sea.",
+       "show": "q"
+      },
+      {
+       "say": "Một câu thì quá ngắn.",
+       "show": "short"
+      },
+      {
+       "say": "Câu một: giới thiệu chiếc phà lần đầu."
+      },
+      {
+       "en": "Last summer we took a ferry to an island near Ha Long.",
+       "vi": "Hè năm ngoái chúng tôi đi phà ra một hòn đảo gần Hạ Long.",
+       "gap": true,
+       "show": "q1"
+      },
+      {
+       "say": "Câu hai: nhắc lại chiếc phà bằng the. Cảnh nào? Cảnh trên chuyến phà đó, nên cũng có the."
+      },
+      {
+       "en": "The ferry was slow, but the views were beautiful.",
+       "vi": "Phà chạy chậm nhưng cảnh rất đẹp.",
+       "gap": true,
+       "show": "q2"
+      },
+      {
+       "say": "Câu ba: khách sạn được xác định bằng cụm phía sau."
+      },
+      {
+       "en": "The hotel we stayed in was right on the coast.",
+       "vi": "Khách sạn chúng tôi ở nằm ngay bờ biển.",
+       "gap": true,
+       "show": "q3"
+      },
+      {
+       "say": "Câu bốn: mặt trời và biển, hai thứ duy nhất."
+      },
+      {
+       "en": "We watched the sun go down over the sea.",
+       "vi": "Chúng tôi ngắm mặt trời lặn trên biển.",
+       "gap": true,
+       "show": "q4"
+      },
+      {
+       "say": "Nhắc lần đầu: ây. Nhắc lại, hay xác định bằng cụm phía sau: the. Thứ duy nhất như mặt trời, biển: the. Hãy kể lại chuyến đi của chính bạn theo bốn bước này.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "recap",
+     "lines": [
+      {
+       "say": "Mặt trăng có the vì duy nhất với con người; sao Hỏa thì không. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
+       "show": "title"
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "next": "Tiếp theo: học thẻ và từ, làm bài, rồi buổi 3 để xếp câu, nghe chép và viết.",
+     "lines": [
+      {
+       "say": "Hết phần giảng của ngày hai. Bạn học các thẻ và từ trong app, làm bài, rồi sang buổi ba để xếp câu, nghe chép và kể một chuyến đi của bạn.",
+       "show": "title"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title_vi": "Buổi 3 · vận dụng: xếp câu, gõ, nghe chép, viết",
+   "can_do_vi": "Sau buổi này bạn tự xếp và gõ đúng câu có the, nghe chép được câu có the, rồi kể một chuyến đi bằng a và the.",
+   "use_vi": "Writing Task 2: một bài viết liền mạch nối các câu bằng danh từ (a tax refund → the money → the amount); thiếu the là đứt mạch. Listening: đề cho hai từ mà đáp án là the + danh từ thì bỏ the là mất ch",
+   "vocab": [],
+   "check": [
+    "G1D42B1",
+    "G1D42B2",
+    "G1D42B3",
+    "G1D42B4",
+    "G1D42B5",
+    "G1D42F1",
+    "G1D42F2",
+    "G1D42F3",
+    "G1D42F4",
+    "G1D42F5",
+    "G1D42D1",
+    "G1D42M1"
+   ]
+  },
+  {
+   "title_vi": "Luyện theo sách · Chọn từ hoặc cụm đúng (+1)",
+   "can_do_vi": "Sau buổi này bạn đã làm xong các bài của sách ngay trong app: chọn từ hoặc cụm đúng; chọn a, an, the, hoặc không cần từ nào.",
+   "use_vi": "Làm sau khi học thẻ: mỗi câu sai có lời giải thích, hãy tự nói lại câu đó theo ý muốn nói rồi mới sang câu sau.",
+   "check": [
+    "G1D42KA2A-1",
+    "G1D42KA2A-2",
+    "G1D42KA2A-3",
+    "G1D42KA2B-1",
+    "G1D42KA2B-2",
+    "G1D42KA2B-3",
+    "G1D42KA2B-4"
+   ]
+  }
+ ],
+ "editor_notes": [
+  {
+   "title": "Nguồn",
+   "body": "Ý và thứ tự giảng theo Buổi 7 của khóa học (mạo từ); khung và số trang theo Destination B2, Unit 7. Ví dụ, câu hỏi và lời giải thích do khóa học tự soạn, đã đối chiếu (docs/WEEK4_PLAN.md, phần điểm cần chỉnh)."
+  }
+ ]
+}

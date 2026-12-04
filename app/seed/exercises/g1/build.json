@@ -7212,6 +7212,214 @@
    "tips_vi": []
   },
   {
+   "id": "G1D42B1",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Tối nay trăng sáng.",
+   "tiles": [
+    "The",
+    "is",
+    "tonight",
+    "moon",
+    "bright"
+   ],
+   "answers": [
+    "The moon is bright tonight"
+   ]
+  },
+  {
+   "id": "G1D42B2",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Có người đã gọi cảnh sát.",
+   "tiles": [
+    "the",
+    "called",
+    "Someone",
+    "police"
+   ],
+   "answers": [
+    "Someone called the police"
+   ]
+  },
+  {
+   "id": "G1D42B3",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Cô ấy chơi đàn piano mỗi tối.",
+   "tiles": [
+    "She",
+    "plays",
+    "piano",
+    "evening",
+    "every",
+    "the"
+   ],
+   "answers": [
+    "She plays the piano every evening"
+   ]
+  },
+  {
+   "id": "G1D42B4",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Khách sạn chúng tôi ở rất đẹp.",
+   "tiles": [
+    "stayed",
+    "in",
+    "we",
+    "lovely",
+    "The",
+    "was",
+    "hotel"
+   ],
+   "answers": [
+    "The hotel we stayed in was lovely"
+   ]
+  },
+  {
+   "id": "G1D42B5",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 2",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Chính phủ nên giúp người già.",
+   "tiles": [
+    "The",
+    "should",
+    "the",
+    "help",
+    "government",
+    "old"
+   ],
+   "answers": [
+    "The government should help the old"
+   ]
+  },
+  {
+   "id": "G1D42F1",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "We took a ferry to the island, and ( ㉠ ) (a / an / the) ferry was full.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "the"
+     ],
+     "common_errors_vi": "Chuyến phà đã nhắc ở vế trước, đã biết là chuyến nào → the."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D42F2",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "Cars became much cheaper in ( ㉠ ) 1990s.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "the"
+     ],
+     "common_errors_vi": "Thập kỷ: in the 1990s, có the và s."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D42F3",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "My brother plays ( ㉠ ) guitar in a band.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "the"
+     ],
+     "common_errors_vi": "Chơi nhạc cụ: play the guitar."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D42F4",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "The rich ( ㉠ ) (pay) more tax than the poor.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "pay"
+     ],
+     "common_errors_vi": "the rich là người giàu nói chung → động từ số nhiều: pay."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D42F5",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "Mount Everest is in ( ㉠ ) Himalayas.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "the"
+     ],
+     "common_errors_vi": "Dãy núi có the: the Himalayas. Núi đơn lẻ thì không: Mount Everest."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
    "id": "G1D5KA18-1",
    "skill": "build",
    "type": "write_fill",

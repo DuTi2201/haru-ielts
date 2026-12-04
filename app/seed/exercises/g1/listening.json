@@ -711,6 +711,62 @@
    ]
   },
   {
+   "id": "G1D42D1",
+   "skill": "listening",
+   "type": "listen_dictation",
+   "title_vi": "Nghe chép · Tuần 4 · Ngày 2",
+   "instruction_vi": "Nghe rồi gõ lại từng câu. Nghe lại bao nhiêu lần cũng được. Sau khi kiểm tra, nghe lại và đọc theo.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "F",
+      "text": "The moon is bright tonight.",
+      "vi": "Tối nay trăng sáng."
+     },
+     {
+      "speaker": "M",
+      "text": "She plays the piano every evening.",
+      "vi": "Tối nào cô ấy cũng chơi đàn piano."
+     },
+     {
+      "speaker": "F",
+      "text": "The hotel we stayed in was lovely.",
+      "vi": "Khách sạn chúng tôi ở rất đẹp."
+     }
+    ]
+   },
+   "focus": [
+    {
+     "ko": "park",
+     "vi": "đỗ (xe)"
+    },
+    {
+     "ko": "brake",
+     "vi": "phanh"
+    },
+    {
+     "ko": "queue",
+     "vi": "xếp hàng"
+    },
+    {
+     "ko": "transport",
+     "vi": "vận chuyển, chở"
+    },
+    {
+     "ko": "navigate",
+     "vi": "tìm đường, điều khiển hướng đi"
+    },
+    {
+     "ko": "ferry",
+     "vi": "phà"
+    }
+   ],
+   "tips_vi": [
+    "Nghe âm cuối: -s của ngôi thứ ba, 's và n't, -ing. Sau khi kiểm tra, nghe lại và nhại theo đúng nhịp."
+   ]
+  },
+  {
    "id": "G1D27L1",
    "skill": "listening",
    "type": "listen_interview",

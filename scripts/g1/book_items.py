@@ -589,3 +589,23 @@ SECTIONS += [
         "There's «…» good chance we'll be late for the meeting. | a | an | the | không cần từ | There's a good chance…: một khả năng, nhắc lần đầu → a.",
     ]),
 ]
+
+# ---------------------------------------------------------------- week 4, day 2 (build day 42): Destination B2 Unit 7, A (items 1, 3, 10) and B (items 2, 5, 8, 10)
+# Answers: the book's key (p. 233): A 1 the evening; 3 the bus; 10 in the 1920s. B 2 C (the); 5 C (the); 8 C (the); 10 D (no word).
+# Reasons follow session 7 (stages 3-4; stage 6 as corrected in class: in the evening; catch the bus, a route and a timetable
+# known to both; decades take the and s; the DVD you asked to borrow and the glass in your bedroom window are specified by
+# what follows; the Mediterranean, a sea; Venus, a planet other than the earth). A3: the book table gives catch a/the bus,
+# but the item offers only bus / the bus (docs/WEEK4_PLAN.md, correction 11).
+SECTIONS += [
+    (42, "A2A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?", "choice", [
+        "I love this time in «…» when the sun is going down. | the evening | evening | an evening | Buổi trong ngày sau in: in the morning, in the afternoon, in the evening. Khác với every evening, at night (không có the).",
+        "It's too far to walk so I think I'll catch «…». | the bus | bus | buses | catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. Đề chỉ cho chọn bus hoặc the bus, nên đáp án là the bus; bus đứng một mình là sai vì bus đếm được.",
+        "Jazz music appeared in America «…». | in the 1920s | in 1920s | in the 1920 | Thập kỷ: in the + năm + s. in the 1920s là từ 1920 đến 1929.",
+    ]),
+    (42, "A2B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?", "choice", [
+        "Here's «…» DVD you asked to borrow. | the | a | an | không cần từ | `you asked to borrow` cho biết là chiếc DVD nào → the.",
+        "It looks like «…» glass in your bedroom window is cracked. | the | a | an | không cần từ | `in your bedroom window` xác định tấm kính nào → the. Ở đây glass là tấm kính cụ thể, không phải chất liệu kính nói chung.",
+        "Reports are coming in of a major oil spill in «…» Mediterranean. | the | a | an | không cần từ | Tên biển luôn có the: the Mediterranean (đọc /ˌmedɪtəˈreɪniən/).",
+        "Do you think that they'll ever send a manned mission to «…» Venus? | không cần từ | the | a | an | Tên hành tinh (trừ the earth) không có the: Venus, Mars, Jupiter.",
+    ]),
+]
