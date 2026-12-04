@@ -599,13 +599,13 @@ SECTIONS += [
 SECTIONS += [
     (42, "A2A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?", "choice", [
         "I love this time in «…» when the sun is going down. | the evening | evening | an evening | Buổi trong ngày sau in: in the morning, in the afternoon, in the evening. Khác với every evening, at night (không có the).",
-        "It's too far to walk so I think I'll catch «…». | the bus | bus | buses | catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. Đề chỉ cho chọn bus hoặc the bus, nên đáp án là the bus; bus đứng một mình là sai vì bus đếm được.",
+        "It's too far to walk so I think I'll catch «…». | the bus | bus | buses | catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. catch a bus cũng đúng, nhưng ở đây chọn the bus; bus đứng một mình là sai vì bus đếm được, buses không hợp vì chỉ đi một chuyến.",
         "Jazz music appeared in America «…». | in the 1920s | in 1920s | in the 1920 | Thập kỷ: in the + năm + s. in the 1920s là từ 1920 đến 1929.",
     ]),
     (42, "A2B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?", "choice", [
         "Here's «…» DVD you asked to borrow. | the | a | an | không cần từ | `you asked to borrow` cho biết là chiếc DVD nào → the.",
         "It looks like «…» glass in your bedroom window is cracked. | the | a | an | không cần từ | `in your bedroom window` xác định tấm kính nào → the. Ở đây glass là tấm kính cụ thể, không phải chất liệu kính nói chung.",
         "Reports are coming in of a major oil spill in «…» Mediterranean. | the | a | an | không cần từ | Tên biển luôn có the: the Mediterranean (đọc /ˌmedɪtəˈreɪniən/).",
-        "Do you think that they'll ever send a manned mission to «…» Venus? | không cần từ | the | a | an | Tên hành tinh (trừ the earth) không có the: Venus, Mars, Jupiter.",
+        "Do you think that they'll ever send a manned mission to «…» Venus? | không cần từ | the | a | an | Tên hành tinh (trừ the earth / Earth) không có the: Venus, Mars, Jupiter.",
     ]),
 ]

@@ -71,7 +71,7 @@ CHAIN = [
 
 UNIQUE = [
     {"key": "u1", "icon": "star", "head": "Có the", "en": "The moon is bright tonight.", "vi": "Thứ duy nhất trong đời sống con người."},
-    {"key": "u2", "icon": "rocket", "head": "Không the", "en": "Mars is called the red planet.", "vi": "Tên riêng của một hành tinh."},
+    {"key": "u2", "icon": "rocket", "head": "Không the", "en": "Mars is called the Red Planet.", "vi": "Tên riêng của một hành tinh."},
 ]
 
 GROUPS = [
@@ -79,7 +79,7 @@ GROUPS = [
     {"key": "g2", "head": "Tổ chức công", "en": "Someone called the police.", "vi": "the police, the fire brigade"},
     {"key": "g3", "head": "Thập kỷ", "en": "Cars became cheaper in the 1990s.", "vi": "Từ 1990 đến 1999"},
     {"key": "g4", "head": "Nhóm người", "en": "The government should help the old.", "vi": "the + tính từ, không thêm s"},
-    {"key": "g5", "head": "Biển, sông, vùng", "en": "We sailed across the Pacific.", "vi": "Châu lục thì không: Asia"},
+    {"key": "g5", "head": "Đại dương, biển, sông", "en": "We sailed across the Pacific.", "vi": "Châu lục thì không: Asia"},
 ]
 
 ANSWER = [
@@ -113,7 +113,7 @@ SITTING_1 = [
         {"en": "Vietnam is cheap for tourists; the drinks are around one dollar.", "vi": "Việt Nam rẻ với khách du lịch; đồ uống khoảng một đô la.", "gap": True},
         {"say": "Cái nóng nào? Cái nóng mùa hè của Hà Nội.", "show": "c3"},
         {"en": "Many people in Hanoi hate the heat in summer.", "vi": "Nhiều người ở Hà Nội ghét cái nóng mùa hè.", "gap": True},
-        {"say": "Một danh từ khác trong câu đã cho biết là cái nào, thì dùng the, kể cả khi mới nhắc lần đầu. Tiếng Việt cũng xác định như vậy, nhưng không có chữ nào đứng trước danh từ, nên người Việt rất hay quên the khi viết.", "show": "rule"},
+        {"say": "Một danh từ khác trong câu đã cho biết là cái nào, thì dùng the, kể cả khi mới nhắc lần đầu. Tiếng Việt cũng xác định như vậy, nhưng không có mạo từ tương đương the, nên người Việt rất hay quên the khi viết.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "chat_dialogue", "eyebrow": "Người nói", "title": "Chính phủ nào?",
      "data": {"names": {"A": "Anh Raj", "B": "Anh Tom"}, "turns": SPEAKER,
@@ -144,7 +144,7 @@ SITTING_1 = [
         {"say": "Vé bị sai: the tickets, có the dù là số nhiều. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
     ]},
     {"kind": "end", "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.", "lines": [
-        {"say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học thứ duy nhất và các nhóm luôn có the.", "show": "title"},
+        {"say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học thứ duy nhất và các nhóm có the.", "show": "title"},
     ]},
 ]
 
@@ -159,13 +159,13 @@ SITTING_2 = [
         {"en": "The moon is bright tonight.", "vi": "Tối nay trăng sáng.", "gap": True},
         {"en": "The sun rises in the east.", "vi": "Mặt trời mọc ở đằng đông.", "gap": True},
         {"say": "Còn sao Hỏa, sao Mộc thì không có the. Nhìn từ xa, trái đất cũng chỉ là một chấm sáng giữa hàng tỷ thiên thể. Chỉ những thứ gắn với đời sống con người mới thành duy nhất; các hành tinh khác chỉ có tên riêng.", "show": "u2"},
-        {"en": "Mars is called the red planet.", "vi": "Sao Hỏa được gọi là hành tinh đỏ.", "gap": True},
+        {"en": "Mars is called the Red Planet.", "vi": "Sao Hỏa được gọi là hành tinh đỏ.", "gap": True},
         {"say": "Mặt trời, mặt trăng, trái đất, biển: có the. Tên các hành tinh khác: không có the.", "show": "rule"},
     ]},
-    {"kind": "scene", "visual": "ref_table", "eyebrow": "Nhóm cố định", "title": "Năm nhóm luôn có the",
+    {"kind": "scene", "visual": "ref_table", "eyebrow": "Nhóm cố định", "title": "Năm nhóm có the",
      "data": {"cols": ["Nhóm", "Ví dụ", "Ghi nhớ"], "rows": GROUPS,
-              "rule": "Nhạc cụ, tổ chức công, thập kỷ, nhóm người, biển, sông và vùng: luôn có the. Châu lục, thành phố, núi đơn lẻ: không có the."}, "lines": [
-        {"say": "Một số nhóm luôn đi với the, không cần xét ngữ cảnh. Nhóm một: chơi nhạc cụ.", "show": "g1"},
+              "rule": "Nhạc cụ, tổ chức công, thập kỷ, nhóm người, đại dương, biển, sông, dãy núi: có the. Châu lục, thành phố, núi đơn lẻ: không có the."}, "lines": [
+        {"say": "Một số nhóm thường đi với the, không cần xét ngữ cảnh. Nhóm một: chơi nhạc cụ.", "show": "g1"},
         {"en": "She plays the piano.", "vi": "Cô ấy chơi đàn piano.", "gap": True},
         {"say": "Nhóm hai: các tổ chức công, như cảnh sát hay đội cứu hỏa.", "show": "g2"},
         {"en": "Someone called the police.", "vi": "Có người đã gọi cảnh sát.", "gap": True},
@@ -173,15 +173,15 @@ SITTING_2 = [
         {"en": "Cars became cheaper in the 1990s.", "vi": "Ô tô rẻ hơn vào những năm 1990.", "gap": True},
         {"say": "Nhóm bốn: the cộng một tính từ để chỉ một nhóm người, như người giàu, người già. Cụm này mang nghĩa số nhiều nhưng không thêm đuôi ét.", "show": "g4"},
         {"en": "The government should help the old.", "vi": "Chính phủ nên giúp người già.", "gap": True},
-        {"say": "Nhóm năm: đại dương, biển, sông, vùng địa lý, dãy núi. Châu lục thì ngược lại: không có the.", "show": "g5"},
+        {"say": "Nhóm năm: đại dương, biển, sông, dãy núi, cùng một số vùng như đồng bằng sông Cửu Long. Châu lục thì ngược lại: không có the.", "show": "g5"},
         {"en": "We sailed across the Pacific.", "vi": "Chúng tôi đi thuyền băng qua Thái Bình Dương.", "gap": True},
         {"en": "Japan is in Asia.", "vi": "Nhật Bản ở châu Á.", "gap": True, "recap": False},
-        {"say": "Năm nhóm này luôn có the. Châu lục, thành phố và một ngọn núi đơn lẻ thì không có the.", "show": "rule"},
+        {"say": "Năm nhóm này có the. Châu lục, thành phố và một ngọn núi đơn lẻ thì không có the.", "show": "rule"},
     ]},
     {"kind": "word", "headword": "ferry", "lines": [{"say": "Trước câu Speaking, học năm danh từ về bến bãi và đường sá. Từ thứ nhất: phà."}]},
     {"kind": "word", "headword": "platform", "lines": [{"say": "Từ thứ hai: sân ga. Số của sân ga đứng phía sau và không có the."}]},
     {"kind": "word", "headword": "motorway", "lines": [{"say": "Từ thứ ba: đường cao tốc, cách gọi của người Anh."}]},
-    {"kind": "word", "headword": "harbour", "lines": [{"say": "Từ thứ tư: bến cảng. Bài nghe hay có đáp án hai từ dạng này, the cộng một danh từ: viết đủ cả the."}]},
+    {"kind": "word", "headword": "harbour", "lines": [{"say": "Từ thứ tư: bến cảng. Đề nghe cho hai từ thì the cộng một danh từ vẫn nằm trong giới hạn."}]},
     {"kind": "word", "headword": "coast", "lines": [{"say": "Từ cuối: bờ biển. Câu ví dụ có the, vì đó là bờ biển của vùng đang nói tới."}]},
     {"kind": "scene", "visual": "speaking_answer", "eyebrow": "IELTS Speaking Part 2", "title": "Kể một chuyến đi bằng the",
      "data": {"question": "Describe a trip you took to the sea.", "question_vi": "Kể về một chuyến đi biển của bạn.",
@@ -234,7 +234,7 @@ def reshape(sessions: list[dict], exercise_ids: list[str], card_of: dict[str, in
     moved = spill + [i for i in allcheck if i not in quiz]
     s1["lecture"], s2["lecture"] = SITTING_1, SITTING_2
     s1["title_vi"] = "Buổi 1 · the với số ít và số nhiều, xác định qua ngữ cảnh"
-    s2["title_vi"] = "Buổi 2 · thứ duy nhất và các nhóm luôn có the"
+    s2["title_vi"] = "Buổi 2 · thứ duy nhất và các nhóm có the"
     s1["can_do_vi"] = "Sau buổi này bạn dùng the cho cả số ít và số nhiều khi danh từ đã được nhắc, hoặc được xác định qua ngữ cảnh, người nói hay câu trước."
     s2["can_do_vi"] = "Sau buổi này bạn dùng đúng the với thứ duy nhất và các nhóm cố định, và biết khi nào tên riêng không có the."
     s3 = {

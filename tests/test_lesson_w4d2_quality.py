@@ -149,7 +149,7 @@ def test_gate_the_class_examples_are_taught_in_their_corrected_form():
         (s1, "I don't trust anyone, especially the government"),
         (s1, "Some save the money"),
         (s2, "The moon is bright tonight"),
-        (s2, "Mars is called the red planet"),
+        (s2, "Mars is called the Red Planet"),
         (s2, "Someone called the police"),  # not "the medic"
         (s2, "Cars became cheaper in the 1990s"),
         (s2, "Japan is in Asia"),
