@@ -861,3 +861,46 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   None, `BILLING_ENABLED=false`) và các nguồn tài liệu (nghe, bình luận, đề thật) vẫn mở cho mọi người (`BILLING_PRIVATE_SOURCES=false`).
   Nếu muốn đóng các nguồn có bản quyền chưa rõ cho người học, đặt `BILLING_PRIVATE_SOURCES=true`.
 - Test: `tests/test_signup_open.py` (5 test, không cần CSDL).
+
+## Sửa nhanh 04/12/2026: nút đăng ký, chương trình bắt đầu từ Tuần 1, bố cục máy tính
+
+- **Đăng ký** (frontend 4f57312): trang `/support-language` có sẵn biểu mẫu đăng ký nhưng không có gì chuyển `mode` sang `signup`. Đã thêm dòng "Chưa có tài khoản? Tạo tài khoản" và chiều ngược lại.
+- **Chương trình bắt đầu từ Tuần 1 · Ngày 1**:
+  - Dữ liệu (sửa trực tiếp trong DB, không có trong seed): 42 bài B1 cũ (`b1-u01…u42`, sort_order 1–42) được cộng 1000 vào sort_order, nên đứng sau toàn bộ khóa g1 (sort_order 100+).
+  - **Lưu ý**: lesson_seed chỉ ghi lại bài có thay đổi nội dung. Nếu một file `app/seed/lessons/b1-*.json` bị sửa, sort_order của bài đó sẽ trở về 1–42. Khi đó cần sửa luôn sort_order trong file seed (cộng 1000), sau khi kiểm tra `billing_catalog`/`held.label_for` (giá mở bài dựa vào sort_order).
+  - Code (backend 2c7d9c8, `get_my_plan`): bài kiểm tra đầu vào `g1-entry-test` được bỏ khỏi lựa chọn "bài tiếp theo", vì kiểm tra đầu vào làm riêng ở onboarding.
+- **Màn hình máy tính** (frontend b9245b4): `/today` chỉ chia hai cột khi có danh sách "Thêm nếu còn thời gian"; nếu không, thẻ lâu đài được căn giữa. Tên bài trong thẻ "Buổi hôm nay" hiện tối đa 2 dòng thay vì cắt ngang.
+
+## Tuần 3 · Ngày 7: Nghe Working at Milo's Restaurants (build day 37, lesson id 70; ngày nghe)
+
+- **Nguồn**: Cambridge IELTS 18, Test 2, Listening Part 1 (điền ghi chú, câu 1–10; đề trang 32–33, script trang 104–105, đáp án trang 121).
+  - Lời thoại 41 lượt, đúng script của sách; lượt cuối dừng đúng chỗ sách cắt. App đọc bằng 2 giọng: F = nhân viên tuyển dụng, M = người xin việc.
+  - Đáp án theo sách: training, discount, taxi, service, English, Wivenhoe, equipment, 9.75, deliveries, Sunday.
+- **Files**: `scripts/g1/day37.py`, `scripts/g1/lecture_w3d7.py`, `tests/test_lesson_w3d7_quality.py`.
+  - Đăng ký ở `days56` (`DAYS[37]`), `book_items` (`SECTIONS += _S37`), `build.py` (`DAYNO`/`WEEK`/`VOCAB_W2`, hook `W3D7.finish`).
+  - Seed test: 70 bài, Tuần 3 = 7, thêm "g1-d37" vào danh sách bỏ qua.
+  - Frontend: WORD_PICTURE cho 14 từ.
+- **Thứ tự 5 buổi**:
+  1. Từ để nghe trước · phúc lợi và yêu cầu: provide, vacancy, reputation, requirement, reference, employee, demanding.
+  2. Từ để nghe trước · các vị trí tuyển dụng: supervisor, responsibility, portion, procedure, stock, delivery, straightforward (chỉ cần nhận ra).
+  3. Nghe chủ động: bài giảng PRE, sau đó bài nghe `G1D37L1` (10 câu chọn, mỗi câu 3 phương án sai lấy từ chính bài nghe).
+  4. Rèn luyện · gõ lại 10 đáp án `G1D37KLT-1…10`. Câu 8 nhận cả `9.75` lẫn `£9.75`; bộ chấm không phân biệt hoa/thường.
+  5. Nghe lại: bài giảng POST đối chiếu đáp án, kèm bài viết `G1D37M1`.
+- **Phương pháp**: PRE dạy ba việc, toàn bộ ví dụ tự đặt, không lộ đáp án:
+  1. đọc ghi chú trước và đoán loại từ;
+  2. ba bẫy: câu trả lời phủ định, nhiều con số, câu sau giới hạn câu trước;
+  3. chép đúng từ: số nhiều, chính tả tên được đánh vần, giới hạn số từ, con số.
+  
+  POST chỉ đọc to câu đúng.
+- **Rà soát (senior)** đã sửa:
+  - ví dụ của provide và delivery làm lộ đáp án câu 1 và câu 9;
+  - nghĩa "stock" đổi từ "hàng tồn" thành "hàng trong kho";
+  - responsibility có 6 âm tiết;
+  - bỏ gợi ý phát âm sai của procedure;
+  - bản dịch câu 4 giữ chữ "dịch vụ";
+  - lời giải câu 10 thêm lý do Saturday sai;
+  - nhãn family.
+- **Kiểm tra**:
+  - Toàn bộ test giống 31 lỗi cũ.
+  - Xem trước bài giảng không có lỗi tràn khung hay chồng chữ. Chữ 10,5px trong story_strip là kiểu chung của các ngày trước.
+  - Audio 4 bài giảng (s1 259 s, s2 276 s, s3 198 s, s5 213 s) đã kiểm bằng `verify37.py`.
