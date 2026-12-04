@@ -44,8 +44,8 @@ NOTES = {
     "responsibility": "responsible là chịu trách nhiệm; responsibility là trách nhiệm. Cụm: be responsible for.",
     "portion": "Một phần hoặc một suất của món ăn: a large portion of fries.",
     "procedure": "Cách làm theo từng bước đã quy định. Phát âm Anh: /prəˈsiːdʒə/.",
-    "stock": "Hàng hóa đang có sẵn. Cụm: in stock (còn hàng), out of stock (hết hàng), check the stock.",
-    "delivery": "deliver là giao; delivery là việc giao hoặc lô hàng được giao, đếm được: deliveries.",
+    "stock": "Hàng trong kho, hàng hóa đang có sẵn. Cụm: in stock (còn hàng), out of stock (hết hàng), check the stock.",
+    "delivery": "deliver là giao; delivery là việc giao hoặc lô hàng được giao. Danh từ đếm được: số nhiều đổi y thành ies.",
     "straightforward": "Không rắc rối, dễ làm theo. Trong bài nghe, người nói dùng nó để nói việc nghe có vẻ đơn giản.",
 }
 
@@ -140,8 +140,8 @@ SITTING_1 = [
         {"say": "Bảy từ của buổi này là bảy từ bạn sẽ gặp ở nửa đầu bài nghe. Đó là công ty tốt ở điểm nào, cùng kiểu người họ tìm."},
     ]},
     {"kind": "word", "headword": "provide", "lines": [
-        {"say": "Cung cấp. Bạn sẽ nghe và đọc nó ngay trong ghi chú, ở dạng bị động: được cung cấp cho mọi nhân viên."},
-        {"en": "The company provides training for all staff.", "vi": "Công ty cung cấp chương trình đào tạo cho mọi nhân viên.", "gap": True},
+        {"say": "Cung cấp. Bạn sẽ gặp nó ngay trong ghi chú của đề, ở dạng bị động: được cung cấp."},
+        {"en": "The hotel provides parking for all its guests.", "vi": "Khách sạn cung cấp chỗ đậu xe cho mọi khách.", "gap": True},
     ]},
     {"kind": "word", "headword": "vacancy", "lines": [
         {"say": "Một vị trí đang tuyển, một chỗ còn trống. Người tuyển dụng nói về các vị trí đang tuyển ở công ty."},
@@ -182,20 +182,20 @@ SITTING_2 = [
         {"en": "The supervisor checks the work every morning.", "vi": "Người giám sát kiểm tra công việc mỗi sáng.", "gap": True},
     ]},
     {"kind": "word", "headword": "responsibility", "lines": [
-        {"say": "Trách nhiệm, nhiệm vụ. Từ này dài, có năm âm tiết. Trọng âm rơi vào âm tiết thứ tư. Nghe kỹ trọng âm để nhận ra nó khi nói nhanh."},
+        {"say": "Trách nhiệm, nhiệm vụ. Từ này dài, có sáu âm tiết. Trọng âm rơi vào âm tiết thứ tư. Nghe kỹ trọng âm để nhận ra nó khi nói nhanh."},
     ]},
     {"kind": "word", "headword": "portion", "lines": [
         {"say": "Một phần, một suất ăn. Trong bếp, người ta kiểm tra mỗi suất có đúng lượng quy định không."},
     ]},
     {"kind": "word", "headword": "procedure", "lines": [
-        {"say": "Quy trình: cách làm theo từng bước đã được quy định. Để ý cách đọc kiểu Anh: âm cuối là đờ-dờ, không phải chờ."},
+        {"say": "Quy trình: cách làm theo từng bước đã được quy định."},
         {"en": "Follow the safety procedure at all times.", "vi": "Luôn làm theo quy trình an toàn.", "gap": True},
     ]},
     {"kind": "word", "headword": "stock", "lines": [
-        {"say": "Hàng hóa đang có sẵn trong kho. Cụm in stock nghĩa là còn hàng."},
+        {"say": "Hàng trong kho, hàng hóa đang có sẵn. Cụm in stock nghĩa là còn hàng."},
     ]},
     {"kind": "word", "headword": "delivery", "lines": [
-        {"say": "Deliver là giao; delivery là việc giao hàng, hoặc một lô hàng được giao. Từ này đếm được, nên số nhiều là deliveries. Hãy nhớ dạng này, vì đáp án có thể cần số nhiều."},
+        {"say": "Deliver là giao; delivery là việc giao hàng, hoặc một lô hàng được giao. Từ này đếm được, nên có dạng số nhiều. Khi nghe, để ý xem người nói dùng số ít hay số nhiều."},
         {"en": "The delivery arrives before breakfast.", "vi": "Hàng được giao đến trước bữa sáng.", "gap": True},
     ]},
     {"kind": "word", "headword": "straightforward", "lines": [

@@ -44,7 +44,7 @@ TURNS = [
     ("F", "OK. Now, they do have some quite specific requirements for the kind of person they're looking for. Milo's is a young, dynamic company and they're really keen on creating a strong team. It's really important that you can fit in and get on well with everyone.",
      "Được rồi. Bây giờ, họ có một số yêu cầu khá cụ thể về kiểu người họ tìm. Milo's là một công ty trẻ, năng động, và họ rất chú trọng xây dựng một đội ngũ mạnh. Điều rất quan trọng là anh hòa nhập được và hòa thuận với mọi người."),
     ("M", "Yeah. I've got no problem with that. It sounds good, actually. The last place I worked for was quite demanding too. We had to make sure we gave a really high level of service.",
-     "Vâng. Tôi không có vấn đề gì với chuyện đó. Nghe cũng hay đấy chứ. Nơi tôi làm gần nhất cũng khá khắt khe. Chúng tôi phải đảm bảo phục vụ ở mức rất cao."),
+     "Vâng. Tôi không có vấn đề gì với chuyện đó. Nghe cũng hay đấy chứ. Nơi tôi làm gần nhất cũng khá khắt khe. Chúng tôi phải đảm bảo cung cấp dịch vụ ở mức rất cao."),
     ("F", "That's good to hear because that will be equally important at Milo's. I know they want people who have an eye for detail.",
      "Vậy thì tốt, vì điều đó cũng quan trọng không kém ở Milo's. Tôi biết họ muốn những người tinh ý với chi tiết."),
     ("M", "That's fine. I'm very used to working in that kind of environment.",
@@ -74,7 +74,7 @@ TURNS = [
      "Bây giờ, có thể anh cũng quan tâm đến công việc ở chi nhánh City Road. Đó là vị trí phụ bếp, nên cũng là một vị trí có trách nhiệm."),
     ("M", "I might prefer that, actually.", "Thật ra tôi có thể thích việc đó hơn."),
     ("F", "Right, well obviously this role would involve supporting the sous chef and other senior staff. And you'd be responsible for making sure there's enough stock each week – and sorting out all the deliveries.",
-     "Được, dĩ nhiên vai trò này gồm hỗ trợ bếp phó và các nhân viên cấp cao khác. Và anh sẽ chịu trách nhiệm đảm bảo mỗi tuần đủ hàng tồn, và sắp xếp tất cả các đợt giao hàng."),
+     "Được, dĩ nhiên vai trò này gồm hỗ trợ bếp phó và các nhân viên cấp cao khác. Và anh sẽ chịu trách nhiệm đảm bảo mỗi tuần đủ hàng trong kho, và sắp xếp tất cả các đợt giao hàng."),
     ("M", "I've never done that before, but I imagine it's fairly straightforward, once you get the hang of it.",
      "Tôi chưa từng làm việc đó, nhưng tôi nghĩ cũng khá đơn giản, một khi đã quen tay."),
     ("F", "Yes, and you'd be working alongside more experienced staff to begin with, so I'm sure it wouldn't be a problem. The salary's slightly higher here. It's an annual salary of £23,000.",
@@ -117,7 +117,7 @@ QS = [
     mc("Câu 9 · Trách nhiệm: maintaining stock and organising ( )", "deliveries", ["orders", "shifts", "staff"],
        "`making sure there's enough stock each week – and sorting out all the deliveries` (`organising` = `sorting out`). Khi gõ lại, giữ đúng số nhiều: deliveries."),
     mc("Câu 10 · Điều kiện: no work on a ( ) once a month", "Sunday", ["Monday", "Saturday", "Friday"],
-       "`they're closed on Mondays. But you do get one Sunday off every four weeks` (`once a month` = `every four weeks`). Bẫy: thứ Hai là ngày nhà hàng đóng cửa mọi tuần, không phải ngày nghỉ mỗi tháng một lần."),
+       "`they're closed on Mondays. But you do get one Sunday off every four weeks` (`once a month` = `every four weeks`). Bẫy: thứ Hai là ngày nhà hàng đóng cửa mọi tuần, không phải ngày nghỉ mỗi tháng một lần; Saturday sai vì cuối tuần vẫn phải làm (`a lot of evening and weekend work`)."),
 ]
 
 SECTIONS: list[tuple] = [
@@ -147,7 +147,7 @@ DAY = {
             "Nghe người nói đánh vần một tên riêng và ghép đúng chữ cái."],
     "ielts": "Part 1 là phần dễ nhất của Listening, nên mỗi câu sai ở đây là điểm mất oan. Quy tắc: đoán loại từ trước khi nghe, chép đúng từ trong bài, nghe hết lượt thoại rồi mới chốt đáp án.",
     "source": C18 + ", Listening Part 1; từ vựng chọn từ bài nghe theo phương pháp của khóa học",
-    "family": "Việc làm và công nghệ",
+    "family": "Việc làm: tuyển dụng ở nhà hàng",
     "recognize": {"straightforward"},
     "editor": ("Bài nghe theo Cambridge IELTS 18, Test 2, Part 1 (đề trang 32–33, script trang 104–105, đáp án trang 121). Lời thoại đúng script của sách "
                "(lượt cuối trong sách bị cắt ngay chỗ hết phần nghe); app đọc lại bằng hai giọng tổng hợp. Như Part 1 ở Tuần 1: chọn đáp án trước (10 câu, "
@@ -155,7 +155,7 @@ DAY = {
     "book": [("Cambridge IELTS 18", "32–33", "Bài nghe Working at Milo's Restaurants, câu 1–10 (trong app: chọn đáp án, rồi gõ lại)", 10, 15)],
     "sittings": [
         ("Từ để nghe trước · phúc lợi và yêu cầu", [
-            ("provide", "V", "cung cấp", "The company provides training for all staff.", "Công ty cung cấp chương trình đào tạo cho mọi nhân viên."),
+            ("provide", "V", "cung cấp", "The hotel provides parking for all its guests.", "Khách sạn cung cấp chỗ đậu xe cho mọi khách."),
             ("vacancy", "N", "chỗ trống, vị trí đang tuyển", "There is a vacancy for a receptionist.", "Đang có một vị trí tuyển lễ tân."),
             ("reputation", "N", "danh tiếng, tiếng tăm", "The hotel has a good reputation.", "Khách sạn có tiếng tốt."),
             ("requirement", "N", "yêu cầu, điều kiện bắt buộc", "A degree is a requirement for this job.", "Bằng đại học là điều kiện bắt buộc của công việc này."),
@@ -168,7 +168,7 @@ DAY = {
             ("responsibility", "N", "trách nhiệm, nhiệm vụ", "Her main responsibility is training new staff.", "Trách nhiệm chính của cô ấy là đào tạo nhân viên mới."),
             ("portion", "N", "phần, suất (ăn)", "The portions at this café are very large.", "Các suất ăn ở quán này rất lớn."),
             ("procedure", "N", "quy trình, thủ tục", "Follow the safety procedure at all times.", "Luôn làm theo quy trình an toàn."),
-            ("stock", "N", "hàng tồn, hàng trong kho", "We need to check the stock every week.", "Chúng ta cần kiểm tra hàng tồn mỗi tuần."),
+            ("stock", "N", "hàng trong kho, hàng sẵn có", "We need to check the stock every week.", "Chúng ta cần kiểm tra hàng trong kho mỗi tuần."),
             ("delivery", "N", "việc giao hàng, đợt hàng giao", "The delivery arrives before breakfast.", "Hàng được giao đến trước bữa sáng."),
             ("straightforward", "A", "đơn giản, dễ hiểu, không rắc rối", "The instructions are straightforward.", "Các hướng dẫn rất đơn giản."),
         ]),
