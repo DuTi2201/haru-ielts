@@ -26,7 +26,7 @@ PRON = {
     "ferry": "/ˈferi/",
     "platform": "/ˈplætfɔːm/",
     "motorway": "/ˈməʊtəweɪ/",
-    "harbour": "/ˈhɑːbə(r)/",
+    "port": "/pɔːt/",
     "coast": "/kəʊst/",
 }
 
@@ -39,12 +39,12 @@ NOTES = {
     "ferry": "take the ferry / go by ferry: đi phà.",
     "platform": "the train leaves from platform 4: số sân ga đứng sau, không có the.",
     "motorway": "Đường cao tốc ở Anh. Kiểu Mỹ: highway hoặc freeway.",
-    "harbour": "Kiểu Anh viết harbour, kiểu Mỹ viết harbor.",
+    "port": "Cảng lớn cho tàu biển: a port city (thành phố cảng). Đến cảng: arrive at the port.",
     "coast": "on the coast: ở vùng ven biển; along the coast: dọc bờ biển.",
 }
 
 S1_WORDS = ["park", "brake", "queue", "transport", "navigate"]
-S2_WORDS = ["ferry", "platform", "motorway", "harbour", "coast"]
+S2_WORDS = ["ferry", "platform", "motorway", "port", "coast"]
 
 SECOND = [
     {"key": "a1", "icon": "car", "head": "Số ít", "en": "My dad bought me a car. The car was blue.", "vi": "Lần hai: the car."},
@@ -181,7 +181,7 @@ SITTING_2 = [
     {"kind": "word", "headword": "ferry", "lines": [{"say": "Trước câu Speaking, học năm danh từ về bến bãi và đường sá. Từ thứ nhất: phà."}]},
     {"kind": "word", "headword": "platform", "lines": [{"say": "Từ thứ hai: sân ga. Số của sân ga đứng phía sau và không có the."}]},
     {"kind": "word", "headword": "motorway", "lines": [{"say": "Từ thứ ba: đường cao tốc, cách gọi của người Anh."}]},
-    {"kind": "word", "headword": "harbour", "lines": [{"say": "Từ thứ tư: bến cảng. Đề nghe cho hai từ thì the cộng một danh từ vẫn nằm trong giới hạn."}]},
+    {"kind": "word", "headword": "port", "lines": [{"say": "Từ thứ tư: cảng biển. Đề nghe cho hai từ thì the cộng một danh từ vẫn nằm trong giới hạn."}]},
     {"kind": "word", "headword": "coast", "lines": [{"say": "Từ cuối: bờ biển. Câu ví dụ có the, vì đó là bờ biển của vùng đang nói tới."}]},
     {"kind": "scene", "visual": "speaking_answer", "eyebrow": "IELTS Speaking Part 2", "title": "Kể một chuyến đi bằng the",
      "data": {"question": "Describe a trip you took to the sea.", "question_vi": "Kể về một chuyến đi biển của bạn.",

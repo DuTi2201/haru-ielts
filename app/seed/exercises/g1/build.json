@@ -7362,7 +7362,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "My brother plays ( ㉠ ) guitar in a band.",
+   "text": "My brother plays ( ㉠ ) (a / an / the) violin every evening.",
    "blanks": [
     {
      "id": "㉠",
@@ -7370,7 +7370,7 @@
      "accepted": [
       "the"
      ],
-     "common_errors_vi": "Chơi nhạc cụ: play the guitar."
+     "common_errors_vi": "Chơi nhạc cụ: play the violin."
     }
    ],
    "tips_vi": []
@@ -7384,7 +7384,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 2",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "The rich ( ㉠ ) (pay) more tax than the poor.",
+   "text": "In most countries, the rich ( ㉠ ) (pay) more tax than the poor.",
    "blanks": [
     {
      "id": "㉠",

@@ -11959,7 +11959,7 @@
       }
      ],
      "answer": "1",
-     "explanation_vi": "Tên hành tinh (trừ the earth) không có the.",
+     "explanation_vi": "Tên hành tinh (trừ the earth / Earth) không có the.",
      "tags": [],
      "prompt_vi": "Bạn kể về một nhà khoa học muốn đưa người lên Sao Hỏa."
     }
@@ -11989,7 +11989,7 @@
       }
      ],
      "answer": "2",
-     "explanation_vi": "Chơi nhạc cụ: play the + nhạc cụ.",
+     "explanation_vi": "Chơi nhạc cụ: play the + nhạc cụ là cách nói chuẩn.",
      "tags": [],
      "prompt_vi": "Bạn kể em gái bạn biết chơi đàn piano."
     }
@@ -12338,7 +12338,7 @@
       }
      ],
      "answer": "2",
-     "explanation_vi": "catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. Đề chỉ cho chọn bus hoặc the bus, nên đáp án là the bus; bus đứng một mình là sai vì bus đếm được.",
+     "explanation_vi": "catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. catch a bus cũng đúng, nhưng ở đây chọn the bus; bus đứng một mình là sai vì bus đếm được, buses không hợp vì chỉ đi một chuyến.",
      "tags": [],
      "prompt_vi": "It's too far to walk so I think I'll catch «…»."
     }
@@ -12504,7 +12504,7 @@
       }
      ],
      "answer": "1",
-     "explanation_vi": "Tên hành tinh (trừ the earth) không có the: Venus, Mars, Jupiter.",
+     "explanation_vi": "Tên hành tinh (trừ the earth / Earth) không có the: Venus, Mars, Jupiter.",
      "tags": [],
      "prompt_vi": "Do you think that they'll ever send a manned mission to «…» Venus?"
     }
