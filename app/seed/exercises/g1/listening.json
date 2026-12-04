@@ -767,6 +767,62 @@
    ]
   },
   {
+   "id": "G1D43D1",
+   "skill": "listening",
+   "type": "listen_dictation",
+   "title_vi": "Nghe chép · Tuần 4 · Ngày 3",
+   "instruction_vi": "Nghe rồi gõ lại từng câu. Nghe lại bao nhiêu lần cũng được. Sau khi kiểm tra, nghe lại và đọc theo.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "F",
+      "text": "Education is important.",
+      "vi": "Giáo dục là điều quan trọng."
+     },
+     {
+      "speaker": "M",
+      "text": "I go to work by bus.",
+      "vi": "Tôi đi làm bằng xe buýt."
+     },
+     {
+      "speaker": "F",
+      "text": "The traffic is terrible today.",
+      "vi": "Hôm nay giao thông tệ quá."
+     }
+    ]
+   },
+   "focus": [
+    {
+     "ko": "traffic",
+     "vi": "giao thông, xe cộ trên đường"
+    },
+    {
+     "ko": "luggage",
+     "vi": "hành lý"
+    },
+    {
+     "ko": "fuel",
+     "vi": "nhiên liệu"
+    },
+    {
+     "ko": "congestion",
+     "vi": "sự ùn tắc"
+    },
+    {
+     "ko": "petrol",
+     "vi": "xăng"
+    },
+    {
+     "ko": "cycle",
+     "vi": "đạp xe"
+    }
+   ],
+   "tips_vi": [
+    "Nghe âm cuối: -s của ngôi thứ ba, 's và n't, -ing. Sau khi kiểm tra, nghe lại và nhại theo đúng nhịp."
+   ]
+  },
+  {
    "id": "G1D27L1",
    "skill": "listening",
    "type": "listen_interview",

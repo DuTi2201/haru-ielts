@@ -780,6 +780,49 @@
    ]
   },
   {
+   "id": "G1D43M1",
+   "skill": "writing",
+   "type": "write_essay",
+   "number": "M1",
+   "title_vi": "Câu của tôi · Tuần 4 · Ngày 3",
+   "points": 5,
+   "instruction_vi": "Thành phố có nên chi nhiều tiền hơn cho giao thông công cộng không? Viết ba, bốn câu: một câu về khái niệm chung không mạo từ (public transport, traffic), một câu số nhiều nói chung, một câu có the cho thứ đã xác định. Gõ bằng bàn phím tiếng Anh. Đúng sai chưa quan trọng: quan trọng là câu nói về chính bạn.",
+   "limits": {
+    "min": 8,
+    "max": 40
+   },
+   "prompt_en": "Should cities spend more money on public transport? Write three or four sentences.",
+   "framework_vi": [
+    "Nghĩ điều bạn muốn nói trước, bằng tiếng Việt cũng được.",
+    "Tự hỏi: việc đó nằm ở đâu trên trục thời gian?",
+    "Chọn thì theo câu trả lời đó rồi mới viết."
+   ],
+   "model_answer_en": "I think cities should invest more in public transport. Traffic is a serious problem, and cars pollute the air. Buses reduce congestion, and many people go to work by bus. In my city, the buses are old and slow.",
+   "model_note_vi": "Bài mẫu chỉ là một ví dụ. Câu của bạn phải đúng với bạn.",
+   "checklist_vi": [
+    "Mỗi câu có chủ ngữ và động từ đã chia.",
+    "Thì khớp với điều bạn muốn nói.",
+    "Ngôi thứ ba số ít có -s; sau do/does là nguyên thể."
+   ],
+   "rubric": [
+    {
+     "criterion_vi": "Đúng đề, nội dung là của chính bạn",
+     "max": 1,
+     "note_vi": "Fluency and coherence"
+    },
+    {
+     "criterion_vi": "Khái niệm chung và danh từ không đếm được không có mạo từ; nói chung dùng số nhiều; đã xác định dùng the",
+     "max": 2,
+     "note_vi": "Grammatical range"
+    },
+    {
+     "criterion_vi": "Không viết a traffic, luggages, the education (nói chung); go to work, by bus không có mạo từ",
+     "max": 2,
+     "note_vi": "Grammatical accuracy"
+    }
+   ]
+  },
+  {
    "id": "G1D5M1",
    "skill": "writing",
    "type": "write_essay",

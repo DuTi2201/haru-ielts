@@ -1,0 +1,1016 @@
+{
+ "slug": "g1-d43-no-article-ideas-in-general-materials-places-by-their",
+ "title": "Tuần 4 · Ngày 3 · Không dùng mạo từ: khái niệm chung, chất liệu, nơi chốn theo mục đích, và ba bước chọn mạo từ",
+ "title_en": "No article: ideas in general, materials, places by their purpose, and three steps to choose",
+ "topic": "Tuần 4 · Giao thông (Transportation)",
+ "track": "beginner",
+ "level": 4,
+ "sort_order": 143,
+ "summary": "Không dùng mạo từ với danh từ trừu tượng nói chung (education, music, maths) và chất liệu, đồ dạng hạt, dạng bột (rice, sand, coffee); dùng the khi danh từ trừu tượng đã được xác định; không dùng mạo từ với nơi chốn khi nói về mục đích (go to school, go to hospital, go by bus); chọn mạo từ theo ba bước. Thẻ: khái niệm nói chung; chất liệu, đồ dạng hạt, dạng bột; nơi chốn theo mục đích; Ba bước chọn mạo từ.",
+ "vocab": [
+  {
+   "headword": "traffic",
+   "pos": "N",
+   "meaning_vi": "giao thông, xe cộ trên đường",
+   "example_en": "There is heavy traffic in the city centre.",
+   "example_vi": "Trung tâm thành phố đông xe.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈtræfɪk/",
+   "note_vi": "Không đếm được: heavy traffic, a lot of traffic; không viết a traffic, traffics."
+  },
+  {
+   "headword": "luggage",
+   "pos": "N",
+   "meaning_vi": "hành lý",
+   "example_en": "You can take one piece of luggage.",
+   "example_vi": "Bạn được mang một kiện hành lý.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈlʌɡɪdʒ/",
+   "note_vi": "Không đếm được: a piece of luggage, two pieces of luggage. Từ gần nghĩa kiểu Mỹ: baggage."
+  },
+  {
+   "headword": "fuel",
+   "pos": "N",
+   "meaning_vi": "nhiên liệu",
+   "example_en": "Electric cars don't use fuel.",
+   "example_vi": "Ô tô điện không dùng nhiên liệu.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈfjuːəl/",
+   "note_vi": "Thường không đếm được khi nói chung: fuel prices. Các loại nhiên liệu: fossil fuels (đếm được)."
+  },
+  {
+   "headword": "congestion",
+   "pos": "N",
+   "meaning_vi": "sự ùn tắc",
+   "example_en": "Congestion is a problem in many cities.",
+   "example_vi": "Ùn tắc là vấn đề ở nhiều thành phố.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/kənˈdʒestʃən/",
+   "note_vi": "traffic congestion: ùn tắc giao thông. Không đếm được."
+  },
+  {
+   "headword": "petrol",
+   "pos": "N",
+   "meaning_vi": "xăng",
+   "example_en": "Petrol is expensive this year.",
+   "example_vi": "Năm nay xăng đắt.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈpetrəl/",
+   "note_vi": "Kiểu Anh: petrol; kiểu Mỹ: gas. Không đếm được."
+  },
+  {
+   "headword": "cycle",
+   "pos": "V",
+   "meaning_vi": "đạp xe",
+   "example_en": "I cycle to work every day.",
+   "example_vi": "Ngày nào tôi cũng đạp xe đi làm.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ˈsaɪkl/",
+   "note_vi": "cycle to work: đạp xe đi làm. Danh từ: cycling (việc đạp xe), cyclist (người đạp xe)."
+  },
+  {
+   "headword": "emit",
+   "pos": "V",
+   "meaning_vi": "thải ra, phát ra",
+   "example_en": "Cars emit carbon dioxide.",
+   "example_vi": "Ô tô thải ra khí các-bon đi-ô-xít.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/iˈmɪt/",
+   "note_vi": "emit gas / carbon dioxide / light. Danh từ: emissions (khí thải, thường dùng số nhiều)."
+  },
+  {
+   "headword": "pollute",
+   "pos": "V",
+   "meaning_vi": "làm ô nhiễm",
+   "example_en": "Old buses pollute the air.",
+   "example_vi": "Xe buýt cũ làm ô nhiễm không khí.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/pəˈluːt/",
+   "note_vi": "pollute the air / water. Danh từ: pollution (không đếm được)."
+  },
+  {
+   "headword": "invest",
+   "pos": "V",
+   "meaning_vi": "đầu tư",
+   "example_en": "The city should invest in public transport.",
+   "example_vi": "Thành phố nên đầu tư vào giao thông công cộng.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/ɪnˈvest/",
+   "note_vi": "invest in something: đầu tư vào. Danh từ: investment."
+  },
+  {
+   "headword": "reduce",
+   "pos": "V",
+   "meaning_vi": "giảm",
+   "example_en": "Cycling can reduce congestion.",
+   "example_vi": "Đạp xe có thể giảm ùn tắc.",
+   "family": "Từ của ngày",
+   "priority": "core",
+   "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7; phiên âm: Oxford Learner's Dictionaries (BrE)",
+   "pron": "/rɪˈdjuːs/",
+   "note_vi": "reduce traffic / pollution / costs. Danh từ: reduction."
+  }
+ ],
+ "grammar": [
+  {
+   "pattern": "Không mạo từ · khái niệm nói chung",
+   "meaning_vi": "Danh từ trừu tượng nói chung, môn học, môn thể thao: không a, không the; đã xác định thì dùng the",
+   "usage_context_vi": "## Khái niệm nói chung: không mạo từ\nchips: education; happiness; music; maths; history; football; public transport\n## Một từ, ba nghĩa\nside: Khái niệm | Education is important. | giáo dục nói chung |\nside: Một nền | She had a good education. | việc học của một người |\nside: Đã xác định | The education she received was excellent. | việc học của cô ấy |\n## Trừu tượng mà đã xác định thì dùng the\nside: Nói chung | Music helps me relax. | âm nhạc nói chung |\nside: Xác định | The music in this film is beautiful. | nhạc của bộ phim này |",
+   "contrasts": [],
+   "example_en": "Education is important.\nShe had a good education.\nMusic helps me relax.\nThe music in this film is beautiful.",
+   "example_vi": "Giáo dục là điều quan trọng.\nCô ấy được học hành tử tế.\nÂm nhạc giúp tôi thư giãn.\nNhạc trong bộ phim này rất hay.",
+   "importance": "must",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "( ) is very important for young people.",
+    "options": [
+     "Education",
+     "The education",
+     "An education",
+     "Educations"
+    ],
+    "why": "Khái niệm nói chung → không mạo từ."
+   },
+   "step_vi": "Khi nào dùng",
+   "note_vi": "Lỗi người Việt hay mắc: Thêm the trước khái niệm chung: ~~The education is important~~ → Education is important. ~~I'm good at the maths~~ → I'm good at maths.",
+   "exam_tip_vi": "Writing Task 2: chủ đề nói chung (Education, Technology, Public transport) đứng đầu câu không có mạo từ."
+  },
+  {
+   "pattern": "Không mạo từ · chất liệu, đồ dạng hạt, dạng bột",
+   "meaning_vi": "rice, sand, dust, coffee, sugar: không đếm trực tiếp; muốn đếm thì mượn đơn vị",
+   "usage_context_vi": "## Không đếm trực tiếp\nchips: rice; sand; dust; sugar; coffee; water; traffic; luggage\n## Muốn đếm thì mượn đơn vị\npat: một hạt | a grain of + chất | a grain of rice, a grain of sand\npat: một hạt bụi | a speck of dust | a speck of dust\npat: một cốc, một cái | a cup of / a piece of | a cup of coffee, a piece of luggage\n## hair có hai nghĩa\nside: Cả mái tóc | Her hair is long. | không đếm được |\nside: Một sợi | There's a hair in my soup. | đếm được |",
+   "contrasts": [],
+   "example_en": "We need some rice for dinner.\nThere was sand everywhere after the storm.\nI only have one piece of luggage.\nThe traffic is terrible today.",
+   "example_vi": "Chúng ta cần ít gạo cho bữa tối.\nSau cơn bão, cát ở khắp nơi.\nTôi chỉ có một kiện hành lý.\nHôm nay giao thông tệ quá.",
+   "importance": "must",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "Can you buy some ( ) on your way home?",
+    "options": [
+     "rice",
+     "rices",
+     "a rice",
+     "the rices"
+    ],
+    "why": "rice không đếm được: không a, không s."
+   },
+   "step_vi": "Cấu tạo",
+   "note_vi": "Lỗi người Việt hay mắc: ~~a rice~~ → a grain of rice / some rice. ~~two luggages~~ → two pieces of luggage. ~~a traffic~~ → traffic, some traffic.",
+   "exam_tip_vi": "Gọi đồ uống: two coffees, please (hai cốc) là cách nói được chấp nhận; khi nói chất cà phê nói chung thì coffee không đếm được."
+  },
+  {
+   "pattern": "Không mạo từ · nơi chốn theo mục đích",
+   "meaning_vi": "go to school, go to hospital, go to prison, go to work, go home, go by bus: nói về mục đích, không có mạo từ",
+   "usage_context_vi": "## Mục đích: không mạo từ\nside: Đi học | Children go to school at six. | là học sinh |\nside: Đến ngôi trường | I went to the school to see the head teacher. | là khách |\nside: Đi chữa bệnh | She went to hospital after the accident. | là bệnh nhân |\nside: Đến bệnh viện | We went to the hospital to visit her. | là khách |\n!Kiểu Anh: go to hospital. Kiểu Mỹ thường nói go to the hospital.\n## Đi lại: không mạo từ\nchips: go by bus; go by train; travel by car; go on foot; go home; go to work",
+   "contrasts": [],
+   "example_en": "Children go to school at six.\nShe went to hospital after the accident.\nI go to work by bus.\nWe went to the hospital to visit her.",
+   "example_vi": "Trẻ em đi học lúc sáu tuổi.\nCô ấy phải vào viện sau vụ tai nạn.\nTôi đi làm bằng xe buýt.\nChúng tôi đến bệnh viện thăm cô ấy.",
+   "importance": "must",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "After the accident, he was taken to ( ) hospital.",
+    "options": [
+     "no word",
+     "an",
+     "a",
+     "the hospitals"
+    ],
+    "why": "Kiểu Anh: vào viện chữa bệnh → hospital không mạo từ."
+   },
+   "step_vi": "Ranh giới",
+   "note_vi": "Lỗi người Việt hay mắc: ~~go by the bus~~ → go by bus. ~~go to the home~~ → go home. ~~go on the foot~~ → go on foot.",
+   "exam_tip_vi": "Speaking Part 1 về đi lại: I go to work by bus / I usually walk: không có mạo từ sau by."
+  },
+  {
+   "pattern": "Ba bước chọn mạo từ",
+   "meaning_vi": "Bước 1 nhóm không mạo từ; bước 2 đã xác định thì the; bước 3 nói chung thì số nhiều, một cái nhắc lần đầu thì a / an",
+   "usage_context_vi": "step: Bước 1 | Có thuộc nhóm không mạo từ không? Khái niệm chung, chất liệu, nơi chốn theo mục đích, môn học, châu lục.\nstep: Bước 2 | Đã xác định chưa? Nhắc lần hai, qua ngữ cảnh, duy nhất, nhóm cố định: the (số ít và số nhiều).\nstep: Bước 3 | Chưa xác định: nói chung thì số nhiều; một cái nhắc lần đầu thì a / an theo âm đọc.\n!Đi đủ ba bước theo thứ tự: không nhảy thẳng tới quy tắc lần đầu a, lần hai the.",
+   "contrasts": [],
+   "example_en": "Traffic is a big problem in big cities.\nThe traffic on our street is getting worse.\nCars cause pollution.\nI bought a car last year.",
+   "example_vi": "Giao thông là một vấn đề lớn ở các thành phố lớn.\nGiao thông trên phố chúng tôi ngày càng tệ.\nÔ tô gây ô nhiễm.\nNăm ngoái tôi mua một chiếc ô tô.",
+   "importance": "normal",
+   "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 7, pp. 42-43; cách giảng của khóa học",
+   "check": {
+    "stem": "( ) is a big problem in Hanoi.",
+    "options": [
+     "Traffic",
+     "A traffic",
+     "Traffics",
+     "The traffics"
+    ],
+    "why": "Bước 1: traffic không đếm được, nói chung → không mạo từ."
+   },
+   "step_vi": "Khi nào dùng",
+   "note_vi": "Lỗi người Việt hay mắc: Chỉ nhìn lần đầu hay lần hai mà quên bước 1: ~~a traffic~~, ~~an education is important~~.",
+   "exam_tip_vi": "Viết xong một đoạn Task 2, soát từng danh từ theo ba bước; đây là cách nhanh nhất để bớt lỗi mạo từ."
+  }
+ ],
+ "notes": [
+  {
+   "title": "Mục tiêu của ngày",
+   "body": "• Không dùng mạo từ với danh từ trừu tượng nói chung, môn học, môn thể thao\n• Đếm chất liệu và đồ dạng hạt bằng đơn vị: a grain of rice, a cup of coffee\n• Phân biệt go to school (đi học) với go to the school (đến ngôi trường)\n• Chọn mạo từ theo ba bước: nhóm không mạo từ, đã xác định, nói chung hay một cái",
+   "kind": "goal"
+  },
+  {
+   "title": "Bài của sách nằm trong app",
+   "body": "• Đọc bảng Zero article và phần Education, Travel, Public buildings của Articles in phrases and expressions (khoảng 10 phút)\n• Bài A · câu 2, 5, 8, 9 và B · câu 3, 9 (6 câu, khoảng 8 phút)\n• Các bài này đã có sẵn trong app, ở các buổi \"Bài trong sách\" cuối ngày, kèm đáp án của sách và lời giải thích từng câu. Nếu có sách giấy, bạn có thể làm trên sách trước rồi chấm lại trong app. Sau khi học thẻ, với mỗi câu sai hãy tự nói lại câu đó theo ý muốn nói.",
+   "kind": "language"
+  },
+  {
+   "title": "Dùng ở đâu trong IELTS",
+   "body": "Writing Task 2 bàn về khái niệm chung (Education is important, Public transport reduces traffic): không có mạo từ. Viết the education hay a traffic là lỗi Grammatical accuracy hay gặp nhất của người Việt.",
+   "kind": "language"
+  }
+ ],
+ "bank": "g1",
+ "coach": {
+  "focus_vi": [
+   "khái niệm nói chung: Danh từ trừu tượng nói chung, môn học, môn thể thao: không a, không the; đã xác định thì dùng the",
+   "chất liệu, đồ dạng hạt, dạng bột: rice, sand, dust, coffee, sugar: không đếm trực tiếp; muốn đếm thì mượn đơn vị",
+   "nơi chốn theo mục đích: go to school, go to hospital, go to prison, go to work, go home, go by bus: nói về mục đích, không có mạo từ"
+  ],
+  "watch_out_vi": [
+   "Thêm the trước khái niệm chung: ~~The education is important~~ → Education is important. ~~I'm good at the maths~~ → I'm good at maths.",
+   "~~a rice~~ → a grain of rice / some rice. ~~two luggages~~ → two pieces of luggage. ~~a traffic~~ → traffic, some traffic."
+  ]
+ },
+ "exercise_ids": [
+  "G1D43I1",
+  "G1D43I2",
+  "G1D43I3",
+  "G1D43I4",
+  "G1D43I5",
+  "G1D43I6",
+  "G1D43I7",
+  "G1D43I8",
+  "G1D43Q1",
+  "G1D43Q2",
+  "G1D43Q3",
+  "G1D43Q4",
+  "G1D43Q5",
+  "G1D43Q6",
+  "G1D43Q7",
+  "G1D43KA3A-1",
+  "G1D43KA3A-2",
+  "G1D43KA3A-3",
+  "G1D43KA3A-4",
+  "G1D43KA3B-1",
+  "G1D43KA3B-2",
+  "G1D43B1",
+  "G1D43B2",
+  "G1D43B3",
+  "G1D43B4",
+  "G1D43B5",
+  "G1D43F1",
+  "G1D43F2",
+  "G1D43F3",
+  "G1D43F4",
+  "G1D43F5",
+  "G1D43D1",
+  "G1D43M1"
+ ],
+ "sessions": [
+  {
+   "title_vi": "Buổi 1 · khái niệm chung, chất liệu: không mạo từ",
+   "can_do_vi": "Sau buổi này bạn không dùng mạo từ với khái niệm nói chung và chất liệu, đếm được hành lý, gạo, cát bằng đơn vị, và dùng the khi danh từ trừu tượng đã xác định.",
+   "use_vi": "Writing Task 2 bàn về khái niệm chung (Education is important, Public transport reduces traffic): không có mạo từ. Viết the education hay a traffic là lỗi Grammatical accuracy hay gặp nhất của người V",
+   "vocab": [
+    "traffic",
+    "luggage",
+    "fuel",
+    "congestion",
+    "petrol"
+   ],
+   "grammar": [
+    "Không mạo từ · khái niệm nói chung",
+    "Không mạo từ · chất liệu, đồ dạng hạt, dạng bột"
+   ],
+   "check": [
+    "G1D43I1",
+    "G1D43I2",
+    "G1D43I3",
+    "G1D43Q1",
+    "G1D43Q2",
+    "G1D43I4",
+    "G1D43I5",
+    "G1D43Q3",
+    "G1D43Q4"
+   ],
+   "lecture": [
+    {
+     "kind": "title",
+     "hook": "Education is important hay The education is important?",
+     "lines": [
+      {
+       "say": "Bạn mở đầu bài viết: giáo dục là điều quan trọng. Có cần the trước chữ giáo dục không?",
+       "show": "hook"
+      },
+      {
+       "say": "Buổi này học khi nào không dùng mạo từ nào cả: với khái niệm nói chung, rồi với chất liệu và đồ dạng hạt."
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "ref_table",
+     "eyebrow": "Bản chất",
+     "title": "Một từ, ba nghĩa",
+     "data": {
+      "cols": [
+       "Nghĩa",
+       "Câu",
+       "Mạo từ"
+      ],
+      "rows": [
+       {
+        "key": "e1",
+        "head": "Khái niệm chung",
+        "en": "Education is important.",
+        "vi": "Giáo dục nói chung: không mạo từ."
+       },
+       {
+        "key": "e2",
+        "head": "Một nền, một quá trình",
+        "en": "She had a good education.",
+        "vi": "Việc học của một người: a."
+       },
+       {
+        "key": "e3",
+        "head": "Đã xác định",
+        "en": "The education she received was excellent.",
+        "vi": "Việc học của cô ấy: the."
+       }
+      ],
+      "rule": "Khái niệm nói chung: không mạo từ. Một nền, một quá trình: a. Đã xác định: the."
+     },
+     "lines": [
+      {
+       "say": "Thử với chữ giáo dục. Nghĩa thứ nhất: giáo dục nói chung, một khái niệm. Không có mạo từ nào cả.",
+       "show": "e1"
+      },
+      {
+       "en": "Education is important.",
+       "vi": "Giáo dục là điều quan trọng.",
+       "gap": true
+      },
+      {
+       "say": "Nghĩa thứ hai: việc học hành của một người, như một nền tảng người đó có được. Lúc này đếm được, có mạo từ ây.",
+       "show": "e2"
+      },
+      {
+       "en": "She had a good education.",
+       "vi": "Cô ấy được học hành tử tế.",
+       "gap": true
+      },
+      {
+       "say": "Nghĩa thứ ba: việc học của chính cô ấy, đã được xác định bằng cụm phía sau. Dùng the.",
+       "show": "e3"
+      },
+      {
+       "en": "The education she received was excellent.",
+       "vi": "Việc học cô ấy nhận được rất xuất sắc.",
+       "gap": true
+      },
+      {
+       "say": "Cùng một từ, ba cách dùng. Khái niệm nói chung thì không có mạo từ. Mở đầu bài viết bằng chữ giáo dục nói chung, không viết the.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "picture_cards",
+     "eyebrow": "Ranh giới",
+     "title": "Trừu tượng mà đã xác định thì dùng the",
+     "data": {
+      "rows": [
+       {
+        "key": "m1",
+        "icon": "star",
+        "head": "Nói chung",
+        "en": "Music helps me relax.",
+        "vi": "Âm nhạc nói chung."
+       },
+       {
+        "key": "m2",
+        "icon": "monitor",
+        "head": "Đã xác định",
+        "en": "The music in this film is beautiful.",
+        "vi": "Nhạc của bộ phim này."
+       },
+       {
+        "key": "m3",
+        "icon": "discuss",
+        "head": "Tình cảm đã xác định",
+        "en": "The love I have for my family is very strong.",
+        "vi": "Tình yêu dành cho gia đình mình."
+       }
+      ],
+      "rule": "Danh từ trừu tượng nói chung: không mạo từ. Đã xác định bằng ngữ cảnh hay cụm phía sau: the."
+     },
+     "lines": [
+      {
+       "say": "Âm nhạc nói chung giúp bạn thư giãn: không có mạo từ.",
+       "show": "m1"
+      },
+      {
+       "en": "Music helps me relax.",
+       "vi": "Âm nhạc giúp tôi thư giãn.",
+       "gap": true
+      },
+      {
+       "say": "Nhạc của một bộ phim cụ thể thì đã được xác định: dùng the.",
+       "show": "m2"
+      },
+      {
+       "en": "The music in this film is beautiful.",
+       "vi": "Nhạc trong bộ phim này rất hay.",
+       "gap": true
+      },
+      {
+       "say": "Tình cảm cũng vậy. Tình yêu nói chung không có mạo từ; tình yêu dành riêng cho gia đình mình thì đã xác định.",
+       "show": "m3"
+      },
+      {
+       "en": "The love I have for my family is very strong.",
+       "vi": "Tình yêu tôi dành cho gia đình rất lớn.",
+       "gap": true
+      },
+      {
+       "say": "Môn học và môn thể thao cũng là khái niệm, nên không có mạo từ: giỏi toán, thích bóng đá. Danh từ trừu tượng nói chung không có mạo từ; đã xác định thì dùng the.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "ref_table",
+     "eyebrow": "Chất liệu",
+     "title": "Quá nhỏ, quá nhiều để đếm",
+     "data": {
+      "cols": [
+       "Nhóm",
+       "Ví dụ",
+       "Ghi nhớ"
+      ],
+      "rows": [
+       {
+        "key": "r1",
+        "head": "Hạt nhỏ, dạng bột",
+        "en": "We need some rice. There was sand everywhere.",
+        "vi": "Không a, không thêm s."
+       },
+       {
+        "key": "r2",
+        "head": "Muốn đếm thì mượn đơn vị",
+        "en": "a grain of rice, a speck of dust, a cup of coffee",
+        "vi": "Một hạt, một hạt bụi, một cốc."
+       },
+       {
+        "key": "r3",
+        "head": "Hành lý, giao thông",
+        "en": "I only have one piece of luggage.",
+        "vi": "luggage, traffic cũng không đếm được."
+       },
+       {
+        "key": "r4",
+        "head": "hair có hai nghĩa",
+        "en": "Her hair is long. There's a hair in my soup.",
+        "vi": "Cả mái tóc / một sợi tóc."
+       }
+      ],
+      "rule": "Hạt nhỏ, dạng bột, hành lý, giao thông: không a, không s. Muốn đếm thì mượn đơn vị: a grain of, a piece of, a cup of."
+     },
+     "lines": [
+      {
+       "say": "Gạo, cát, bụi: sờ được, nhưng quá nhỏ và quá nhiều, nên người bản xứ không đếm trực tiếp. Không có mạo từ ây, không thêm đuôi ét.",
+       "show": "r1"
+      },
+      {
+       "en": "We need some rice. There was sand everywhere.",
+       "vi": "Chúng ta cần ít gạo. Cát ở khắp nơi.",
+       "gap": true
+      },
+      {
+       "say": "Muốn đếm, hãy mượn một đơn vị: một hạt gạo, một hạt bụi, một cốc cà phê.",
+       "show": "r2"
+      },
+      {
+       "en": "a grain of rice, a speck of dust, a cup of coffee"
+      },
+      {
+       "say": "Chủ đề giao thông có hai từ như vậy: hành lý và giao thông. Một kiện hành lý phải nói qua một đơn vị.",
+       "show": "r3"
+      },
+      {
+       "en": "I only have one piece of luggage.",
+       "vi": "Tôi chỉ có một kiện hành lý.",
+       "gap": true
+      },
+      {
+       "say": "Riêng chữ tóc có hai nghĩa. Cả mái tóc thì không đếm được. Một sợi tóc rơi vào bát canh thì đếm được, dùng mạo từ ây.",
+       "show": "r4"
+      },
+      {
+       "en": "Her hair is long. There's a hair in my soup.",
+       "vi": "Tóc cô ấy dài. Có một sợi tóc trong bát canh của tôi.",
+       "gap": true
+      },
+      {
+       "say": "Hạt nhỏ, dạng bột, hành lý, giao thông: không có mạo từ ây, không thêm đuôi ét. Muốn đếm thì mượn đơn vị.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "traffic",
+     "lines": [
+      {
+       "say": "Năm danh từ của buổi này đều không đếm được. Từ thứ nhất: giao thông, xe cộ trên đường."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "luggage",
+     "lines": [
+      {
+       "say": "Từ thứ hai: hành lý. Câu ví dụ đếm bằng đơn vị một kiện."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "fuel",
+     "lines": [
+      {
+       "say": "Từ thứ ba: nhiên liệu."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "congestion",
+     "lines": [
+      {
+       "say": "Từ thứ tư: sự ùn tắc. Câu ví dụ đứng đầu câu, không có mạo từ."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "petrol",
+     "lines": [
+      {
+       "say": "Từ cuối: xăng, cách gọi của người Anh."
+      }
+     ]
+    },
+    {
+     "kind": "recap",
+     "lines": [
+      {
+       "say": "Giáo dục nói chung: không có the. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
+       "show": "title"
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.",
+     "lines": [
+      {
+       "say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học nơi chốn theo mục đích, rồi ba bước chọn mạo từ.",
+       "show": "title"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title_vi": "Buổi 2 · nơi chốn theo mục đích, ba bước chọn mạo từ",
+   "can_do_vi": "Sau buổi này bạn phân biệt go to school với go to the school, nói đúng go to work, by bus, on foot, và chọn mạo từ cho một danh từ theo ba bước.",
+   "use_vi": "Writing Task 2 bàn về khái niệm chung (Education is important, Public transport reduces traffic): không có mạo từ. Viết the education hay a traffic là lỗi Grammatical accuracy hay gặp nhất của người V",
+   "vocab": [
+    "cycle",
+    "emit",
+    "pollute",
+    "invest",
+    "reduce"
+   ],
+   "grammar": [
+    "Không mạo từ · nơi chốn theo mục đích",
+    "Ba bước chọn mạo từ"
+   ],
+   "check": [
+    "G1D43I6",
+    "G1D43I7",
+    "G1D43I8",
+    "G1D43Q5",
+    "G1D43Q6",
+    "G1D43Q7"
+   ],
+   "lecture": [
+    {
+     "kind": "title",
+     "hook": "go to school hay go to the school: khác nhau thế nào?",
+     "lines": [
+      {
+       "say": "Trường học đếm được, vậy mà khi nói đi học, người ta không dùng mạo từ trước school. Nhưng có lúc lại dùng the. Khác nhau ở đâu?",
+       "show": "hook"
+      },
+      {
+       "say": "Buổi này học nơi chốn theo mục đích, rồi ba bước để chọn mạo từ cho bất kỳ danh từ nào."
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "picture_cards",
+     "eyebrow": "Mục đích",
+     "title": "Đi học hay đến ngôi trường?",
+     "data": {
+      "rows": [
+       {
+        "key": "p1",
+        "icon": "book",
+        "head": "Đi học",
+        "en": "Children go to school at six.",
+        "vi": "Là học sinh: không mạo từ."
+       },
+       {
+        "key": "p2",
+        "icon": "user_icon",
+        "head": "Đến ngôi trường",
+        "en": "I went to the school to see the head teacher.",
+        "vi": "Là khách: the school."
+       },
+       {
+        "key": "p3",
+        "icon": "plus_heart",
+        "head": "Đi chữa bệnh",
+        "en": "She went to hospital after the accident.",
+        "vi": "Là bệnh nhân, kiểu Anh: không mạo từ."
+       },
+       {
+        "key": "p4",
+        "icon": "car",
+        "head": "Đi lại",
+        "en": "I go to work by bus.",
+        "vi": "go home, on foot, by train: không mạo từ."
+       }
+      ],
+      "rule": "Nói về mục đích (đi học, đi chữa bệnh, đi làm, đi lại): không mạo từ. Nói về tòa nhà, với tư cách khách: the."
+     },
+     "lines": [
+      {
+       "say": "Trẻ em đi học: đây là khái niệm đi học, không phải đến một ngôi trường nào. Không có mạo từ.",
+       "show": "p1"
+      },
+      {
+       "en": "Children go to school at six.",
+       "vi": "Trẻ em đi học lúc sáu tuổi.",
+       "gap": true
+      },
+      {
+       "say": "Phụ huynh đến trường để gặp hiệu trưởng: lúc này là đến một tòa nhà, với tư cách khách. Dùng the.",
+       "show": "p2"
+      },
+      {
+       "en": "I went to the school to see the head teacher.",
+       "vi": "Tôi đến trường để gặp hiệu trưởng.",
+       "gap": true
+      },
+      {
+       "say": "Bệnh viện cũng vậy. Vào viện để chữa bệnh, người Anh không dùng mạo từ; người Mỹ thường dùng the. Đến bệnh viện thăm người ốm thì dùng the.",
+       "show": "p3"
+      },
+      {
+       "en": "She went to hospital after the accident.",
+       "vi": "Cô ấy phải vào viện sau vụ tai nạn.",
+       "gap": true
+      },
+      {
+       "say": "Chủ đề của tuần là đi lại. Đi làm, về nhà, đi bộ, đi bằng xe buýt: đều không có mạo từ.",
+       "show": "p4"
+      },
+      {
+       "en": "I go to work by bus.",
+       "vi": "Tôi đi làm bằng xe buýt.",
+       "gap": true
+      },
+      {
+       "en": "We usually go home on foot.",
+       "vi": "Chúng tôi thường đi bộ về nhà.",
+       "gap": true,
+       "recap": false
+      },
+      {
+       "say": "Nói về mục đích thì không có mạo từ. Nói về tòa nhà, hay đến đó với tư cách khách, thì dùng the.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "ref_table",
+     "eyebrow": "Quy trình",
+     "title": "Ba bước chọn mạo từ",
+     "data": {
+      "cols": [
+       "Bước",
+       "Ví dụ",
+       "Hỏi gì"
+      ],
+      "rows": [
+       {
+        "key": "s1",
+        "head": "Bước 1",
+        "en": "Traffic is a big problem in big cities.",
+        "vi": "Nhóm không mạo từ? Có: dừng ở đây."
+       },
+       {
+        "key": "s2",
+        "head": "Bước 2",
+        "en": "The traffic on our street is getting worse.",
+        "vi": "Đã xác định? Có: the."
+       },
+       {
+        "key": "s3",
+        "head": "Bước 3 · nói chung",
+        "en": "Cars cause pollution.",
+        "vi": "Chưa xác định, nói chung: số nhiều."
+       },
+       {
+        "key": "s4",
+        "head": "Bước 3 · một cái",
+        "en": "I bought a car last year.",
+        "vi": "Một cái, nhắc lần đầu: a / an."
+       }
+      ],
+      "rule": "Đi đủ ba bước theo thứ tự: nhóm không mạo từ, đã xác định, rồi nói chung hay một cái."
+     },
+     "lines": [
+      {
+       "say": "Gộp ba ngày lại thành một quy trình. Bước một: danh từ có thuộc nhóm không mạo từ không? Khái niệm chung, chất liệu, nơi chốn theo mục đích. Có thì dừng ở đây.",
+       "show": "s1"
+      },
+      {
+       "en": "Traffic is a big problem in big cities.",
+       "vi": "Giao thông là một vấn đề lớn ở các thành phố lớn.",
+       "gap": true
+      },
+      {
+       "say": "Bước hai: nếu không, danh từ đã được xác định chưa? Nhắc lần hai, qua ngữ cảnh, thứ duy nhất, nhóm cố định. Có thì dùng the, số ít hay số nhiều đều vậy.",
+       "show": "s2"
+      },
+      {
+       "en": "The traffic on our street is getting worse.",
+       "vi": "Giao thông trên phố chúng tôi ngày càng tệ.",
+       "gap": true
+      },
+      {
+       "say": "Bước ba: chưa xác định. Nói chung về một loại vật đếm được thì dùng số nhiều.",
+       "show": "s3"
+      },
+      {
+       "en": "Cars cause pollution.",
+       "vi": "Ô tô gây ô nhiễm.",
+       "gap": true
+      },
+      {
+       "say": "Còn nói về một cái, nhắc lần đầu, thì dùng ây hoặc en theo âm đọc.",
+       "show": "s4"
+      },
+      {
+       "en": "I bought a car last year.",
+       "vi": "Năm ngoái tôi mua một chiếc ô tô.",
+       "gap": true
+      },
+      {
+       "say": "Đi đủ ba bước theo thứ tự. Đừng nhảy thẳng tới quy tắc lần đầu ây, lần hai the. Viết xong một đoạn, soát từng danh từ theo ba bước này.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "cycle",
+     "lines": [
+      {
+       "say": "Trước câu Speaking, học năm động từ cho bài viết về giao thông. Từ thứ nhất: đạp xe."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "emit",
+     "lines": [
+      {
+       "say": "Từ thứ hai: thải ra. Danh từ của nó, khí thải, thường dùng ở số nhiều."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "pollute",
+     "lines": [
+      {
+       "say": "Từ thứ ba: làm ô nhiễm. Câu ví dụ có the, vì không khí là thứ đã xác định quanh ta."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "invest",
+     "lines": [
+      {
+       "say": "Từ thứ tư: đầu tư. Luôn đi cùng giới từ in."
+      }
+     ]
+    },
+    {
+     "kind": "word",
+     "headword": "reduce",
+     "lines": [
+      {
+       "say": "Từ cuối: giảm. Câu ví dụ có hai danh từ không đếm được, không có mạo từ."
+      }
+     ]
+    },
+    {
+     "kind": "scene",
+     "visual": "speaking_answer",
+     "eyebrow": "IELTS Speaking Part 3",
+     "title": "Bàn về khái niệm chung",
+     "data": {
+      "question": "Should cities spend more money on public transport?",
+      "question_vi": "Thành phố có nên chi nhiều tiền hơn cho giao thông công cộng không?",
+      "short": "Yes.",
+      "parts": [
+       {
+        "key": "q1",
+        "role": "Trả lời thẳng",
+        "tense": "không mạo từ",
+        "en": "Yes, I think cities should invest more in public transport.",
+        "vi": "Có, tôi nghĩ thành phố nên đầu tư nhiều hơn vào giao thông công cộng."
+       },
+       {
+        "key": "q2",
+        "role": "Khái niệm chung",
+        "tense": "không mạo từ",
+        "en": "Traffic is a serious problem, and cars pollute the air.",
+        "vi": "Giao thông là vấn đề nghiêm trọng, và ô tô làm ô nhiễm không khí."
+       },
+       {
+        "key": "q3",
+        "role": "Nói chung",
+        "tense": "số nhiều",
+        "en": "Buses reduce congestion, and many people go to work by bus.",
+        "vi": "Xe buýt giảm ùn tắc, và nhiều người đi làm bằng xe buýt."
+       },
+       {
+        "key": "q4",
+        "role": "Đã xác định",
+        "tense": "the",
+        "en": "In my city, the buses are old and slow.",
+        "vi": "Ở thành phố tôi, xe buýt cũ và chậm."
+       }
+      ],
+      "rule": "Khái niệm chung, chất liệu: không mạo từ. Nói chung về một loại vật: số nhiều. Thứ đã xác định: the."
+     },
+     "lines": [
+      {
+       "say": "Giám khảo hỏi thành phố có nên chi nhiều tiền hơn cho giao thông công cộng không."
+      },
+      {
+       "en": "Should cities spend more money on public transport?",
+       "show": "q"
+      },
+      {
+       "say": "Chỉ đáp một chữ thì quá ngắn.",
+       "show": "short"
+      },
+      {
+       "say": "Câu một: trả lời thẳng. Giao thông công cộng là khái niệm chung, không có mạo từ."
+      },
+      {
+       "en": "Yes, I think cities should invest more in public transport.",
+       "vi": "Có, tôi nghĩ thành phố nên đầu tư nhiều hơn vào giao thông công cộng.",
+       "gap": true,
+       "show": "q1"
+      },
+      {
+       "say": "Câu hai: giao thông nói chung không có mạo từ; ô tô nói chung ở số nhiều."
+      },
+      {
+       "en": "Traffic is a serious problem, and cars pollute the air.",
+       "vi": "Giao thông là vấn đề nghiêm trọng, và ô tô làm ô nhiễm không khí.",
+       "gap": true,
+       "show": "q2"
+      },
+      {
+       "say": "Câu ba: xe buýt nói chung ở số nhiều, đi làm bằng xe buýt thì không có mạo từ."
+      },
+      {
+       "en": "Buses reduce congestion, and many people go to work by bus.",
+       "vi": "Xe buýt giảm ùn tắc, và nhiều người đi làm bằng xe buýt.",
+       "gap": true,
+       "show": "q3"
+      },
+      {
+       "say": "Câu bốn: xe buýt của thành phố tôi, đã xác định, nên dùng the."
+      },
+      {
+       "en": "In my city, the buses are old and slow.",
+       "vi": "Ở thành phố tôi, xe buýt cũ và chậm.",
+       "gap": true,
+       "show": "q4"
+      },
+      {
+       "say": "Khái niệm chung: không mạo từ. Nói chung về một loại vật: số nhiều. Thứ đã xác định: the. Hãy trả lời câu hỏi này bằng ý kiến của chính bạn.",
+       "show": "rule"
+      }
+     ]
+    },
+    {
+     "kind": "recap",
+     "lines": [
+      {
+       "say": "Đi học thì không có mạo từ; đến ngôi trường với tư cách khách thì dùng the. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.",
+       "show": "title"
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "next": "Tiếp theo: học thẻ và từ, làm bài, rồi buổi 3 để xếp câu, nghe chép và viết.",
+     "lines": [
+      {
+       "say": "Hết phần giảng của ngày ba. Bạn học các thẻ và từ trong app, làm bài, rồi sang buổi ba để xếp câu, nghe chép và viết về giao thông công cộng.",
+       "show": "title"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title_vi": "Buổi 3 · vận dụng: xếp câu, gõ, nghe chép, viết",
+   "can_do_vi": "Sau buổi này bạn tự xếp và gõ đúng câu không mạo từ, nghe chép được câu về giao thông, rồi viết vài câu về giao thông công cộng.",
+   "use_vi": "Writing Task 2 bàn về khái niệm chung (Education is important, Public transport reduces traffic): không có mạo từ. Viết the education hay a traffic là lỗi Grammatical accuracy hay gặp nhất của người V",
+   "vocab": [],
+   "check": [
+    "G1D43B1",
+    "G1D43B2",
+    "G1D43B3",
+    "G1D43B4",
+    "G1D43B5",
+    "G1D43F1",
+    "G1D43F2",
+    "G1D43F3",
+    "G1D43F4",
+    "G1D43F5",
+    "G1D43D1",
+    "G1D43M1"
+   ]
+  },
+  {
+   "title_vi": "Luyện theo sách · Chọn từ hoặc cụm đúng (+1)",
+   "can_do_vi": "Sau buổi này bạn đã làm xong các bài của sách ngay trong app: chọn từ hoặc cụm đúng; chọn a, an, the, hoặc không cần từ nào.",
+   "use_vi": "Làm sau khi học thẻ: mỗi câu sai có lời giải thích, hãy tự nói lại câu đó theo ý muốn nói rồi mới sang câu sau.",
+   "check": [
+    "G1D43KA3A-1",
+    "G1D43KA3A-2",
+    "G1D43KA3A-3",
+    "G1D43KA3A-4",
+    "G1D43KA3B-1",
+    "G1D43KA3B-2"
+   ]
+  }
+ ],
+ "editor_notes": [
+  {
+   "title": "Nguồn",
+   "body": "Ý và thứ tự giảng theo Buổi 7 của khóa học (mạo từ); khung và số trang theo Destination B2, Unit 7. Ví dụ, câu hỏi và lời giải thích do khóa học tự soạn, đã đối chiếu (docs/WEEK4_PLAN.md, phần điểm cần chỉnh)."
+  }
+ ]
+}

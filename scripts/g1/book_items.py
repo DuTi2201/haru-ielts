@@ -609,3 +609,20 @@ SECTIONS += [
         "Do you think that they'll ever send a manned mission to «…» Venus? | không cần từ | the | a | an | Tên hành tinh (trừ the earth / Earth) không có the: Venus, Mars, Jupiter.",
     ]),
 ]
+
+# ---------------------------------------------------------------- week 4, day 3 (build day 43): Destination B2 Unit 7, A (items 2, 5, 8, 9) and B (items 3, 9)
+# Answers: the book's key (p. 233): A 2 cricket; 5 prison; 8 music; 9 chemistry. B 3 D (no word); 9 D (no word).
+# Reasons follow session 7 (stages 4-5; stage 6 as corrected in class: a sport, prison as a concept, music in general, a
+# school subject; coffee as a substance, like sand or dust; at night, a fixed phrase).
+SECTIONS += [
+    (43, "A3A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?", "choice", [
+        "People play «…» in South Africa, Australia and Sri Lanka. | cricket | the cricket | a cricket | Môn thể thao nói chung → không mạo từ: play cricket, play football.",
+        "The robber was sent to «…» for a total of three years. | prison | the prison | a prison | be sent to prison: bị đi tù, nói về mục đích, khái niệm → không mạo từ. the prison là chính tòa nhà nhà tù.",
+        "I like to listen to «…» in my free time. | music | the music | a music | Âm nhạc nói chung → không mạo từ. the music chỉ dùng khi đã xác định (the music in this film).",
+        "My favourite subject at school is «…». | chemistry | the chemistry | a chemistry | Môn học → không mạo từ. the chemistry chỉ dùng khi nói một mối liên hệ hay phản ứng cụ thể (the chemistry between them).",
+    ]),
+    (43, "A3B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ».", "choice", [
+        "We're out of «…» coffee, so could you get some from the supermarket? | không cần từ | a | an | the | coffee ở đây là cà phê bột, một chất như cát hay gạo → không đếm được, không mạo từ. two coffees chỉ dùng khi gọi hai cốc.",
+        "I went to see the doctor because I'm finding it difficult to sleep at «…» night. | không cần từ | a | an | the | at night là cụm cố định, không có mạo từ; khác với in the morning, in the evening.",
+    ]),
+]

@@ -7420,6 +7420,211 @@
    "tips_vi": []
   },
   {
+   "id": "G1D43B1",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Giáo dục là điều quan trọng.",
+   "tiles": [
+    "important",
+    "is",
+    "Education"
+   ],
+   "answers": [
+    "Education is important"
+   ]
+  },
+  {
+   "id": "G1D43B2",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Tôi đi làm bằng xe buýt.",
+   "tiles": [
+    "work",
+    "to",
+    "I",
+    "bus",
+    "go",
+    "by"
+   ],
+   "answers": [
+    "I go to work by bus"
+   ]
+  },
+  {
+   "id": "G1D43B3",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Hôm nay giao thông tệ quá.",
+   "tiles": [
+    "today",
+    "terrible",
+    "is",
+    "The",
+    "traffic"
+   ],
+   "answers": [
+    "The traffic is terrible today"
+   ]
+  },
+  {
+   "id": "G1D43B4",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Tôi chỉ có một kiện hành lý.",
+   "tiles": [
+    "luggage",
+    "piece",
+    "only",
+    "one",
+    "of",
+    "I",
+    "have"
+   ],
+   "answers": [
+    "I only have one piece of luggage"
+   ]
+  },
+  {
+   "id": "G1D43B5",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Âm nhạc giúp tôi thư giãn.",
+   "tiles": [
+    "me",
+    "relax",
+    "Music",
+    "helps"
+   ],
+   "answers": [
+    "Music helps me relax"
+   ]
+  },
+  {
+   "id": "G1D43F1",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 3",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "( ㉠ ) (petrol) is getting more expensive every year.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Petrol"
+     ],
+     "common_errors_vi": "petrol không đếm được, nói chung → không mạo từ, viết hoa đầu câu."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D43F2",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 3",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "( ㉠ ) (happiness) is more important than money.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Happiness"
+     ],
+     "common_errors_vi": "Danh từ trừu tượng nói chung → không mạo từ, viết hoa đầu câu."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D43F3",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 3",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "We need two ( ㉠ ) (piece) of luggage.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "pieces"
+     ],
+     "common_errors_vi": "luggage không đếm được → two pieces of luggage."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D43F4",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 3",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "I go to work ( ㉠ ) foot.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "on"
+     ],
+     "common_errors_vi": "go on foot: không mạo từ."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D43F5",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 3",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "( ㉠ ) (car) emit a lot of carbon dioxide.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Cars"
+     ],
+     "common_errors_vi": "Nói chung về một loại vật đếm được → số nhiều, không mạo từ."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
    "id": "G1D5KA18-1",
    "skill": "build",
    "type": "write_fill",

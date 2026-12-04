@@ -12511,6 +12511,693 @@
    ]
   },
   {
+   "id": "G1D43I1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I1",
+     "options": [
+      {
+       "id": "1",
+       "text": "Education is important for every child."
+      },
+      {
+       "id": "2",
+       "text": "The education is important for every child."
+      },
+      {
+       "id": "3",
+       "text": "An education is important for every child."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Khái niệm nói chung → không mạo từ.",
+     "tags": [],
+     "prompt_vi": "Bạn viết câu mở đầu bài Task 2 về giáo dục nói chung."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I2",
+     "options": [
+      {
+       "id": "1",
+       "text": "The music in this film is beautiful."
+      },
+      {
+       "id": "2",
+       "text": "A music in this film is beautiful."
+      },
+      {
+       "id": "3",
+       "text": "Music in this film is beautiful."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`in this film` xác định nhạc nào → the.",
+     "tags": [],
+     "prompt_vi": "Bạn khen nhạc của bộ phim vừa xem."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I3",
+     "options": [
+      {
+       "id": "1",
+       "text": "I was good at a maths at school."
+      },
+      {
+       "id": "2",
+       "text": "I was good at the maths at school."
+      },
+      {
+       "id": "3",
+       "text": "I was good at maths at school."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Môn học → không mạo từ.",
+     "tags": [],
+     "prompt_vi": "Bạn kể bạn giỏi toán ở trường."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I4",
+     "options": [
+      {
+       "id": "1",
+       "text": "I only have one luggage."
+      },
+      {
+       "id": "2",
+       "text": "I only have one piece of luggage."
+      },
+      {
+       "id": "3",
+       "text": "I only have a luggage."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "luggage không đếm được → one piece of luggage.",
+     "tags": [],
+     "prompt_vi": "Bạn nói hành lý của bạn chỉ có một kiện."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I5",
+     "options": [
+      {
+       "id": "1",
+       "text": "The traffics are terrible today."
+      },
+      {
+       "id": "2",
+       "text": "The traffic is terrible today."
+      },
+      {
+       "id": "3",
+       "text": "A traffic is terrible today."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "traffic không đếm được: không a, không s; giao thông hôm nay đã xác định → the traffic.",
+     "tags": [],
+     "prompt_vi": "Bạn than hôm nay giao thông tệ quá."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I6",
+     "options": [
+      {
+       "id": "1",
+       "text": "My son started a school at six."
+      },
+      {
+       "id": "2",
+       "text": "My son started the schools at six."
+      },
+      {
+       "id": "3",
+       "text": "My son started school at six."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Đi học, nói về mục đích → school không mạo từ.",
+     "tags": [],
+     "prompt_vi": "Bạn kể con bạn bắt đầu đi học năm sáu tuổi."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I7",
+     "options": [
+      {
+       "id": "1",
+       "text": "I went to the school to meet his teacher."
+      },
+      {
+       "id": "2",
+       "text": "I went to a school to meet his teacher."
+      },
+      {
+       "id": "3",
+       "text": "I went to school to meet his teacher."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Đến ngôi trường với tư cách khách → the school. go to school là đi học.",
+     "tags": [],
+     "prompt_vi": "Bạn kể bạn đến trường của con để gặp cô giáo."
+    }
+   ]
+  },
+  {
+   "id": "G1D43I8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 3",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D43I8",
+     "options": [
+      {
+       "id": "1",
+       "text": "I go to a work by a bus."
+      },
+      {
+       "id": "2",
+       "text": "I go to the work by the bus."
+      },
+      {
+       "id": "3",
+       "text": "I go to work by bus."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "go to work, by bus: không mạo từ.",
+     "tags": [],
+     "prompt_vi": "Bạn kể bạn đi làm bằng xe buýt."
+    }
+   ]
+  },
+  {
+   "id": "G1D43Q1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q1",
+     "options": [
+      {
+       "id": "1",
+       "text": "Educations"
+      },
+      {
+       "id": "2",
+       "text": "The education"
+      },
+      {
+       "id": "3",
+       "text": "An education"
+      },
+      {
+       "id": "4",
+       "text": "Education"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "Khái niệm nói chung → không mạo từ.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "( ) is very important for young people."
+   }
+  },
+  {
+   "id": "G1D43Q2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q2",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Môn thể thao → không mạo từ.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "My brother loves ( ) football."
+   }
+  },
+  {
+   "id": "G1D43Q3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q3",
+     "options": [
+      {
+       "id": "1",
+       "text": "rices"
+      },
+      {
+       "id": "2",
+       "text": "the rices"
+      },
+      {
+       "id": "3",
+       "text": "a rice"
+      },
+      {
+       "id": "4",
+       "text": "rice"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "rice không đếm được: không a, không s.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Can you buy some ( ) on your way home?"
+   }
+  },
+  {
+   "id": "G1D43Q4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q4",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Muốn đếm: a speck of dust.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "There's ( ) speck of dust on your glasses."
+   }
+  },
+  {
+   "id": "G1D43Q5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q5",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "the hospitals"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Kiểu Anh: vào viện chữa bệnh → hospital không mạo từ.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "After the accident, he was taken to ( ) hospital."
+   }
+  },
+  {
+   "id": "G1D43Q6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q6",
+     "options": [
+      {
+       "id": "1",
+       "text": "by a"
+      },
+      {
+       "id": "2",
+       "text": "on the"
+      },
+      {
+       "id": "3",
+       "text": "by"
+      },
+      {
+       "id": "4",
+       "text": "by the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "by + phương tiện, không mạo từ: by train.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I usually travel ( ) train."
+   }
+  },
+  {
+   "id": "G1D43Q7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 3",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D43Q7",
+     "options": [
+      {
+       "id": "1",
+       "text": "Traffics"
+      },
+      {
+       "id": "2",
+       "text": "A traffic"
+      },
+      {
+       "id": "3",
+       "text": "Traffic"
+      },
+      {
+       "id": "4",
+       "text": "The traffics"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Bước 1: traffic không đếm được, nói chung → không mạo từ.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "( ) is a big problem in Hanoi."
+   }
+  },
+  {
+   "id": "G1D43KA3A-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (1/4)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?",
+   "questions": [
+    {
+     "id": "G1D43KA3A-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "the cricket"
+      },
+      {
+       "id": "2",
+       "text": "cricket"
+      },
+      {
+       "id": "3",
+       "text": "a cricket"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Môn thể thao nói chung → không mạo từ: play cricket, play football.",
+     "tags": [],
+     "prompt_vi": "People play «…» in South Africa, Australia and Sri Lanka."
+    }
+   ]
+  },
+  {
+   "id": "G1D43KA3A-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (2/4)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?",
+   "questions": [
+    {
+     "id": "G1D43KA3A-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "prison"
+      },
+      {
+       "id": "2",
+       "text": "a prison"
+      },
+      {
+       "id": "3",
+       "text": "the prison"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "be sent to prison: bị đi tù, nói về mục đích, khái niệm → không mạo từ. the prison là chính tòa nhà nhà tù.",
+     "tags": [],
+     "prompt_vi": "The robber was sent to «…» for a total of three years."
+    }
+   ]
+  },
+  {
+   "id": "G1D43KA3A-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (3/4)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?",
+   "questions": [
+    {
+     "id": "G1D43KA3A-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "a music"
+      },
+      {
+       "id": "2",
+       "text": "the music"
+      },
+      {
+       "id": "3",
+       "text": "music"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Âm nhạc nói chung → không mạo từ. the music chỉ dùng khi đã xác định (the music in this film).",
+     "tags": [],
+     "prompt_vi": "I like to listen to «…» in my free time."
+    }
+   ]
+  },
+  {
+   "id": "G1D43KA3A-4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn từ hoặc cụm đúng (4/4)",
+   "instruction_vi": "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?",
+   "questions": [
+    {
+     "id": "G1D43KA3A-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "a chemistry"
+      },
+      {
+       "id": "2",
+       "text": "the chemistry"
+      },
+      {
+       "id": "3",
+       "text": "chemistry"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Môn học → không mạo từ. the chemistry chỉ dùng khi nói một mối liên hệ hay phản ứng cụ thể (the chemistry between them).",
+     "tags": [],
+     "prompt_vi": "My favourite subject at school is «…»."
+    }
+   ]
+  },
+  {
+   "id": "G1D43KA3B-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (1/2)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ».",
+   "questions": [
+    {
+     "id": "G1D43KA3B-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "coffee ở đây là cà phê bột, một chất như cát hay gạo → không đếm được, không mạo từ. two coffees chỉ dùng khi gọi hai cốc.",
+     "tags": [],
+     "prompt_vi": "We're out of «…» coffee, so could you get some from the supermarket?"
+    }
+   ]
+  },
+  {
+   "id": "G1D43KA3B-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn a, an, the, hoặc không cần từ nào (2/2)",
+   "instruction_vi": "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ».",
+   "questions": [
+    {
+     "id": "G1D43KA3B-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "at night là cụm cố định, không có mạo từ; khác với in the morning, in the evening.",
+     "tags": [],
+     "prompt_vi": "I went to see the doctor because I'm finding it difficult to sleep at «…» night."
+    }
+   ]
+  },
+  {
    "id": "G1D5KB18-1",
    "skill": "reading",
    "type": "read_cloze",
