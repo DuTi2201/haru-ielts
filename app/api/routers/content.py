@@ -1820,6 +1820,10 @@ async def get_my_plan(
         )
 
     practice = await _practice_by_lesson(db, profile.id)
+    # the entry check is taken on its own (onboarding); the course itself starts at Tuần 1 · Ngày 1
+    entry_id = (await db.execute(select(Lesson.id).where(Lesson.slug == "g1-entry-test"))).scalars().first()
+    lesson_items.pop(entry_id, None)
+    practice.pop(entry_id, None)
     picked = pick_next_lesson(
         lesson_items, {(s.item_type, s.item_id): (s.strength, s.last_seen) for s in states}, lesson_order, practice
     )
