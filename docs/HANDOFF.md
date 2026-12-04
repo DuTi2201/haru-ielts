@@ -952,3 +952,36 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
     - Các câu còn báo lệch đều do bộ nhận giọng ghi "ây" thành *a* và "en" thành *an*, tức đúng âm mạo từ cần đọc.
     - Một số câu lệch do ranh giới đoạn cắt ngay trước chữ *app*.
     - Không có câu nào đọc sai.
+
+## Tuần 4 · Ngày 2 và Ngày 3: The; không dùng mạo từ (build day 42 và 43, lesson id 72 và 73)
+
+- **Ngày 2 (the)**: `#D 42`, `lecture_w4d2.py`, book_items `A2A`/`A2B` (A câu 1, 3, 10; B câu 2, 5, 8, 10), `tests/test_lesson_w4d2_quality.py`.
+  - 4 thẻ: the với số ít và số nhiều, nhắc lần hai; xác định qua ngữ cảnh, người nói, câu trước (chuỗi danh từ cho Coherence); thứ duy nhất; các nhóm cố định.
+  - 10 từ: park, brake, queue, transport (động từ, /trænˈspɔːt/), navigate / ferry, platform, motorway, port, coast.
+  - `harbour` bị thay bằng `port` vì `harbour` đã gắn nhãn recognize ở bài B1 Unit 9 (`test_vocab_priority`).
+- **Ngày 3 (không mạo từ)**: `#D 43`, `lecture_w4d3.py`, book_items `A3A`/`A3B` (A câu 2, 5, 8, 9; B câu 3, 9), `tests/test_lesson_w4d3_quality.py`.
+  - 4 thẻ: khái niệm chung (education theo ba nghĩa); chất liệu và đơn vị đếm (a grain of, a speck of, a piece of; hair có hai nghĩa); nơi chốn theo mục đích tách riêng với cụm đi lại cố định (go home, by bus, on foot); ba bước chọn mạo từ.
+  - 10 từ: traffic, luggage, fuel, congestion, petrol (danh từ, dùng không đếm được) / cycle, emit, pollute, invest, reduce.
+- **Giọng đọc chữ the**: khi chữ *the* đứng một mình trong câu tiếng Việt, giọng Việt đọc thành "thể" (bộ kiểm audio bắt được ở Ngày 2).
+  - Từ nay lời giảng gọi là "mạo từ đờ", tương tự "mạo từ ây", "mạo từ en". *the* nằm trong cụm tiếng Anh (*the tickets*, *the moon*) vẫn để nguyên.
+  - Đã sửa cả Ngày 1–3 và thu lại audio: 71 s1, s2; 72 s1, s2; 73 s1, s2.
+  - Script dùng để sửa: `/tmp/thefix2.py`. Script dùng để kiểm: `/tmp/thecheck.py` (liệt kê *the* nằm trong đoạn giọng Việt đọc).
+- **Rà soát (senior), đã sửa**:
+  - Ngày 2:
+    - vùng địa lý và nhạc cụ không phải lúc nào cũng có the (*Siberia*, *plays guitar in a band*);
+    - đề Listening hai từ: viết hay không viết the thường đều được chấp nhận;
+    - câu F có gợi ý "(a / an / the)" và mốc thời gian;
+    - tiếng Việt vẫn có loại từ đứng trước danh từ (con, cái): sửa thành "không có mạo từ tương đương the".
+  - Ngày 3:
+    - 4 câu có hai đáp án đều đúng (*an education*, *on the train*, *a hospital*);
+    - bước 1 của quy trình: nếu danh từ đã được xác định thì sang bước 2 (*the traffic on our street*);
+    - *education* đi với a nhưng không có số nhiều;
+    - *invest* thường (không phải luôn) đi với in;
+    - "lúc sáu tuổi" → *start school at the age of six*;
+    - giọng văn: "tệ quá" → "rất tệ".
+- **Kiểm tra**:
+  - Toàn bộ test giống 31 lỗi cũ.
+  - Xem trước bài giảng của Ngày 2 và 3 không có lỗi tràn khung hay chồng chữ.
+  - Audio đã kiểm bằng `/tmp/aud/verifyW4.py`, gộp ba bài và chỉ lấy bản mới nhất của mỗi buổi. Thời lượng: 71 s1 394 s; 72 s1 417 s, s2 429 s; 73 s1 364 s, s2 477 s.
+    - Kết quả: 217 đoạn, không câu nào đọc sai.
+    - Những đoạn còn báo lệch đều do bộ nhận giọng ghi "đờ" thành *the*, "ây" thành *a*, "en" thành *an*, tức đúng âm mạo từ cần đọc.
