@@ -948,4 +948,7 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
 - **Kiểm tra**:
   - Toàn bộ test giống 31 lỗi cũ.
   - Xem trước bài giảng không có lỗi tràn khung hay chồng chữ. Nhãn 10px viết hoa là kiểu chung của các ngày trước.
-  - Audio s1 405 s, s2 530 s, đã kiểm bằng `verify41.py`.
+  - Audio s1 405 s, s2 528 s. Bản s2 thu lại sau khi sửa một câu mà giọng đọc bỏ mất phần tiếng Việt. Đã kiểm 88 câu bằng `verify41.py`:
+    - Các câu còn báo lệch đều do bộ nhận giọng ghi "ây" thành *a* và "en" thành *an*, tức đúng âm mạo từ cần đọc.
+    - Một số câu lệch do ranh giới đoạn cắt ngay trước chữ *app*.
+    - Không có câu nào đọc sai.
