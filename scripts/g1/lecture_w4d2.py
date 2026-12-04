@@ -171,7 +171,7 @@ SITTING_2 = [
         {"en": "Someone called the police.", "vi": "Có người đã gọi cảnh sát.", "gap": True},
         {"say": "Nhóm ba: thập kỷ. Những năm chín mươi là từ năm một nghìn chín trăm chín mươi đến hết năm chín mươi chín. Luôn có the đứng trước, đuôi ét đứng sau.", "show": "g3"},
         {"en": "Cars became cheaper in the 1990s.", "vi": "Ô tô rẻ hơn vào những năm 1990.", "gap": True},
-        {"say": "Nhóm bốn: the cộng một tính từ để chỉ một nhóm người, như người giàu, người già. Nghĩa là số nhiều nhưng không thêm đuôi ét.", "show": "g4"},
+        {"say": "Nhóm bốn: the cộng một tính từ để chỉ một nhóm người, như người giàu, người già. Cụm này mang nghĩa số nhiều nhưng không thêm đuôi ét.", "show": "g4"},
         {"en": "The government should help the old.", "vi": "Chính phủ nên giúp người già.", "gap": True},
         {"say": "Nhóm năm: đại dương, biển, sông, vùng địa lý, dãy núi. Châu lục thì ngược lại: không có the.", "show": "g5"},
         {"en": "We sailed across the Pacific.", "vi": "Chúng tôi đi thuyền băng qua Thái Bình Dương.", "gap": True},
