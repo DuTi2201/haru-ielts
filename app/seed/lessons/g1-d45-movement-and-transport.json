@@ -48,7 +48,7 @@
    "headword": "slip",
    "pos": "V",
    "meaning_vi": "trượt chân (người, trên mặt trơn)",
-   "note_vi": "Người trượt chân trên mặt trơn. Bánh xe trượt là skid; vấp vào vật cản là trip over.",
+   "note_vi": "Người trượt chân trên mặt trơn. Xe trượt bánh thường là skid; vấp vào vật cản là trip over.",
    "example_en": "Be careful not to slip on the wet floor.",
    "example_vi": "Cẩn thận kẻo trượt chân trên sàn ướt.",
    "family": "Chuyển động và giao thông",
@@ -72,7 +72,7 @@
    "headword": "approach",
    "pos": "V",
    "meaning_vi": "tiến lại gần, đến gần",
-   "note_vi": "Không cần to: approach the station, approach the runway. Danh từ: a new approach (một cách tiếp cận).",
+   "note_vi": "Động từ không cần to: approach the bridge. Danh từ (cách tiếp cận) thì có to: a new approach to teaching.",
    "example_en": "The train is now approaching the station.",
    "example_vi": "Tàu đang tiến vào ga.",
    "family": "Chuyển động và giao thông",
@@ -119,7 +119,7 @@
   {
    "headword": "commute",
    "pos": "V",
-   "meaning_vi": "đi làm, đi học hằng ngày (thường là đường xa)",
+   "meaning_vi": "đi làm, đi học hằng ngày (thường bằng xe, tàu)",
    "note_vi": "Đi làm và về mỗi ngày: commute to and from work. Người đi làm như vậy: commuter.",
    "example_en": "Many people commute to and from work by train.",
    "example_vi": "Nhiều người đi tàu đi làm rồi về nhà mỗi ngày.",
@@ -205,7 +205,7 @@
  "notes": [
   {
    "title": "Mục tiêu của ngày",
-   "body": "• Chọn động từ chuyển động theo chủ thể: kẻ lén lút thì rón rén, người tự tin thì sải bước, người trượt chân trên sàn còn bánh xe trượt trên đường.\n• Dùng đúng giới từ đi kèm: commute to and from work, migrate to, emigrate from; approach không cần to.\n• Phân biệt các cặp dễ nhầm: pedestrian và passer-by, steer và pilot, cargo và load.\n• Dùng 5 đến 10 từ yêu thích trong hai câu về chuyện đi lại của chính mình.",
+   "body": "• Chọn động từ chuyển động theo chủ thể: kẻ lén lút thì rón rén, người tự tin thì sải bước, người trượt chân trên sàn còn bánh xe trượt trên đường.\n• Dùng đúng giới từ đi kèm: commute to and from work, migrate to, emigrate from; động từ approach không cần to (danh từ thì có: an approach to the problem).\n• Phân biệt các cặp dễ nhầm: pedestrian và passer-by, steer và pilot, cargo và load.\n• Dùng 5 đến 10 từ yêu thích trong hai câu về chuyện đi lại của chính mình.",
    "kind": "goal"
   },
   {
@@ -348,7 +348,8 @@
       {
        "en": "The thief crept into the room.",
        "vi": "Tên trộm rón rén lẻn vào phòng.",
-       "gap": true
+       "gap": true,
+       "recap": false
       },
       {
        "say": "Vị sếp mới thì bước dài, tự tin, ai cũng nhìn thấy: sải bước.",
@@ -357,7 +358,8 @@
       {
        "en": "The new boss strode into the room.",
        "vi": "Sếp mới sải bước vào phòng.",
-       "gap": true
+       "gap": true,
+       "recap": false
       },
       {
        "say": "Còn khi mời khách đi theo mình, người ta dùng một cụm lịch sự, cố định. Không ai mời khách đi rón rén.",
@@ -397,7 +399,7 @@
         "key": "s3",
         "head": "skid · trượt bánh",
         "en": "The bus skidded on the icy road.",
-        "vi": "Chỉ dùng cho xe."
+        "vi": "Thường nói về xe."
        },
        {
         "key": "s4",
@@ -428,7 +430,7 @@
        "gap": true
       },
       {
-       "say": "Bánh xe mất độ bám trên mặt đường trơn: skid. Từ này chỉ dành cho xe.",
+       "say": "Bánh xe mất độ bám trên mặt đường trơn: skid. Từ này thường nói về xe.",
        "show": "s3"
       },
       {
@@ -475,13 +477,13 @@
        },
        {
         "key": "h3",
-        "head": "clutch · ôm chặt",
+        "head": "clutch · giữ chặt",
         "en": "The boy clutched his teddy bear.",
-        "vi": "Giữ chặt vào người vì sợ mất.",
+        "vi": "Thường vì sợ hay vì đau.",
         "icon": "heart"
        }
       ],
-      "rule": "grab: chộp lấy nhanh, vội. grasp: nắm chắc (grasp an idea: hiểu một ý). clutch: ôm, giữ chặt vào người."
+      "rule": "grab: chộp lấy nhanh, vội. grasp: nắm chắc (grasp an idea: hiểu một ý). clutch: giữ chặt, ôm chặt, thường vì sợ hay đau."
      },
      "lines": [
       {
@@ -504,7 +506,7 @@
        "recap": false
       },
       {
-       "say": "Từ thứ ba: ôm chặt vào người, vì sợ mất.",
+       "say": "Từ thứ ba: giữ chặt, ôm chặt, thường vì sợ hay vì đau.",
        "show": "h3"
       },
       {
@@ -514,7 +516,7 @@
        "recap": false
       },
       {
-       "say": "Chộp nhanh, vội là grab. Nắm chắc là grasp. Ôm chặt vào người là clutch.",
+       "say": "Chộp nhanh, vội là grab. Nắm chắc là grasp. Giữ chặt vì sợ hay vì đau là clutch.",
        "show": "rule"
       }
      ]
@@ -536,7 +538,7 @@
         "key": "r2",
         "head": "roam · đi khắp vùng rộng",
         "en": "Elephants roam freely in the national park.",
-        "vi": "Hay dùng cho thú vật."
+        "vi": "Người hay thú; nhấn vào vùng rộng."
        },
        {
         "key": "r3",
@@ -558,7 +560,7 @@
        "gap": true
       },
       {
-       "say": "Đàn voi đi khắp cả một khu rừng rộng lớn. Từ này hay dùng cho thú vật.",
+       "say": "Đàn voi đi khắp cả một khu rừng rộng lớn. Người hay thú đều dùng được; điều cốt lõi là vùng đi rất rộng.",
        "show": "r2"
       },
       {
@@ -594,7 +596,7 @@
         "key": "n1",
         "head": "clutched · /klʌtʃt/",
         "en": "She clutched her bag.",
-        "vi": "Đuôi -ed đọc là /t/."
+        "vi": "Sau /tʃ/, đuôi -ed đọc là /t/."
        },
        {
         "key": "n2",
@@ -609,11 +611,11 @@
         "vi": "stride thành strode."
        }
       ],
-      "rule": "Đọc rõ âm cuối: đuôi -ed sau âm vô thanh đọc là /t/. Động từ bất quy tắc: creep thành crept, stride thành strode."
+      "rule": "Đọc rõ âm cuối: đuôi -ed sau âm vô thanh đọc là /t/ (clutched), riêng sau /t/ và /d/ thì đọc là /ɪd/ (accelerated). Động từ bất quy tắc: creep thành crept, stride thành strode."
      },
      "lines": [
       {
-       "say": "Học từ mới, hãy đọc rõ âm cuối. Đuôi quá khứ của động từ, đứng sau một âm không rung cổ họng, đọc là tờ, rất gọn.",
+       "say": "Học từ mới, hãy đọc rõ âm cuối. Đuôi quá khứ của động từ, đứng sau một âm không rung cổ họng, đọc là tờ, rất gọn. Riêng sau âm tờ hay âm đờ thì đọc thành ít, như trong accelerated.",
        "show": "n1"
       },
       {
@@ -763,11 +765,11 @@
         "key": "f3",
         "head": "approach · đến gần",
         "en": "The train is now approaching the station.",
-        "vi": "Không cần to.",
+        "vi": "Động từ: không cần to.",
         "icon": "roadmap"
        }
       ],
-      "rule": "ascend: đi lên; descend: đi xuống; hai từ trang trọng hơn go up, go down. approach: đến gần, đi thẳng với nơi đến, không cần to."
+      "rule": "ascend: đi lên; descend: đi xuống; hai từ trang trọng hơn go up, go down. Động từ approach: đến gần, đi thẳng với nơi đến, không cần to."
      },
      "lines": [
       {
@@ -798,7 +800,7 @@
        "gap": true
       },
       {
-       "say": "Đi lên là ascend, đi xuống là descend, trang trọng hơn go up và go down. Đến gần là approach, không cần giới từ.",
+       "say": "Đi lên là ascend, đi xuống là descend, trang trọng hơn go up và go down. Động từ đến gần là approach, không cần giới từ.",
        "show": "rule"
       }
      ]
@@ -827,7 +829,7 @@
        {
         "key": "a3",
         "head": "velocity · vận tốc",
-        "en": "Light travels at a constant velocity.",
+        "en": "The rocket reached a velocity of 11 kilometres per second.",
         "vi": "Nhớ bằng chữ v của môn Vật lý.",
         "icon": "rocket"
        }
@@ -858,8 +860,8 @@
        "show": "a3"
       },
       {
-       "en": "Light travels at a constant velocity.",
-       "vi": "Ánh sáng đi với vận tốc không đổi.",
+       "en": "The rocket reached a velocity of 11 kilometres per second.",
+       "vi": "Tên lửa đạt vận tốc mười một ki lô mét mỗi giây.",
        "gap": true,
        "recap": false
       },
@@ -880,7 +882,7 @@
         "key": "x1",
         "wrong": "The train is approaching to the station.",
         "right": "The train is approaching the station.",
-        "why": "approach không cần to."
+        "why": "Động từ approach không cần to."
        },
        {
         "key": "x2",
@@ -895,11 +897,11 @@
         "why": "descend đã có nghĩa là xuống: bỏ down."
        }
       ],
-      "rule": "Ba động từ đã chứa sẵn hướng đi: approach không cần to, ascend không cần up, descend không cần down."
+      "rule": "Ba động từ đã chứa sẵn hướng đi: động từ approach không cần to (danh từ thì có: an approach to the problem), ascend không cần up, descend không cần down."
      },
      "lines": [
       {
-       "say": "Lỗi thứ nhất. Người Việt hay nói đến gần tới ga, nên thêm giới từ. Động từ này đi thẳng với nơi đến.",
+       "say": "Lỗi thứ nhất. Người Việt hay nói đến gần tới ga, nên thêm giới từ. Động từ này đi thẳng với nơi đến. Riêng danh từ, nghĩa là cách tiếp cận, thì vẫn có giới từ đi kèm.",
        "show": "x1"
       },
       {
@@ -927,7 +929,7 @@
        "gap": true
       },
       {
-       "say": "Ba động từ này đã chứa sẵn hướng đi. Approach không cần giới từ, ascend không cần up, descend không cần down.",
+       "say": "Ba động từ này đã chứa sẵn hướng đi. Động từ approach không cần giới từ, ascend không cần up, descend không cần down.",
        "show": "rule"
       }
      ]
@@ -1043,9 +1045,16 @@
         "en": "Da Nang is a popular tourist destination.",
         "vi": "Nơi đến cuối cùng.",
         "icon": "suitcase"
+       },
+       {
+        "key": "m4",
+        "head": "a return · a single",
+        "en": "A return to Oxford, please.",
+        "vi": "Vé khứ hồi, vé một chiều (Anh–Anh).",
+        "icon": "calendar"
        }
       ],
-      "rule": "commute to and from work: đi làm rồi về, lặp lại mỗi ngày. route: con đường từ nơi này đến nơi kia. destination: nơi đến cuối cùng."
+      "rule": "commute to and from work: đi làm rồi về, lặp lại mỗi ngày. route: con đường từ nơi này đến nơi kia. destination: nơi đến cuối cùng. Vé khứ hồi: a return; vé một chiều: a single (Anh–Mỹ: round-trip ticket, one-way ticket)."
      },
      "lines": [
       {
@@ -1076,7 +1085,17 @@
        "gap": true
       },
       {
-       "say": "Đi làm rồi về mỗi ngày là commute. Con đường đi là route. Nơi đến cuối cùng là destination.",
+       "say": "Mua vé tàu ở nước Anh, vé khứ hồi gọi là return, vé một chiều là single. Người Mỹ thì nói round trip. Bài nghe phần một rất hay có hai từ này.",
+       "show": "m4"
+      },
+      {
+       "en": "A return to Oxford, please.",
+       "vi": "Cho tôi một vé khứ hồi đi Oxford.",
+       "gap": true,
+       "recap": false
+      },
+      {
+       "say": "Đi làm rồi về mỗi ngày là commute. Con đường đi là route. Nơi đến cuối cùng là destination. Vé khứ hồi là return, vé một chiều là single.",
        "show": "rule"
       }
      ]
@@ -1249,15 +1268,15 @@
        {
         "key": "t3",
         "head": "load · hàng trên xe",
-        "en": "The lorry was carrying a heavy load.",
+        "en": "The van was carrying a load of bricks.",
         "vi": "Thứ một chiếc xe đang chở.",
         "icon": "car"
        },
        {
         "key": "t4",
         "head": "steer · pilot",
-        "en": "You steer a car, but you pilot a plane.",
-        "vi": "Cầm vô lăng: steer; lái máy bay: pilot.",
+        "en": "You steer a boat, but you pilot a plane.",
+        "vi": "Cầm lái xe, tàu: steer; lái máy bay: pilot.",
         "icon": "wrench"
        }
       ],
@@ -1283,22 +1302,22 @@
        "gap": true
       },
       {
-       "say": "Còn những gì chất trên một chiếc xe tải, người Anh hay gọi là load.",
+       "say": "Còn những gì một chiếc xe đang chở, người Anh hay gọi là load.",
        "show": "t3"
       },
       {
-       "en": "The lorry was carrying a heavy load.",
-       "vi": "Chiếc xe tải chở một khối hàng nặng.",
+       "en": "The van was carrying a load of bricks.",
+       "vi": "Chiếc xe tải nhỏ chở một xe gạch.",
        "gap": true,
        "recap": false
       },
       {
-       "say": "Người cầm lái cũng có hai động từ. Cầm vô lăng xe hay bánh lái tàu là steer. Lái máy bay là pilot.",
+       "say": "Người cầm lái cũng có hai động từ. Cầm vô lăng xe hay bánh lái thuyền là steer. Lái máy bay là pilot.",
        "show": "t4"
       },
       {
-       "en": "You steer a car, but you pilot a plane.",
-       "vi": "Lái ô tô là steer, còn lái máy bay là pilot.",
+       "en": "You steer a boat, but you pilot a plane.",
+       "vi": "Lái thuyền là steer, còn lái máy bay là pilot.",
        "gap": true,
        "recap": false
       },

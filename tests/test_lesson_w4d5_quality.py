@@ -158,8 +158,9 @@ def test_gate_the_class_contrasts_are_taught():
         "Many young people migrate to cities to find work",
         "His grandparents emigrated from Italy",
         "A passer-by called an ambulance",
-        "You steer a car, but you pilot a plane",
-        "The lorry was carrying a heavy load",
+        "You steer a boat, but you pilot a plane",
+        "The van was carrying a load of bricks",
+        "A return to Oxford, please",
     ):
         assert sentence in script, sentence
     says = " ".join(" ".join(_says(lec)) for lec in L.LECTURES)
@@ -189,7 +190,7 @@ def test_gate_the_book_exercises_carry_the_book_key():
     import book_items as BK
     sec = {code: lines for day, code, *_rest, lines in BK.SECTIONS if day == 45}
     key = {code: [ln.split(" | ")[1] for ln in lines] for code, lines in sec.items()}
-    assert key["W8A1"] == ["grabbed", "fumbled", "clutching", "pointed", "waved", "punched", "gestured;pointed", "clenched", "grasped;grabbed"]
+    assert key["W8A1"] == ["grabbed", "fumbled", "clutching", "pointed", "waved", "punched", "gestured;pointed", "clenched", "grasped;grabbed;clutched"]
     assert key["W8A2"] == ["crept", "hop", "jog", "step", "dashed", "crawl", "marched;had marched", "strode;stepped", "leapt;leaped", "skipped"]
     assert key["W8A3"] == ["drifting", "roam", "wandered", "slipped", "slide", "tripped", "skidded"]
     assert key["W8B1"] + key["W8B2"] + key["W8B3"] + key["W8B4"] == [
