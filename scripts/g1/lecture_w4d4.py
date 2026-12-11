@@ -54,9 +54,9 @@ QUANT = [
 ]
 
 ENOUGH = [
-    {"key": "f1", "icon": "checklist", "head": "Ít nhưng đủ", "en": "We have a few seats left.", "vi": "Vẫn còn chỗ cho cả nhóm."},
-    {"key": "f2", "icon": "fail_x", "head": "Ít, không đủ", "en": "We have few seats left.", "vi": "Gần hết chỗ."},
-    {"key": "f3", "icon": "drop", "head": "Không đếm được", "en": "There is a little petrol in the tank.", "vi": "a little: đủ đi tiếp. little: sắp hết."},
+    {"key": "f1", "icon": "checklist", "head": "Một vài: tích cực", "en": "We have a few seats left.", "vi": "Vẫn còn vài chỗ."},
+    {"key": "f2", "icon": "fail_x", "head": "Rất ít: tiêu cực", "en": "We have few seats left.", "vi": "Gần như hết chỗ."},
+    {"key": "f3", "icon": "drop", "head": "Không đếm được", "en": "There is a little petrol in the tank.", "vi": "a little: vẫn còn một ít. little: gần như hết."},
 ]
 
 UNCOUNT = [
@@ -73,8 +73,8 @@ OF_FOR = [
 ]
 
 TIGHT = [
-    {"key": "t1", "head": "Lược", "en": "in Hanoi and Hai Phong; of a car or bus", "vi": "Không sai: mượn cách nói của văn nói."},
-    {"key": "t2", "head": "Chặt", "en": "in Hanoi and in Hai Phong; of a car or of a bus", "vi": "Lặp đủ giới từ, mạo từ cho từng danh từ."},
+    {"key": "t1", "head": "Lược", "en": "in Hanoi and Hai Phong; of a car or bus", "vi": "Đúng, kể cả trong văn học thuật."},
+    {"key": "t2", "head": "Lặp lại", "en": "in Hanoi and in Hai Phong; a car or an old bus", "vi": "Khi cần rõ nghĩa, nhấn mạnh, hoặc hai danh từ cần mạo từ khác nhau."},
 ]
 
 CHECK = [
@@ -92,7 +92,7 @@ ANSWER = [
 
 SITTING_1 = [
     {"kind": "title", "hook": "Còn ít xăng: a little petrol hay little petrol?", "lines": [
-        {"say": "Bạn nhìn đồng hồ xăng. Còn ít, nhưng vẫn đủ đi tiếp, hay còn ít và sắp hết? Tiếng Việt nói chung một chữ ít. Tiếng Anh tách thành hai cách nói.", "show": "hook"},
+        {"say": "Bạn nhìn đồng hồ xăng. Vẫn còn một ít, hay gần như hết rồi? Tiếng Việt nói chung một chữ ít. Tiếng Anh tách thành hai cách nói, một tích cực, một tiêu cực.", "show": "hook"},
         {"say": "Buổi này học các từ chỉ lượng, rồi những danh từ trông như đếm được mà thật ra không đếm được."},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Công thức", "title": "Nhiều: many, much, a lot of",
@@ -105,27 +105,27 @@ SITTING_1 = [
         {"say": "Cụm lot of, có mạo từ ây đứng trước, dùng được cho cả hai loại, nên rất hay gặp trong văn nói. Lỗi hay gặp là bỏ mất mạo từ ây ở đầu. Chỉ có hai dạng đúng: có mạo từ ây đứng trước, hoặc viết lots of.", "show": "q3"},
         {"say": "Many cho số nhiều, much cho không đếm được, cụm lot of có mạo từ ây cho cả hai.", "show": "rule"},
     ]},
-    {"kind": "scene", "visual": "picture_cards", "eyebrow": "Ranh giới", "title": "Ít mà đủ, hay ít mà không đủ",
-     "data": {"rows": ENOUGH, "rule": "a few, a little: ít nhưng vẫn đủ. few, little: ít và không đủ. few đi với đếm được, little với không đếm được."}, "lines": [
-        {"say": "Trên xe còn vài chỗ, đủ cho cả nhóm. Ít, nhưng đủ: dùng few, có mạo từ ây đứng trước.", "show": "f1"},
+    {"kind": "scene", "visual": "picture_cards", "eyebrow": "Ranh giới", "title": "Một vài, hay gần như không",
+     "data": {"rows": ENOUGH, "rule": "a few, a little: một vài, một ít (nghĩa tích cực). few, little: rất ít, gần như không (nghĩa tiêu cực). few đi với đếm được, little với không đếm được."}, "lines": [
+        {"say": "Trên xe vẫn còn vài chỗ: nghĩa tích cực, dùng few có mạo từ ây đứng trước.", "show": "f1"},
         {"en": "We have a few seats left.", "vi": "Chúng tôi vẫn còn vài chỗ.", "gap": True},
-        {"say": "Bỏ chữ đầu đi, nghĩa đổi hẳn: còn rất ít chỗ, không đủ.", "show": "f2"},
+        {"say": "Bỏ mạo từ ây đi, nghĩa đổi hẳn: còn rất ít chỗ, gần như hết. Nghĩa tiêu cực.", "show": "f2"},
         {"en": "We have few seats left.", "vi": "Chúng tôi còn rất ít chỗ.", "gap": True},
-        {"say": "Với danh từ không đếm được như xăng, cặp tương ứng là little, có hoặc không có mạo từ ây. Còn một ít xăng, đủ đi tiếp, thì có chữ đầu; sắp hết thì bỏ đi.", "show": "f3"},
+        {"say": "Với danh từ không đếm được như xăng, cặp tương ứng là little, có hoặc không có mạo từ ây. Vẫn còn một ít xăng thì có mạo từ ây; gần như hết thì bỏ đi.", "show": "f3"},
         {"en": "There is a little petrol in the tank.", "vi": "Trong bình còn một ít xăng.", "gap": True},
         {"en": "There is little petrol in the tank.", "vi": "Trong bình còn rất ít xăng.", "gap": True, "recap": False},
-        {"say": "Ít mà đủ: có chữ đầu. Ít mà không đủ: không có. Khi nói hằng ngày, người bản xứ dùng dạng có chữ đầu nhiều hơn hẳn.", "show": "rule"},
+        {"say": "Có mạo từ ây: một vài, nghĩa tích cực. Không có: rất ít, gần như không, nghĩa tiêu cực. Khi nói hằng ngày, người bản xứ dùng dạng có mạo từ ây nhiều hơn hẳn.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Danh từ đặc biệt", "title": "Trông như đếm được, mà không đếm được",
      "data": {"cols": ["Nhóm", "Ví dụ", "Ghi nhớ"], "rows": UNCOUNT,
-              "rule": "information, advice, luggage, equipment, news: không mạo từ ây, không thêm đuôi ét, động từ số ít. clothes, trousers: luôn số nhiều. another chỉ đi với số ít đếm được."}, "lines": [
+              "rule": "information, advice, luggage, equipment, news: không a / an, không thêm s, động từ số ít. clothes, trousers: luôn số nhiều. another chỉ đi với số ít đếm được."}, "lines": [
         {"say": "Thông tin, lời khuyên, kiến thức, hành lý, thiết bị: trong tiếng Việt ta đếm được, nhưng trong tiếng Anh thì không. Không có mạo từ ây, không thêm đuôi ét, động từ chia số ít.", "show": "u1"},
         {"en": "The information was very useful.", "vi": "Thông tin đó rất hữu ích.", "gap": True},
         {"say": "Chữ news có đuôi ét, nhưng vẫn không đếm được, động từ số ít. Muốn đếm những danh từ này, hãy mượn đơn vị: một lời khuyên, hai kiện hành lý.", "show": "u2"},
         {"en": "Can you give me some advice?", "vi": "Bạn cho tôi vài lời khuyên được không?", "gap": True},
-        {"say": "Ngược lại, quần áo và quần dài luôn ở số nhiều, vì quần có hai ống. Động từ chia số nhiều.", "show": "u3"},
+        {"say": "Ngược lại, quần áo và quần dài luôn ở số nhiều; quần dài số nhiều vì có hai ống. Động từ chia số nhiều.", "show": "u3"},
         {"en": "My trousers are too long.", "vi": "Quần của tôi dài quá.", "gap": True},
-        {"say": "Cuối cùng, chữ another nghĩa là thêm một cái nữa, nên chỉ đi với danh từ đếm được số ít. Với danh từ không đếm được, dùng more.", "show": "u4"},
+        {"say": "Cuối cùng, chữ another nghĩa là thêm một cái nữa, nên thường đi với danh từ đếm được số ít; riêng cụm có con số thì vẫn dùng được, như thêm hai ngày nữa. Với danh từ không đếm được, dùng more.", "show": "u4"},
         {"en": "Can I have another ticket?", "vi": "Cho tôi thêm một vé nữa được không?", "gap": True},
         {"en": "Do you have any more information?", "vi": "Bạn có thêm thông tin nào không?", "gap": True},
         {"say": "Gặp một danh từ lạ, đừng đoán theo tiếng Việt. Tra từ điển: nếu ghi không đếm được, thì không có mạo từ ây, không thêm đuôi ét.", "show": "rule"},
@@ -136,7 +136,7 @@ SITTING_1 = [
     {"kind": "word", "headword": "equipment", "lines": [{"say": "Từ thứ tư: thiết bị. Không bao giờ thêm đuôi ét; muốn đếm thì nói một món thiết bị."}]},
     {"kind": "word", "headword": "safety", "lines": [{"say": "Từ cuối: sự an toàn. An toàn giao thông là chủ đề rất hay gặp trong bài viết."}]},
     {"kind": "recap", "lines": [
-        {"say": "Xăng còn ít mà đủ đi tiếp: little có mạo từ ây. Sắp hết: little không có mạo từ. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
+        {"say": "Vẫn còn một ít xăng: little có mạo từ ây. Gần như hết: little không có mạo từ. Giờ nói lại các câu của buổi này. Nghe một câu, rồi nói to trong quãng nghỉ.", "show": "title"},
     ]},
     {"kind": "end", "next": "Tiếp theo: học thẻ và từ của buổi này, rồi làm bài.", "lines": [
         {"say": "Hết buổi một. Bạn học các thẻ và từ trong app, rồi làm bài. Buổi hai học danh từ sau giới từ of, cách viết chặt, rồi hai bước soát lỗi cả một đoạn văn.", "show": "title"},
@@ -150,7 +150,7 @@ SITTING_2 = [
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Danh từ sau of, for", "title": "Mỗi danh từ tự chọn mạo từ",
      "data": {"cols": ["Danh từ sau", "Ví dụ", "Vì sao"], "rows": OF_FOR,
-              "rule": "đờ đứng trước danh từ chính. Danh từ sau of, for chọn mạo từ theo nghĩa của chính nó."}, "lines": [
+              "rule": "the đứng trước danh từ chính. Danh từ sau of, for chọn mạo từ theo nghĩa của chính nó."}, "lines": [
         {"say": "Trong cụm giá của xăng, mạo từ đờ thuộc về chữ giá: giá của thứ đang nói tới. Còn xăng là xăng nói chung, nên không có mạo từ.", "show": "o1"},
         {"en": "The cost of petrol keeps rising.", "vi": "Giá xăng liên tục tăng.", "gap": True},
         {"say": "Nhưng nếu danh từ phía sau đã được xác định, nó có đờ của riêng nó. Dân số của thành phố mà ta đang nói tới.", "show": "o2"},
@@ -159,12 +159,12 @@ SITTING_2 = [
         {"en": "There is a growing need for safety on the roads.", "vi": "Nhu cầu an toàn trên đường ngày càng lớn.", "gap": True},
         {"say": "Đừng thêm đờ theo quán tính. Đờ đứng trước danh từ chính không bắt danh từ phía sau cũng phải có đờ. Xét riêng từng danh từ.", "show": "rule"},
     ]},
-    {"kind": "scene", "visual": "ref_table", "eyebrow": "Văn phong", "title": "Viết chặt và viết lược",
-     "data": {"cols": ["Cách viết", "Ví dụ", "Nghĩa là"], "rows": TIGHT, "rule": "Lược bớt trong phép liệt kê không sai, vì mượn cách nói của văn nói. Bài viết học thuật nên giữ dạng chặt."}, "lines": [
-        {"say": "Khi liệt kê hai nơi, bạn có thể lặp giới từ, hoặc lược bớt. Lược bớt không sai: văn viết đang mượn cách nói của văn nói.", "show": "t1"},
+    {"kind": "scene", "visual": "ref_table", "eyebrow": "Văn phong", "title": "Lược hay lặp lại trong phép liệt kê",
+     "data": {"cols": ["Cách viết", "Ví dụ", "Nghĩa là"], "rows": TIGHT, "rule": "Cả hai dạng đều đúng. Lặp lại giới từ, mạo từ khi bỏ đi sẽ gây hiểu nhầm, hoặc khi hai danh từ cần mạo từ khác nhau."}, "lines": [
+        {"say": "Khi liệt kê hai nơi, bạn có thể lặp giới từ, hoặc lược bớt. Cả hai đều đúng, kể cả trong bài viết học thuật.", "show": "t1"},
         {"en": "Traffic is heavy in Hanoi and in Hai Phong.", "vi": "Giao thông đông đúc ở Hà Nội và ở Hải Phòng.", "gap": True},
-        {"say": "Mạo từ cũng vậy. Viết chặt là lặp đủ mạo từ và giới từ cho từng danh từ.", "show": "t2"},
-        {"say": "Chặt khác với đúng. Hai dạng đều đúng, nhưng để bài viết lên trên mức trung bình, hãy giữ dạng chặt.", "show": "rule"},
+        {"say": "Lặp lại khi cần rõ nghĩa hay nhấn mạnh. Bắt buộc lặp khi hai danh từ cần mạo từ khác nhau: một chiếc ô tô, hay một chiếc xe buýt cũ, mạo từ thứ hai phải là en.", "show": "t2"},
+        {"say": "Lược là cách viết gọn; lặp lại là cách viết rõ. Chọn theo nghĩa, không theo quy tắc cứng.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Quy trình", "title": "Hai bước soát lỗi cả một đoạn",
      "data": {"cols": ["Bước", "Câu", "Hỏi gì"], "rows": CHECK,
@@ -185,7 +185,7 @@ SITTING_2 = [
     {"kind": "scene", "visual": "speaking_answer", "eyebrow": "IELTS Writing Task 2", "title": "Nói cụ thể, đúng loại danh từ",
      "data": {"question": "Should governments spend more on roads or on public transport?", "question_vi": "Chính phủ nên chi nhiều hơn cho đường sá hay cho giao thông công cộng?",
               "short": "Public transport.", "parts": ANSWER,
-              "rule": "Danh từ không đếm được: không ây, không ét. Đờ thuộc danh từ chính. Nói cụ thể việc gì, bao nhiêu, thay cho many chung chung."}, "lines": [
+              "rule": "Danh từ không đếm được: không a / an, không s. the thuộc danh từ chính. Nói cụ thể việc gì, bao nhiêu, thay cho many chung chung."}, "lines": [
         {"say": "Đề bài hỏi chính phủ nên chi nhiều hơn cho đường sá hay cho giao thông công cộng."},
         {"en": "Should governments spend more on roads or on public transport?", "show": "q"},
         {"say": "Chỉ đáp một cụm thì quá ngắn.", "show": "short"},

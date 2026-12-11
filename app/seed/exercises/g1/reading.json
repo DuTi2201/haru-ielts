@@ -13251,9 +13251,9 @@
       }
      ],
      "answer": "1",
-     "explanation_vi": "petrol không đếm được → little; không đủ → little, không có a.",
+     "explanation_vi": "petrol không đếm được → little; gần như hết (tiêu cực) → little, không có a.",
      "tags": [],
-     "prompt_vi": "Bạn than còn rất ít xăng, sắp hết."
+     "prompt_vi": "Bạn than xăng gần như hết rồi."
     }
    ]
   },
@@ -13281,9 +13281,9 @@
       }
      ],
      "answer": "1",
-     "explanation_vi": "seats đếm được; ít nhưng đủ → a few.",
+     "explanation_vi": "seats đếm được; một vài, nghĩa tích cực → a few.",
      "tags": [],
-     "prompt_vi": "Bạn báo vẫn còn vài chỗ trên xe, đủ cho cả nhóm."
+     "prompt_vi": "Bạn báo tin vui: trên xe vẫn còn vài chỗ."
     }
    ]
   },
@@ -13720,7 +13720,7 @@
       },
       {
        "id": "4",
-       "text": "many"
+       "text": "appear"
       }
      ],
      "answer": "1",

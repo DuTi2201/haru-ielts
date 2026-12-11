@@ -636,7 +636,7 @@ SECTIONS += [
 # phrase is "under the most stress", but only one word may be removed (docs/WEEK4_PLAN.md, correction 18).
 SECTIONS += [
     (44, "A4C", B7 + " · bài C (trang 44)", "Tìm chữ thừa trong mỗi dòng", "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.", "choice", [
-        "Dòng 1: The many people who appear in the news for the first time | The | many | who | the first | Nhiều người nói chung, chưa xác định → many people, không có the. the news, the first time vẫn đúng.",
+        "Dòng 1: The many people who appear in the news for the first time | The | appear | who | the first | Nhiều người nói chung, chưa xác định → many people, không có the. the news, the first time vẫn đúng.",
         "Dòng 2: find that a sudden fame has a negative effect on their lives. | a (trước sudden) | a (trước negative) | their | has | fame (danh tiếng) không đếm được → không có a. effect đếm được nên a negative effect đúng.",
         "Dòng 3: The national press can be an unforgiving and the loss of | an | The | be | the | unforgiving là tính từ đứng sau be, không có danh từ theo sau → không có an.",
         "Dòng 4: the privacy that comes with fame is an extra problem at a | the (trước privacy) | an | at | a | the loss of privacy: the thuộc loss; privacy là khái niệm chung nên không có the.",

@@ -7774,7 +7774,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "My new jeans ( ㉠ ) (be) too tight.",
+   "text": "My new jeans ( ㉠ ) (be) too tight now.",
    "blanks": [
     {
      "id": "㉠",
@@ -7797,7 +7797,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "We only have ( ㉠ ) (a few / a little) time, but it's enough.",
+   "text": "We still have ( ㉠ ) (a few / a little) time before the train leaves.",
    "blanks": [
     {
      "id": "㉠",
@@ -7805,7 +7805,7 @@
      "accepted": [
       "a little"
      ],
-     "common_errors_vi": "time không đếm được; ít nhưng đủ → a little."
+     "common_errors_vi": "time không đếm được; vẫn còn một ít → a little."
     }
    ],
    "tips_vi": []

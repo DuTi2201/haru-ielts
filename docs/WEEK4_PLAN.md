@@ -3,7 +3,7 @@
 Nguồn đối chiếu:
 - Syllabus Pre-IELTS, Week 4: Articles (B2) A, B, C, E; Movement and Transport (C1) A, B, C, D; Reading và Listening Cam 18.
 - Ghi chú Buổi 7 (mạo từ, lý thuyết và chữa bài A, B của B2 Unit 7, 02:00:30).
-- Destination B2 Unit 7 (lý thuyết trang 42–43, bài A–C trang 43, bài E trang 44; số trang file PDF = số trang sách + 2).
+- Destination B2 Unit 7 (lý thuyết trang 42–43, bài A–C trang 44, bài D–E trang 45; số trang file PDF = số trang sách + 1; đã sửa ngày 11/12, trước đó ghi nhầm +2).
 - Destination C1&C2 Unit 8 (từ vựng trang 60–61, bài A–D trang 62–64).
 - Cambridge IELTS 18.
 
@@ -171,6 +171,10 @@ Lời thoại giữ nguyên, câu hỏi thay hoàn toàn. Không lặp lại 10 
 17. *indoors* là trạng từ (*stay indoors*), *indoor* là tính từ (*an indoor pool*). Không phải "có s hay không tùy ngữ cảnh".
 18. Bài C dòng 7 (*under a most stress*): đáp án sách bỏ *a*. Cách nói tự nhiên là *under the most stress*, nhưng bài chỉ cho bỏ một chữ. Lời giải ghi rõ điều này.
 19. Ví dụ *I like him, wanting to dance with him* không tự nhiên. Không dùng ví dụ này. Mệnh đề rút gọn chỉ minh họa bằng câu của bài: *A man ran from the burning house, clutching a baby in his arms.*
+
+20. "a few / a little = ít nhưng đủ; few / little = ít, không đủ" (Buổi 9) chưa đúng hẳn. Theo Swan: *a few / a little* là "một vài, một ít" (nghĩa tích cực); *few / little* là "rất ít, gần như không" (nghĩa tiêu cực). Không có ý "đủ": *I have a little money, but not enough* hoàn toàn bình thường. Ngày 4 dạy theo cách này.
+21. "Viết chặt / viết lược" (Buổi 9): lược giới từ, mạo từ trong phép liệt kê (*in Hanoi and Hai Phong*) là bình thường cả trong văn học thuật, không phải "mượn văn nói". Chỉ lặp lại khi cần rõ nghĩa, nhấn mạnh, hoặc khi hai danh từ cần mạo từ khác nhau (*a car or an old bus*). Ngày 4 dạy theo cách này.
+22. *much* trong câu khẳng định (*There is much traffic*) trang trọng, ít dùng; câu khẳng định thường dùng *a lot of*. *another* đi với số ít đếm được, trừ cụm có số (*another two days*).
 
 ## Tuần 5 (ghi lại để không lẫn)
 

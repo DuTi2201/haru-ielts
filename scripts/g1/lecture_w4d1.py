@@ -101,7 +101,7 @@ SITTING_1 = [
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Bản chất", "title": "Mạo từ không có chỗ cho tùy chọn",
      "data": {"cols": ["Điều kiện", "Ví dụ", "Nghĩa là"], "rows": FOUR,
-              "rule": "Đủ bốn điều kiện mới dùng mạo từ ây: đếm được, số ít, nhắc lần đầu, chưa xác định."}, "lines": [
+              "rule": "Đủ bốn điều kiện mới dùng a / an: đếm được, số ít, nhắc lần đầu, chưa xác định."}, "lines": [
         {"say": "Với các thì, bạn còn được chọn cách nói. Với mạo từ thì gần như không: ngữ cảnh quyết định phải dùng mạo từ nào, hay không dùng gì. Vậy khi nào dùng mạo từ ây? Có bốn điều kiện. Thứ nhất: danh từ đếm được.", "show": "c1"},
         {"say": "Thứ hai: số ít. Một chiếc xe, không phải nhiều chiếc.", "show": "c2"},
         {"say": "Thứ ba: nhắc tới lần đầu. Nghe hai câu này.", "show": "c3"},
@@ -129,7 +129,7 @@ SITTING_1 = [
         {"say": "Câu sau vẫn là cars, không có đờ. Ở đây không có chủ thể nào định hình chiếc xe; nói lần thứ nhất hay lần thứ hai cũng vậy. Khi nói chung về một loại vật đếm được, cách tự nhiên nhất là số nhiều, không mạo từ.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "fix_pairs", "eyebrow": "Ba cách nói", "title": "Câu nào nói đúng ý mình?",
-     "data": {"rows": THREE, "rule": "Thích nói chung: số nhiều. Muốn có một chiếc: mạo từ ây."}, "lines": [
+     "data": {"rows": THREE, "rule": "Thích nói chung: số nhiều. Muốn có một chiếc: a / an."}, "lines": [
         {"say": "Cách thứ nhất sai ngữ pháp: danh từ đếm được số ít không được đứng trơ một mình.", "show": "t1"},
         {"say": "Cách thứ hai không sai ngữ pháp, nhưng không ai nói vậy khi muốn nói mình thích ô tô nói chung.", "show": "t2"},
         {"en": "I like cars.", "vi": "Tôi thích ô tô.", "gap": True, "recap": False},
@@ -159,7 +159,7 @@ SITTING_2 = [
     ]},
     {"kind": "scene", "visual": "ref_table", "eyebrow": "Công thức", "title": "Nhìn âm đọc, không nhìn chữ cái",
      "data": {"cols": ["Quy tắc", "Ví dụ", "Vì sao"], "rows": SOUND,
-              "rule": "Chọn ây hay en theo âm đọc đầu tiên. Âm đầu là nguyên âm thì dùng en; là /j/ hoặc /w/ thì dùng ây."}, "lines": [
+              "rule": "Chọn a hay an theo âm đọc đầu tiên. Âm đầu là nguyên âm thì dùng an; là /j/ hoặc /w/ thì dùng a."}, "lines": [
         {"say": "Mạo từ en có đủ bốn điều kiện của mạo từ ây, thêm đúng một điều kiện: từ phía sau bắt đầu bằng một nguyên âm khi đọc.", "show": "s1"},
         {"en": "Our flight leaves from an airport outside the city.", "vi": "Chuyến bay của chúng tôi cất cánh từ một sân bay ngoài thành phố.", "gap": True},
         {"say": "Quay lại trường đại học. Tra phiên âm: âm đầu của university không phải nguyên âm, mà giống âm đầu của từ you. Vì vậy dùng mạo từ ây. Uniform và European cũng thế.", "show": "s2"},
@@ -173,7 +173,7 @@ SITTING_2 = [
         {"say": "Phần lớn từ bắt đầu bằng nguyên âm khi viết đi với en. Phần còn lại có âm đầu như you hoặc we, nên dùng ây. Phân vân thì tra phiên âm rồi nhìn âm đầu tiên.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Cụm quen", "title": "Bốn cụm luôn có ây hoặc en",
-     "data": {"rows": PHRASES, "rule": "Nghề, cơn đau đầu, bắt một chiếc taxi, một khả năng: học theo cụm, có mạo từ ây hoặc en."}, "lines": [
+     "data": {"rows": PHRASES, "rule": "Nghề, cơn đau đầu, bắt một chiếc taxi, một khả năng: học theo cụm, có a hoặc an."}, "lines": [
         {"say": "Một số cụm luôn có ây hoặc en. Thứ nhất: nói về nghề, sau cụm work as.", "show": "p1"},
         {"en": "My brother works as a chef.", "vi": "Anh tôi làm đầu bếp.", "gap": True},
         {"say": "Thứ hai: cơn đau đầu. Headache luôn đếm được, nên có mạo từ ây. Đừng dùng động từ be với nó; dùng have.", "show": "p2"},
@@ -193,7 +193,7 @@ SITTING_2 = [
     {"kind": "scene", "visual": "speaking_answer", "eyebrow": "IELTS Speaking Part 1", "title": "Một chiếc thì ây, nói chung thì số nhiều",
      "data": {"question": "How do you usually travel to work or school?", "question_vi": "Bạn thường đi làm hoặc đi học bằng gì?",
               "short": "By bus.", "parts": ANSWER,
-              "rule": "Kể về một chiếc, nhắc lần đầu: ây hoặc en. Nói chung về một loại phương tiện: số nhiều. Nhắc lại chiếc đã nói: the."}, "lines": [
+              "rule": "Kể về một chiếc, nhắc lần đầu: a hoặc an. Nói chung về một loại phương tiện: số nhiều. Nhắc lại chiếc đã nói: the."}, "lines": [
         {"say": "Giám khảo hỏi bạn thường đi làm hoặc đi học bằng gì."},
         {"en": "How do you usually travel to work or school?", "show": "q"},
         {"say": "Chỉ đáp hai chữ thì quá ngắn.", "show": "short"},
