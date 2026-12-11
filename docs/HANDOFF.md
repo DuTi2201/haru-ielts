@@ -1013,3 +1013,36 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   - Audio 74: s1 430 s, s2 486 s.
   - Kiểm bằng `/tmp/aud/verifyW4b.py` (bài 71 và 74, 162 đoạn; kết quả `/w/resW4b.jsonl`). Không câu nào đọc sai: 7 đoạn báo lệch đều do bộ nhận giọng ghi "ây/en/đờ/ét" thành *a/an/the/s*.
 - **Tiếp theo**: Ngày 5, ngày từ vựng, theo Destination C1&C2 Unit 8 (Movement and transport, bài A–D) và Buổi 9. Danh sách từ ở `docs/WEEK4_PLAN.md`.
+
+## Tuần 4 · Ngày 5: Chuyển động và giao thông (build day 45, lesson id 75; ngày từ vựng)
+
+- **Tệp**: `day45.py` (DAY và SECTIONS), `lecture_w4d5.py` (ba bài giảng viết tay), `tests/test_lesson_w4d5_quality.py`.
+  - Đăng ký: `days56.py` (`DAYS[45]`), `book_items.py` (`_S45`), `build.py` (`VOCAB_W2[45] = W4D5`, `DAYNO[45] = 5`, `WEEK[45] = 4`).
+  - `tests/test_lesson_seed.py`: 75 bài; `g1-d45` vào danh sách ngày từ vựng (chỉ có bài đọc và bài gõ).
+  - StoryArtWords: thêm hình cho 14 từ mới. accelerate và commute đã có hình từ trước.
+- **16 từ, ba buổi** (kế hoạch ghi hai buổi; chia ba cho nhẹ hơn):
+  - Buổi 1, chọn động từ theo người đi: grab, slip, wander; creep và stride gắn nhãn `recognize` (chỉ cần nhận ra).
+  - Buổi 2: approach, accelerate, ascend, descend.
+  - Buổi 3: commute, destination, route, migrate, legroom, pedestrian, cargo; thêm hàng vé a return / a single (Anh–Anh) so với round trip (Anh–Mỹ).
+  - accelerate (Tuần 2) và commute (Tuần 3) được nhắc lại, lời giảng nói rõ là gặp lại.
+- **Bài sách** (C1&C2 Unit 8; trang PDF = trang in + 2; đáp án trang in 288–289):
+  - A: 26 câu gõ, chia ba phần `W8A1`/`W8A2`/`W8A3`. Nhận thêm các đáp án lớp chấp nhận: A9 grabbed, clutched; A16 had marched; A18 leaped.
+  - B: đoạn 1–4 thành `W8B1`–`W8B4` (15 câu gõ). Bỏ đoạn 5 (nhập cư).
+  - C: 8 câu gõ; jet lag nhận cả jetlag, jet-lag.
+  - D: 11 câu chọn. Bỏ câu D10, vì theo Anh–Mỹ round trip cũng có thể là tên vé, nên câu có hai đáp án.
+- **Đính chính so với ghi chú lớp**:
+  - cargo là hàng chở trên tàu thủy, máy bay; load là thứ một chiếc xe (nhất là xe tải) đang chở.
+  - Không nhắc lại câu "with before thì gần như luôn dùng quá khứ hoàn thành".
+- **Rà soát (senior), đã sửa**:
+  - chỉ động từ approach không cần to; danh từ thì có (an approach to the problem);
+  - đuôi -ed sau /t/, /d/ đọc /ɪd/ (accelerated);
+  - skid, pedestrian, roam, clutch: bỏ "chỉ", "luôn", "vì sợ mất";
+  - ví dụ riêng, tránh lặp tín hiệu của bài D: a load of bricks, steer a boat; câu velocity đổi sang tên lửa;
+  - creep và stride không vào phần nói lại;
+  - câu mẫu dùng route đúng nghĩa; bỏ chữ "sách" trong lời giải.
+- **Kiểm tra**:
+  - Toàn bộ test giống 31 lỗi cũ.
+  - Xem trước 38 slide không có lỗi tràn khung, chồng chữ hay lỗi script; chỉ còn báo nhầm nhãn 10px.
+  - Audio 75: s1 458 s, s2 358 s, s3 589 s. Kiểm bằng `/tmp/aud/verifyW45.py` (150 đoạn, kết quả `/w/resW45.jsonl`). Không câu nào đọc sai.
+    - Một đoạn báo thiếu ba chữ cuối ("hiểu được một ý", buổi 1). Thời lượng đoạn đó khớp tốc độ đọc của các câu bên cạnh, nên đây là bộ nhận giọng cắt đuôi, không phải giọng đọc bỏ chữ.
+- **Tiếp theo**: Ngày 6, bài đọc An ideal city (Cam 18 Test 2 Passage 3, câu 27–40).
