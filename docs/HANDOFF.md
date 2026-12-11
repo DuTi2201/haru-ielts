@@ -985,3 +985,31 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   - Audio đã kiểm bằng `/tmp/aud/verifyW4.py`, gộp ba bài và chỉ lấy bản mới nhất của mỗi buổi. Thời lượng: 71 s1 394 s; 72 s1 417 s, s2 429 s; 73 s1 364 s, s2 477 s.
     - Kết quả: 217 đoạn, không câu nào đọc sai.
     - Những đoạn còn báo lệch đều do bộ nhận giọng ghi "đờ" thành *the*, "ây" thành *a*, "en" thành *an*, tức đúng âm mạo từ cần đọc.
+
+## Tuần 4 · Ngày 4: Lượng từ, danh từ không đếm được, danh từ sau of (build day 44, lesson id 74)
+
+- **Tệp**: `#D 44`, `lecture_w4d4.py`, `tests/test_lesson_w4d4_quality.py`, book_items `A4C`/`A4E`, StoryArtWords (W4 D4).
+  - 4 thẻ:
+    - lượng từ (many, much, a lot of, a few, few, a little, little, enough);
+    - danh từ không đếm được và danh từ luôn số nhiều (information, advice, knowledge, luggage, news; jeans, glasses);
+    - danh từ sau of, for và phép liệt kê;
+    - soát lỗi cả đoạn theo hai bước.
+  - 10 từ: infrastructure, accommodation, freight, equipment, safety / regulate, curb, restrict, maintain, upgrade.
+- **Bài sách (B2 Unit 7)** đều chuyển thành câu chọn, vì một ô điền có thể nhận nhiều cách viết:
+  - **C (trang 44)**: tìm từ thừa. Mỗi dòng có các từ của chính dòng đó làm phương án. Dòng 1 đổi phương án nhiễu *many* thành *appear*.
+  - **E (trang 45)**: sửa lỗi, 10 câu. Đáp án: an, informations, glasses, was, hairs, a jean, Much, knowledges, are, another. Lời giải theo ghi chú Buổi 9.
+- **Số trang**: trang PDF của B2 bằng trang in cộng 1 (trang 44 in = PDF 45). Đã sửa nhãn trang của A1–A3 và ghi chú trong `docs/WEEK4_PLAN.md`.
+- **Slide quy tắc** hiện *a / an / the*, không hiện cách đọc (ây, en, đờ). Lời đọc vẫn dùng "mạo từ ây / en / đờ". Ngày 1 vì thế được thu lại: 71 s1 398 s, s2 525 s.
+- **Rà soát (senior), đã sửa**:
+  - *a few / few*: nghĩa tích cực và tiêu cực, không phải "đủ hay không đủ";
+  - *much* chủ yếu dùng trong câu phủ định và câu hỏi; câu khẳng định dùng *a lot of*;
+  - liệt kê chặt và lỏng đều đúng;
+  - *another* + số (*another three days*);
+  - câu F về *jeans* có mốc "now"; câu F về thời gian viết lại cho có một đáp án;
+  - lý do *trousers* chỉ nói về số nhiều, không nói rộng hơn.
+- **Kiểm tra**:
+  - Toàn bộ test giống 31 lỗi cũ.
+  - Xem trước bài 74 không có lỗi tràn khung hay chồng chữ (chỉ còn báo nhầm nhãn 10px).
+  - Audio 74: s1 430 s, s2 486 s.
+  - Kiểm bằng `/tmp/aud/verifyW4b.py` (bài 71 và 74, 162 đoạn; kết quả `/w/resW4b.jsonl`). Không câu nào đọc sai: 7 đoạn báo lệch đều do bộ nhận giọng ghi "ây/en/đờ/ét" thành *a/an/the/s*.
+- **Tiếp theo**: Ngày 5, ngày từ vựng, theo Destination C1&C2 Unit 8 (Movement and transport, bài A–D) và Buổi 9. Danh sách từ ở `docs/WEEK4_PLAN.md`.
