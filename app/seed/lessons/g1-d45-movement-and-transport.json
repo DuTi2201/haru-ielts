@@ -789,7 +789,7 @@
        "gap": true
       },
       {
-       "say": "Lời thông báo quen thuộc trên tàu: tàu đang đến gần ga. Sau động từ này là nơi đến luôn, không có to.",
+       "say": "Lời thông báo quen thuộc trên tàu: tàu đang đến gần ga. Sau động từ này là nơi đến luôn, không cần giới từ.",
        "show": "f3"
       },
       {
@@ -798,7 +798,7 @@
        "gap": true
       },
       {
-       "say": "Đi lên là ascend, đi xuống là descend, trang trọng hơn go up và go down. Đến gần là approach, không cần to.",
+       "say": "Đi lên là ascend, đi xuống là descend, trang trọng hơn go up và go down. Đến gần là approach, không cần giới từ.",
        "show": "rule"
       }
      ]
@@ -899,7 +899,7 @@
      },
      "lines": [
       {
-       "say": "Lỗi thứ nhất. Người Việt hay nói đến gần tới ga, nên thêm to. Động từ này đi thẳng với nơi đến.",
+       "say": "Lỗi thứ nhất. Người Việt hay nói đến gần tới ga, nên thêm giới từ. Động từ này đi thẳng với nơi đến.",
        "show": "x1"
       },
       {
@@ -927,7 +927,7 @@
        "gap": true
       },
       {
-       "say": "Ba động từ này đã chứa sẵn hướng đi. Approach không cần to, ascend không cần up, descend không cần down.",
+       "say": "Ba động từ này đã chứa sẵn hướng đi. Approach không cần giới từ, ascend không cần up, descend không cần down.",
        "show": "rule"
       }
      ]
@@ -1111,7 +1111,7 @@
      },
      "lines": [
       {
-       "say": "Nhiều người trẻ rời quê lên thành phố tìm việc. Động từ này đi với to, và dùng được cho cả chim, thú.",
+       "say": "Nhiều người trẻ rời quê lên thành phố tìm việc. Động từ này đi kèm giới từ chỉ nơi đến, dùng được cho cả chim, thú.",
        "show": "g1"
       },
       {
@@ -1130,7 +1130,7 @@
        "recap": false
       },
       {
-       "say": "Nhìn từ đất nước đón người đến, dùng immigrate, thường đi với to.",
+       "say": "Nhìn từ đất nước đón người đến, dùng immigrate, thường kèm giới từ chỉ nơi đến.",
        "show": "g3"
       },
       {
@@ -1140,7 +1140,7 @@
        "recap": false
       },
       {
-       "say": "Chuyển đến nơi khác là migrate to. Rời nước mình là emigrate from. Đến định cư ở nước khác là immigrate to.",
+       "say": "Chuyển đến nơi khác là migrate. Rời nước mình là emigrate, đi kèm from. Đến định cư ở nước khác là immigrate.",
        "show": "rule"
       }
      ]
