@@ -823,6 +823,49 @@
    ]
   },
   {
+   "id": "G1D44M1",
+   "skill": "writing",
+   "type": "write_essay",
+   "number": "M1",
+   "title_vi": "Câu của tôi · Tuần 4 · Ngày 4",
+   "points": 5,
+   "instruction_vi": "Chính phủ nên chi nhiều hơn cho đường sá hay cho giao thông công cộng? Viết ba, bốn câu: một câu có lượng từ đúng loại danh từ, một câu có danh từ không đếm được (traffic, information, equipment), một câu có the + danh từ + of + danh từ. Đọc lại cả đoạn theo hai bước trước khi nộp. Gõ bằng bàn phím tiếng Anh. Đúng sai chưa quan trọng: quan trọng là câu nói về chính bạn.",
+   "limits": {
+    "min": 8,
+    "max": 40
+   },
+   "prompt_en": "Should governments spend more on roads or on public transport? Write three or four sentences.",
+   "framework_vi": [
+    "Nghĩ điều bạn muốn nói trước, bằng tiếng Việt cũng được.",
+    "Tự hỏi: việc đó nằm ở đâu trên trục thời gian?",
+    "Chọn thì theo câu trả lời đó rồi mới viết."
+   ],
+   "model_answer_en": "I think governments should spend more on public transport. Building new roads often brings more traffic, not less. The number of buses in my city is too small, and much of the equipment is old. A modern railway would move a large number of people quickly.",
+   "model_note_vi": "Bài mẫu chỉ là một ví dụ. Câu của bạn phải đúng với bạn.",
+   "checklist_vi": [
+    "Mỗi câu có chủ ngữ và động từ đã chia.",
+    "Thì khớp với điều bạn muốn nói.",
+    "Ngôi thứ ba số ít có -s; sau do/does là nguyên thể."
+   ],
+   "rubric": [
+    {
+     "criterion_vi": "Đúng đề, nêu rõ quan điểm và lý do",
+     "max": 1,
+     "note_vi": "Task response"
+    },
+    {
+     "criterion_vi": "Lượng từ đúng loại danh từ; danh từ không đếm được không có a, không có s",
+     "max": 2,
+     "note_vi": "Grammatical accuracy"
+    },
+    {
+     "criterion_vi": "the + danh từ + of + danh từ đúng; nói cụ thể thay cho many, a lot of chung chung",
+     "max": 2,
+     "note_vi": "Grammatical range and lexical resource"
+    }
+   ]
+  },
+  {
    "id": "G1D5M1",
    "skill": "writing",
    "type": "write_essay",

@@ -823,6 +823,62 @@
    ]
   },
   {
+   "id": "G1D44D1",
+   "skill": "listening",
+   "type": "listen_dictation",
+   "title_vi": "Nghe chép · Tuần 4 · Ngày 4",
+   "instruction_vi": "Nghe rồi gõ lại từng câu. Nghe lại bao nhiêu lần cũng được. Sau khi kiểm tra, nghe lại và đọc theo.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "F",
+      "text": "We don't have much time.",
+      "vi": "Chúng ta không có nhiều thời gian."
+     },
+     {
+      "speaker": "M",
+      "text": "The information was very useful.",
+      "vi": "Thông tin đó rất hữu ích."
+     },
+     {
+      "speaker": "F",
+      "text": "My trousers are too long.",
+      "vi": "Quần của tôi dài quá."
+     }
+    ]
+   },
+   "focus": [
+    {
+     "ko": "infrastructure",
+     "vi": "cơ sở hạ tầng"
+    },
+    {
+     "ko": "accommodation",
+     "vi": "chỗ ở"
+    },
+    {
+     "ko": "freight",
+     "vi": "hàng hóa vận chuyển"
+    },
+    {
+     "ko": "equipment",
+     "vi": "thiết bị"
+    },
+    {
+     "ko": "safety",
+     "vi": "sự an toàn"
+    },
+    {
+     "ko": "regulate",
+     "vi": "điều tiết, quản lý bằng quy định"
+    }
+   ],
+   "tips_vi": [
+    "Nghe âm cuối: -s của ngôi thứ ba, 's và n't, -ing. Sau khi kiểm tra, nghe lại và nhại theo đúng nhịp."
+   ]
+  },
+  {
    "id": "G1D27L1",
    "skill": "listening",
    "type": "listen_interview",

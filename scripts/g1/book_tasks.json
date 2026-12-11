@@ -277,7 +277,7 @@
   },
   {
    "book": "Destination B2",
-   "pages": "43",
+   "pages": "44",
    "task": "A · câu 4, 6, 7 và B · câu 1, 4, 6, 7",
    "items": 7,
    "minutes": 8
@@ -293,7 +293,7 @@
   },
   {
    "book": "Destination B2",
-   "pages": "43",
+   "pages": "44",
    "task": "A · câu 1, 3, 10 và B · câu 2, 5, 8, 10",
    "items": 7,
    "minutes": 8
@@ -309,10 +309,26 @@
   },
   {
    "book": "Destination B2",
-   "pages": "43",
+   "pages": "44",
    "task": "A · câu 2, 5, 8, 9 và B · câu 3, 9",
    "items": 6,
    "minutes": 8
+  }
+ ],
+ "g1-d44": [
+  {
+   "book": "Destination B2",
+   "pages": "42-43",
+   "task": "Đọc bảng Countable and uncountable nouns và Quantifiers",
+   "items": 0,
+   "minutes": 10
+  },
+  {
+   "book": "Destination B2",
+   "pages": "44-45",
+   "task": "C (10 dòng) và E (10 lỗi)",
+   "items": 20,
+   "minutes": 15
   }
  ]
 }

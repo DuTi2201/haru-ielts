@@ -13198,6 +13198,1185 @@
    ]
   },
   {
+   "id": "G1D44I1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I1",
+     "options": [
+      {
+       "id": "1",
+       "text": "There is many car on this road."
+      },
+      {
+       "id": "2",
+       "text": "There are many cars on this road."
+      },
+      {
+       "id": "3",
+       "text": "There are much cars on this road."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "cars đếm được, số nhiều → many.",
+     "tags": [],
+     "prompt_vi": "Bạn nói đường này có nhiều ô tô."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I2",
+     "options": [
+      {
+       "id": "1",
+       "text": "There is little petrol in the tank."
+      },
+      {
+       "id": "2",
+       "text": "There is a few petrol in the tank."
+      },
+      {
+       "id": "3",
+       "text": "There are few petrols in the tank."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "petrol không đếm được → little; không đủ → little, không có a.",
+     "tags": [],
+     "prompt_vi": "Bạn than còn rất ít xăng, sắp hết."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I3",
+     "options": [
+      {
+       "id": "1",
+       "text": "We have a few seats left."
+      },
+      {
+       "id": "2",
+       "text": "We have few seat left."
+      },
+      {
+       "id": "3",
+       "text": "We have a little seats left."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "seats đếm được; ít nhưng đủ → a few.",
+     "tags": [],
+     "prompt_vi": "Bạn báo vẫn còn vài chỗ trên xe, đủ cho cả nhóm."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I4",
+     "options": [
+      {
+       "id": "1",
+       "text": "The information was very useful."
+      },
+      {
+       "id": "2",
+       "text": "The informations were very useful."
+      },
+      {
+       "id": "3",
+       "text": "An information was very useful."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "information không đếm được: không s, không a, động từ số ít.",
+     "tags": [],
+     "prompt_vi": "Bạn cảm ơn vì thông tin hữu ích."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I5",
+     "options": [
+      {
+       "id": "1",
+       "text": "Can I have another tickets?"
+      },
+      {
+       "id": "2",
+       "text": "Can I have another ticket?"
+      },
+      {
+       "id": "3",
+       "text": "Can I have another information?"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "another + danh từ đếm được số ít.",
+     "tags": [],
+     "prompt_vi": "Bạn xin thêm một vé nữa."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I6",
+     "options": [
+      {
+       "id": "1",
+       "text": "My trouser are too long."
+      },
+      {
+       "id": "2",
+       "text": "My trousers are too long."
+      },
+      {
+       "id": "3",
+       "text": "My trousers is too long."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "trousers luôn số nhiều, động từ số nhiều.",
+     "tags": [],
+     "prompt_vi": "Bạn nói quần của bạn dài quá."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I7",
+     "options": [
+      {
+       "id": "1",
+       "text": "Cost of petrol keeps rising."
+      },
+      {
+       "id": "2",
+       "text": "The cost of petrol keeps rising."
+      },
+      {
+       "id": "3",
+       "text": "The cost of the petrol keeps rising."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "cost đã xác định bằng of petrol → the cost; petrol nói chung → không mạo từ.",
+     "tags": [],
+     "prompt_vi": "Bạn viết Task 2: giá xăng liên tục tăng."
+    }
+   ]
+  },
+  {
+   "id": "G1D44I8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 4 · Ngày 4",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D44I8",
+     "options": [
+      {
+       "id": "1",
+       "text": "Everyone watched a visitors carefully."
+      },
+      {
+       "id": "2",
+       "text": "Everyone watched the visitors carefully."
+      },
+      {
+       "id": "3",
+       "text": "Everyone watched visitors carefully."
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "the visitors chính là hai người lạ ở câu trước → the đúng.",
+     "tags": [],
+     "prompt_vi": "Câu trước nói hai người lạ xuống tàu. Câu sau nói mọi người nhìn hai vị khách."
+    }
+   ]
+  },
+  {
+   "id": "G1D44Q1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q1",
+     "options": [
+      {
+       "id": "1",
+       "text": "a few"
+      },
+      {
+       "id": "2",
+       "text": "many"
+      },
+      {
+       "id": "3",
+       "text": "much"
+      },
+      {
+       "id": "4",
+       "text": "few"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "traffic không đếm được → much trong câu phủ định.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "There isn't ( ) traffic on Sundays."
+   }
+  },
+  {
+   "id": "G1D44Q2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q2",
+     "options": [
+      {
+       "id": "1",
+       "text": "much"
+      },
+      {
+       "id": "2",
+       "text": "a little"
+      },
+      {
+       "id": "3",
+       "text": "a lot of"
+      },
+      {
+       "id": "4",
+       "text": "lot of"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "people số nhiều; nhiều → a lot of. Không có lot of.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "There are ( ) people at the bus stop, so we'll have to wait."
+   }
+  },
+  {
+   "id": "G1D44Q3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q3",
+     "options": [
+      {
+       "id": "1",
+       "text": "a few"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "some"
+      },
+      {
+       "id": "4",
+       "text": "many"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "advice không đếm được: không an, không many, không a few.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Can you give me ( ) advice?"
+   }
+  },
+  {
+   "id": "G1D44Q4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q4",
+     "options": [
+      {
+       "id": "1",
+       "text": "have been"
+      },
+      {
+       "id": "2",
+       "text": "are"
+      },
+      {
+       "id": "3",
+       "text": "were"
+      },
+      {
+       "id": "4",
+       "text": "is"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "news không đếm được, động từ số ít.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The news ( ) good."
+   }
+  },
+  {
+   "id": "G1D44Q5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q5",
+     "options": [
+      {
+       "id": "1",
+       "text": "luggages"
+      },
+      {
+       "id": "2",
+       "text": "pieces"
+      },
+      {
+       "id": "3",
+       "text": "piece"
+      },
+      {
+       "id": "4",
+       "text": "lot"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "luggage không đếm được → two pieces of luggage.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I bought two ( ) of luggage."
+   }
+  },
+  {
+   "id": "G1D44Q6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q6",
+     "options": [
+      {
+       "id": "1",
+       "text": "no word"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "much"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Hành khách nói chung → số nhiều không mạo từ; the thuộc safety.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The safety of ( ) passengers is the driver's first duty."
+   }
+  },
+  {
+   "id": "G1D44Q7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D44Q7",
+     "options": [
+      {
+       "id": "1",
+       "text": "has used"
+      },
+      {
+       "id": "2",
+       "text": "use"
+      },
+      {
+       "id": "3",
+       "text": "uses"
+      },
+      {
+       "id": "4",
+       "text": "is using"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Many people số nhiều, sự việc thường xuyên → use.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Many people ( ) public transport in big cities."
+   }
+  },
+  {
+   "id": "G1D44KA4C-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (1/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "The"
+      },
+      {
+       "id": "2",
+       "text": "the first"
+      },
+      {
+       "id": "3",
+       "text": "who"
+      },
+      {
+       "id": "4",
+       "text": "many"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Nhiều người nói chung, chưa xác định → many people, không có the. the news, the first time vẫn đúng.",
+     "tags": [],
+     "prompt_vi": "Dòng 1: The many people who appear in the news for the first time"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (2/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "their"
+      },
+      {
+       "id": "2",
+       "text": "a (trước sudden)"
+      },
+      {
+       "id": "3",
+       "text": "a (trước negative)"
+      },
+      {
+       "id": "4",
+       "text": "has"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "fame (danh tiếng) không đếm được → không có a. effect đếm được nên a negative effect đúng.",
+     "tags": [],
+     "prompt_vi": "Dòng 2: find that a sudden fame has a negative effect on their lives."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (3/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "be"
+      },
+      {
+       "id": "2",
+       "text": "The"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      },
+      {
+       "id": "4",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "unforgiving là tính từ đứng sau be, không có danh từ theo sau → không có an.",
+     "tags": [],
+     "prompt_vi": "Dòng 3: The national press can be an unforgiving and the loss of"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (4/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "at"
+      },
+      {
+       "id": "3",
+       "text": "the (trước privacy)"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "the loss of privacy: the thuộc loss; privacy là khái niệm chung nên không có the.",
+     "tags": [],
+     "prompt_vi": "Dòng 4: the privacy that comes with fame is an extra problem at a"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (5/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "especially"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      },
+      {
+       "id": "4",
+       "text": "when"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "someone đã là đại từ, không đi với a.",
+     "tags": [],
+     "prompt_vi": "Dòng 5: difficult time. This is especially the case when a someone is"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (6/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "the (trước news)"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "the (trước serious)"
+      },
+      {
+       "id": "4",
+       "text": "of"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "a tragedy or a serious crime: hai danh từ liệt kê cùng chưa xác định, không có the. Câu sách lược bớt a thứ hai (cách viết lược).",
+     "tags": [],
+     "prompt_vi": "Dòng 6: in the news because of a tragedy or the serious crime. Just"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (7/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-7",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "when"
+      },
+      {
+       "id": "3",
+       "text": "you"
+      },
+      {
+       "id": "4",
+       "text": "a"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "stress không đếm được → không có a. Cách nói tự nhiên là under the most stress, nhưng bài chỉ cho bỏ một chữ.",
+     "tags": [],
+     "prompt_vi": "Dòng 7: at the moment when you are under a most stress, you find"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (8/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-8",
+     "options": [
+      {
+       "id": "1",
+       "text": "your"
+      },
+      {
+       "id": "2",
+       "text": "The"
+      },
+      {
+       "id": "3",
+       "text": "the (trước cameras)"
+      },
+      {
+       "id": "4",
+       "text": "and"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "microphones and cameras: hai danh từ liệt kê cùng chưa xác định, không có the.",
+     "tags": [],
+     "prompt_vi": "Dòng 8: microphones and the cameras in your face. The media have"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-9",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (9/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-9",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "but"
+      },
+      {
+       "id": "4",
+       "text": "an"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "people là số nhiều → không có an.",
+     "tags": [],
+     "prompt_vi": "Dòng 9: a responsibility to inform the public, but an innocent people"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4C-10",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm chữ thừa trong mỗi dòng (10/10)",
+   "instruction_vi": "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.",
+   "questions": [
+    {
+     "id": "G1D44KA4C-10",
+     "options": [
+      {
+       "id": "1",
+       "text": "by"
+      },
+      {
+       "id": "2",
+       "text": "the (trước demand)"
+      },
+      {
+       "id": "3",
+       "text": "the (trước scandal)"
+      },
+      {
+       "id": "4",
+       "text": "often"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "the demand for scandal: the thuộc demand; scandal là khái niệm chung nên không có the.",
+     "tags": [],
+     "prompt_vi": "Dòng 10: are often hurt by the demand for the scandal."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (1/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "an"
+      },
+      {
+       "id": "2",
+       "text": "usual"
+      },
+      {
+       "id": "3",
+       "text": "your"
+      },
+      {
+       "id": "4",
+       "text": "bring"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "news không đếm được → không có an: important news (hoặc some important news).",
+     "tags": [],
+     "prompt_vi": "Dòng 1: We interrupt your usual schedule to bring you an important news."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (2/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "the White House"
+      },
+      {
+       "id": "2",
+       "text": "informations"
+      },
+      {
+       "id": "3",
+       "text": "are receiving"
+      },
+      {
+       "id": "4",
+       "text": "a spaceship"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "information không đếm được → không thêm s.",
+     "tags": [],
+     "prompt_vi": "Dòng 2: We are receiving informations about a spaceship that has landed outside the White House."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (3/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "seems"
+      },
+      {
+       "id": "2",
+       "text": "The"
+      },
+      {
+       "id": "3",
+       "text": "glasses"
+      },
+      {
+       "id": "4",
+       "text": "made"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chất liệu kính: made of glass, không đếm được. glasses là cặp kính.",
+     "tags": [],
+     "prompt_vi": "Dòng 3: The large ship seems to be made of glasses."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (4/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "short"
+      },
+      {
+       "id": "2",
+       "text": "was"
+      },
+      {
+       "id": "3",
+       "text": "their"
+      },
+      {
+       "id": "4",
+       "text": "described"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "clothes luôn số nhiều → were.",
+     "tags": [],
+     "prompt_vi": "Dòng 4: Eye-witnesses described them as short and said their clothes was made"
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (5/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "metal"
+      },
+      {
+       "id": "2",
+       "text": "their"
+      },
+      {
+       "id": "3",
+       "text": "bright"
+      },
+      {
+       "id": "4",
+       "text": "hairs"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "hair (cả mái tóc) không đếm được → hair was.",
+     "tags": [],
+     "prompt_vi": "Dòng 5: of metal and their hairs was bright green."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (6/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "a jean"
+      },
+      {
+       "id": "2",
+       "text": "appeared"
+      },
+      {
+       "id": "3",
+       "text": "one of them"
+      },
+      {
+       "id": "4",
+       "text": "Strangely"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "jeans luôn số nhiều → wearing jeans.",
+     "tags": [],
+     "prompt_vi": "Dòng 6 (lỗi thứ nhất): Strangely, one of them appeared to be wearing a jean."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (7/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-7",
+     "options": [
+      {
+       "id": "1",
+       "text": "seemed"
+      },
+      {
+       "id": "2",
+       "text": "said"
+      },
+      {
+       "id": "3",
+       "text": "Much"
+      },
+      {
+       "id": "4",
+       "text": "friendly"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "people số nhiều, đếm được → Many people.",
+     "tags": [],
+     "prompt_vi": "Dòng 6 (lỗi thứ hai): Much people said that they seemed to be friendly."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (8/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-8",
+     "options": [
+      {
+       "id": "1",
+       "text": "can"
+      },
+      {
+       "id": "2",
+       "text": "exchange"
+      },
+      {
+       "id": "3",
+       "text": "the hope"
+      },
+      {
+       "id": "4",
+       "text": "knowledges"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "knowledge không đếm được → không thêm s.",
+     "tags": [],
+     "prompt_vi": "Dòng 8 (lỗi thứ nhất): ... in the hope that we can exchange knowledges."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-9",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (9/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-9",
+     "options": [
+      {
+       "id": "1",
+       "text": "are"
+      },
+      {
+       "id": "2",
+       "text": "indoors"
+      },
+      {
+       "id": "3",
+       "text": "the spaceship"
+      },
+      {
+       "id": "4",
+       "text": "Police"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "advice không đếm được → động từ số ít: is.",
+     "tags": [],
+     "prompt_vi": "Dòng 8 (lỗi thứ hai): Police advice are to stay indoors and under no circumstances approach the spaceship."
+    }
+   ]
+  },
+  {
+   "id": "G1D44KA4E-10",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Tìm lỗi trong đoạn văn Newflash! (10/10)",
+   "instruction_vi": "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.",
+   "questions": [
+    {
+     "id": "G1D44KA4E-10",
+     "options": [
+      {
+       "id": "1",
+       "text": "as soon as"
+      },
+      {
+       "id": "2",
+       "text": "another"
+      },
+      {
+       "id": "3",
+       "text": "back"
+      },
+      {
+       "id": "4",
+       "text": "We will"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "another chỉ đi với danh từ đếm được số ít; news không đếm được → more news.",
+     "tags": [],
+     "prompt_vi": "Dòng 9: We will be back with another news as soon as we can."
+    }
+   ]
+  },
+  {
    "id": "G1D5KB18-1",
    "skill": "reading",
    "type": "read_cloze",

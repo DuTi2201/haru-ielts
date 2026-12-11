@@ -7625,6 +7625,214 @@
    "tips_vi": []
   },
   {
+   "id": "G1D44B1",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Chúng ta không có nhiều thời gian.",
+   "tiles": [
+    "much",
+    "We",
+    "have",
+    "time",
+    "don't"
+   ],
+   "answers": [
+    "We don't have much time"
+   ]
+  },
+  {
+   "id": "G1D44B2",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Bạn cho tôi vài lời khuyên được không?",
+   "tiles": [
+    "some",
+    "Can",
+    "you",
+    "me",
+    "advice",
+    "give"
+   ],
+   "answers": [
+    "Can you give me some advice"
+   ]
+  },
+  {
+   "id": "G1D44B3",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Quần của tôi dài quá.",
+   "tiles": [
+    "trousers",
+    "long",
+    "are",
+    "My",
+    "too"
+   ],
+   "answers": [
+    "My trousers are too long"
+   ]
+  },
+  {
+   "id": "G1D44B4",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Giá xăng liên tục tăng.",
+   "tiles": [
+    "keeps",
+    "of",
+    "petrol",
+    "cost",
+    "rising",
+    "The"
+   ],
+   "answers": [
+    "The cost of petrol keeps rising"
+   ]
+  },
+  {
+   "id": "G1D44B5",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 4 · Ngày 4",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Thông tin đó rất hữu ích.",
+   "tiles": [
+    "The",
+    "information",
+    "very",
+    "was",
+    "useful"
+   ],
+   "answers": [
+    "The information was very useful"
+   ]
+  },
+  {
+   "id": "G1D44F1",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "There are ( ㉠ ) (many / much) cars in the city centre.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "many"
+     ],
+     "common_errors_vi": "cars đếm được, số nhiều → many."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D44F2",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "I need some ( ㉠ ) (information) about the trains.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "information"
+     ],
+     "common_errors_vi": "information không đếm được, không thêm s."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D44F3",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "My new jeans ( ㉠ ) (be) too tight.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "are",
+      "'re"
+     ],
+     "common_errors_vi": "jeans luôn số nhiều → are."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D44F4",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "We only have ( ㉠ ) (a few / a little) time, but it's enough.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "a little"
+     ],
+     "common_errors_vi": "time không đếm được; ít nhưng đủ → a little."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D44F5",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 4 · Ngày 4",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "( ㉠ ) (much / many) of the equipment on our trains is old.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "Much"
+     ],
+     "common_errors_vi": "equipment không đếm được → much; viết hoa đầu câu."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
    "id": "G1D5KA18-1",
    "skill": "build",
    "type": "write_fill",

@@ -577,12 +577,12 @@ SECTIONS += _S37
 # the h of honour is silent).
 B7 = "Destination B2, Unit 7"
 SECTIONS += [
-    (41, "A1A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?", "choice", [
+    (41, "A1A", B7 + " · bài A (trang 44)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đếm được không, số ít không, người nghe đã biết là cái nào chưa?", "choice", [
         "Jane had to go home from school because she had «…». | a headache | the headache | headache | headache luôn là danh từ đếm được; nhắc lần đầu, chưa xác định → a headache. Không viết have headache.",
         "My cousin works as «…» in a café near where we live. | a waiter | waiter | the waiter | work as + a / an + nghề: một người trong nghề đó. Không bỏ a.",
         "The underground doesn't run this late so we'll have to take «…». | a taxi | the taxi | taxi | take a taxi: bắt một chiếc bất kỳ, chiếc nào cũng được, nên dùng a.",
     ]),
-    (41, "A1B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.", "choice", [
+    (41, "A1B", B7 + " · bài B (trang 44)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Nhìn âm đọc đầu tiên của từ phía sau, không nhìn chữ cái.", "choice", [
         "Oh, I didn't tell you! We've got «…» new English teacher. | a | an | the | không cần từ | Một giáo viên, nhắc lần đầu, người nghe chưa biết là ai → a. new bắt đầu bằng phụ âm nên không dùng an.",
         "The prize is «…» unique opportunity to travel the world! | a | an | the | không cần từ | unique đọc /juˈniːk/: âm đầu là /j/, không phải nguyên âm → a, giống a university.",
         "It's «…» honour to be here this evening to speak to you. | an | a | the | không cần từ | honour đọc /ˈɒnə(r)/: chữ h không đọc, âm đầu là nguyên âm → an. Cụm cố định: It's an honour to…",
@@ -597,12 +597,12 @@ SECTIONS += [
 # what follows; the Mediterranean, a sea; Venus, a planet other than the earth). A3: the book table gives catch a/the bus,
 # but the item offers only bus / the bus (docs/WEEK4_PLAN.md, correction 11).
 SECTIONS += [
-    (42, "A2A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?", "choice", [
+    (42, "A2A", B7 + " · bài A (trang 44)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này đã được xác định chưa, hay thuộc một nhóm luôn có the?", "choice", [
         "I love this time in «…» when the sun is going down. | the evening | evening | an evening | Buổi trong ngày sau in: in the morning, in the afternoon, in the evening. Khác với every evening, at night (không có the).",
         "It's too far to walk so I think I'll catch «…». | the bus | bus | buses | catch the bus: chuyến xe buýt theo tuyến và giờ mà cả hai người đều biết. catch a bus cũng đúng, nhưng ở đây chọn the bus; bus đứng một mình là sai vì bus đếm được, buses không hợp vì chỉ đi một chuyến.",
         "Jazz music appeared in America «…». | in the 1920s | in 1920s | in the 1920 | Thập kỷ: in the + năm + s. in the 1920s là từ 1920 đến 1929.",
     ]),
-    (42, "A2B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?", "choice", [
+    (42, "A2B", B7 + " · bài B (trang 44)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ». Hỏi trước: cụm phía sau danh từ có cho biết là cái nào không?", "choice", [
         "Here's «…» DVD you asked to borrow. | the | a | an | không cần từ | `you asked to borrow` cho biết là chiếc DVD nào → the.",
         "It looks like «…» glass in your bedroom window is cracked. | the | a | an | không cần từ | `in your bedroom window` xác định tấm kính nào → the. Ở đây glass là tấm kính cụ thể, không phải chất liệu kính nói chung.",
         "Reports are coming in of a major oil spill in «…» Mediterranean. | the | a | an | không cần từ | Tên biển luôn có the: the Mediterranean (đọc /ˌmedɪtəˈreɪniən/).",
@@ -615,14 +615,48 @@ SECTIONS += [
 # Reasons follow session 7 (stages 4-5; stage 6 as corrected in class: a sport, prison as a concept, music in general, a
 # school subject; coffee as a substance, like sand or dust; at night, a fixed phrase).
 SECTIONS += [
-    (43, "A3A", B7 + " · bài A (trang 43)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?", "choice", [
+    (43, "A3A", B7 + " · bài A (trang 44)", "Chọn từ hoặc cụm đúng", "Chọn cách viết đúng. Hỏi trước: danh từ này là khái niệm chung, hay một thứ đã xác định?", "choice", [
         "People play «…» in South Africa, Australia and Sri Lanka. | cricket | the cricket | a cricket | Môn thể thao nói chung → không mạo từ: play cricket, play football.",
         "The robber was sent to «…» for a total of three years. | prison | the prison | a prison | be sent to prison: bị đi tù, nói về mục đích, khái niệm → không mạo từ. the prison là chính tòa nhà nhà tù.",
         "I like to listen to «…» in my free time. | music | the music | a music | Âm nhạc nói chung → không mạo từ. the music chỉ dùng khi đã xác định (the music in this film).",
         "My favourite subject at school is «…». | chemistry | the chemistry | a chemistry | Môn học → không mạo từ. the chemistry thường dùng khi nói một mối liên hệ hay một ngành cụ thể (the chemistry between them, the chemistry of carbon).",
     ]),
-    (43, "A3B", B7 + " · bài B (trang 43)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ».", "choice", [
+    (43, "A3B", B7 + " · bài B (trang 44)", "Chọn a, an, the, hoặc không cần từ nào", "Chọn đáp án đúng. Không cần từ nào thì chọn «không cần từ».", "choice", [
         "We're out of «…» coffee, so could you get some from the supermarket? | không cần từ | a | an | the | coffee ở đây là cà phê bột, một chất như cát hay gạo → không đếm được, không mạo từ. two coffees chỉ dùng khi gọi hai cốc.",
         "I went to see the doctor because I'm finding it difficult to sleep at «…» night. | không cần từ | a | an | the | at night là cụm cố định, không có mạo từ; khác với in the morning, in the evening.",
+    ]),
+]
+
+# ---------------------------------------------------------------- week 4, day 4 (build day 44): Destination B2 Unit 7, C (extra word, 10 lines) and E (ten mistakes)
+# Answers as corrected in class (session 9, stages 2-3): C 1 The (many people), 2 a (sudden fame), 3 an (unforgiving),
+# 4 the (privacy), 5 a (someone), 6 the (serious crime), 7 a (most stress), 8 the (cameras), 9 an (innocent people),
+# 10 the (scandal). E: an important news → important news; informations → information; glasses → glass; clothes was → were;
+# hairs → hair; a jean → jeans; Much people → Many people; knowledges → knowledge; advice are → is; another news → more news.
+# "the visitors" (E, line 7) is right: the aliens were mentioned before. C7: the book's answer removes a; the natural
+# phrase is "under the most stress", but only one word may be removed (docs/WEEK4_PLAN.md, correction 18).
+SECTIONS += [
+    (44, "A4C", B7 + " · bài C (trang 44)", "Tìm chữ thừa trong mỗi dòng", "Đoạn văn Being in the news, đọc từng dòng: mỗi dòng có đúng một chữ thừa. Chọn chữ đó. Soát theo hai bước: đếm được hay không, rồi đã xác định chưa.", "choice", [
+        "Dòng 1: The many people who appear in the news for the first time | The | many | who | the first | Nhiều người nói chung, chưa xác định → many people, không có the. the news, the first time vẫn đúng.",
+        "Dòng 2: find that a sudden fame has a negative effect on their lives. | a (trước sudden) | a (trước negative) | their | has | fame (danh tiếng) không đếm được → không có a. effect đếm được nên a negative effect đúng.",
+        "Dòng 3: The national press can be an unforgiving and the loss of | an | The | be | the | unforgiving là tính từ đứng sau be, không có danh từ theo sau → không có an.",
+        "Dòng 4: the privacy that comes with fame is an extra problem at a | the (trước privacy) | an | at | a | the loss of privacy: the thuộc loss; privacy là khái niệm chung nên không có the.",
+        "Dòng 5: difficult time. This is especially the case when a someone is | a | the | when | especially | someone đã là đại từ, không đi với a.",
+        "Dòng 6: in the news because of a tragedy or the serious crime. Just | the (trước serious) | a | the (trước news) | of | a tragedy or a serious crime: hai danh từ liệt kê cùng chưa xác định, không có the. Câu sách lược bớt a thứ hai (cách viết lược).",
+        "Dòng 7: at the moment when you are under a most stress, you find | a | the | you | when | stress không đếm được → không có a. Cách nói tự nhiên là under the most stress, nhưng bài chỉ cho bỏ một chữ.",
+        "Dòng 8: microphones and the cameras in your face. The media have | the (trước cameras) | The | your | and | microphones and cameras: hai danh từ liệt kê cùng chưa xác định, không có the.",
+        "Dòng 9: a responsibility to inform the public, but an innocent people | an | a | the | but | people là số nhiều → không có an.",
+        "Dòng 10: are often hurt by the demand for the scandal. | the (trước scandal) | the (trước demand) | by | often | the demand for scandal: the thuộc demand; scandal là khái niệm chung nên không có the.",
+    ]),
+    (44, "A4E", B7 + " · bài E (trang 45)", "Tìm lỗi trong đoạn văn Newflash!", "Mỗi câu là một dòng của đoạn bản tin. Chọn chữ sai trong dòng đó. Dòng 6 và 8 có hai lỗi, nên mỗi dòng có hai câu. Đọc theo mạch: chữ đúng ngữ cảnh thì đừng sửa.", "choice", [
+        "Dòng 1: We interrupt your usual schedule to bring you an important news. | an | your | usual | bring | news không đếm được → không có an: important news (hoặc some important news).",
+        "Dòng 2: We are receiving informations about a spaceship that has landed outside the White House. | informations | are receiving | a spaceship | the White House | information không đếm được → không thêm s.",
+        "Dòng 3: The large ship seems to be made of glasses. | glasses | The | seems | made | Chất liệu kính: made of glass, không đếm được. glasses là cặp kính.",
+        "Dòng 4: Eye-witnesses described them as short and said their clothes was made | was | described | their | short | clothes luôn số nhiều → were.",
+        "Dòng 5: of metal and their hairs was bright green. | hairs | metal | their | bright | hair (cả mái tóc) không đếm được → hair was.",
+        "Dòng 6 (lỗi thứ nhất): Strangely, one of them appeared to be wearing a jean. | a jean | Strangely | one of them | appeared | jeans luôn số nhiều → wearing jeans.",
+        "Dòng 6 (lỗi thứ hai): Much people said that they seemed to be friendly. | Much | said | seemed | friendly | people số nhiều, đếm được → Many people.",
+        "Dòng 8 (lỗi thứ nhất): ... in the hope that we can exchange knowledges. | knowledges | the hope | can | exchange | knowledge không đếm được → không thêm s.",
+        "Dòng 8 (lỗi thứ hai): Police advice are to stay indoors and under no circumstances approach the spaceship. | are | Police | indoors | the spaceship | advice không đếm được → động từ số ít: is.",
+        "Dòng 9: We will be back with another news as soon as we can. | another | We will | as soon as | back | another chỉ đi với danh từ đếm được số ít; news không đếm được → more news.",
     ]),
 ]
