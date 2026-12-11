@@ -18423,6 +18423,325 @@
    ]
   },
   {
+   "id": "G1D45KW8D-1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (1/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "pier"
+      },
+      {
+       "id": "2",
+       "text": "quay"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`quay` (đọc /kiː/) là bến chạy dọc theo bờ cho tàu thuyền đậu: running along the seafront. `pier` là cầu tàu nhô thẳng ra biển.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Running along the seafront, there was a short concrete ( ), where a dozen fishing boats bobbed in the afternoon sun."
+   }
+  },
+  {
+   "id": "G1D45KW8D-2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (2/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "quays"
+      },
+      {
+       "id": "2",
+       "text": "piers"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Nhô ra biển (stick out into the sea), trên có chỗ vui chơi: `piers`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Quite a few resorts in Britain have long ( ), which stick out into the sea, and which often have shows or other forms of entertainment on them."
+   }
+  },
+  {
+   "id": "G1D45KW8D-3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (3/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "pedestrians"
+      },
+      {
+       "id": "2",
+       "text": "passers-by"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Khu chỉ dành cho người đi bộ, cấm mọi xe cộ: `pedestrians`. `pedestrian` luôn đặt người đi bộ đối lập với xe.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "This area is for ( ) only and is closed to all traffic."
+   }
+  },
+  {
+   "id": "G1D45KW8D-4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (4/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "pedestrians"
+      },
+      {
+       "id": "2",
+       "text": "passers-by"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Những người tình cờ đi ngang qua lúc xảy ra tai nạn rồi kể lại: `passers-by` (sách viết passersby).",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "After the accident, ( ) described the driver as a middle-aged man with a beard."
+   }
+  },
+  {
+   "id": "G1D45KW8D-5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (5/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "steer"
+      },
+      {
+       "id": "2",
+       "text": "pilot"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Cầm vô lăng điều khiển xe: `steer`. `pilot` là lái máy bay.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Keep both hands on the wheel and you'll find it easier to ( ) the car."
+   }
+  },
+  {
+   "id": "G1D45KW8D-6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (6/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "steer"
+      },
+      {
+       "id": "2",
+       "text": "pilot"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Lái máy bay thương mại: `pilot`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I'm hoping to train so that I can ( ) commercial aircraft."
+   }
+  },
+  {
+   "id": "G1D45KW8D-7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (7/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-7",
+     "options": [
+      {
+       "id": "1",
+       "text": "hitchhiker"
+      },
+      {
+       "id": "2",
+       "text": "hiker"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Giơ ngón cái xin đi nhờ xe: `hitchhiker`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "As I came out of the petrol station, I saw a ( ) with his thumb out, trying to get a lift."
+   }
+  },
+  {
+   "id": "G1D45KW8D-8",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (8/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-8",
+     "options": [
+      {
+       "id": "1",
+       "text": "hitchhikers"
+      },
+      {
+       "id": "2",
+       "text": "hikers"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Người đi bộ đường dài, muốn được đi qua cánh đồng: `hikers`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Local ( ) insist that they have the right to walk across the field, although the farmer who owns the land disagrees."
+   }
+  },
+  {
+   "id": "G1D45KW8D-9",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (9/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-9",
+     "options": [
+      {
+       "id": "1",
+       "text": "return fare"
+      },
+      {
+       "id": "2",
+       "text": "round trip"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Cả đi lẫn về mất bảy tiếng: chuyến khứ hồi, `round trip`. `fare` là giá vé, không thể kéo dài bảy tiếng.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "It's three and a half hours each way, so the ( ) takes seven hours."
+   }
+  },
+  {
+   "id": "G1D45KW8D-10",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (10/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-10",
+     "options": [
+      {
+       "id": "1",
+       "text": "cargo"
+      },
+      {
+       "id": "2",
+       "text": "load"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Hàng chất trên một chiếc xe tải đang chạy: `load` (a lorry lost its load). `cargo` thường là hàng chở trên tàu thủy, máy bay.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "A lorry lost its ( ) on the motorway and there's white paint everywhere."
+   }
+  },
+  {
+   "id": "G1D45KW8D-11",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Chọn từ đúng: các cặp dễ nhầm (11/11)",
+   "instruction_vi": "Mỗi câu có hai từ dễ nhầm. Chọn từ hợp với nghĩa của cả câu.",
+   "questions": [
+    {
+     "id": "G1D45KW8D-11",
+     "options": [
+      {
+       "id": "1",
+       "text": "cargo"
+      },
+      {
+       "id": "2",
+       "text": "load"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Hàng hóa chở trên máy bay: `cargo`; khoang hàng là cargo hold.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The area where the ( ) is stored on a plane can actually get extremely cold during a flight."
+   }
+  },
+  {
    "id": "G1D8RP1",
    "skill": "reading",
    "type": "read_passage",
