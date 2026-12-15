@@ -1046,3 +1046,27 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
   - Audio 75: s1 458 s, s2 358 s, s3 589 s. Kiểm bằng `/tmp/aud/verifyW45.py` (150 đoạn, kết quả `/w/resW45.jsonl`). Không câu nào đọc sai.
     - Một đoạn báo thiếu ba chữ cuối ("hiểu được một ý", buổi 1). Thời lượng đoạn đó khớp tốc độ đọc của các câu bên cạnh, nên đây là bộ nhận giọng cắt đuôi, không phải giọng đọc bỏ chữ.
 - **Tiếp theo**: Ngày 6, bài đọc An ideal city (Cam 18 Test 2 Passage 3, câu 27–40).
+
+## Tuần 4 · Ngày 6: Đọc An ideal city (build day 46, sort 146)
+
+- **Tệp**: `day46.py` (DAY và SECTIONS), `lecture_w4d6.py`, `tests/test_lesson_w4d6_quality.py`.
+  - Đăng ký: `days56.py` (`DAYS[46]`), `book_items.py` (`_S46`), `build.py` (`VOCAB_W2[46] = W4D6`, `DAYNO[46] = 6`, `WEEK[46] = 4`, hook `n == 46` → `W4D6.finish`).
+  - `tests/test_lesson_seed.py`: `g1-d46` vào danh sách chỉ có bài đọc và bài gõ.
+- **7 phần**: bản đồ của bài (đoạn 1–2) / từ đoạn 1–4 / từ đoạn 4–11 / cách làm True, False, Not Given và giới hạn một từ / câu 27–33 / câu 34–40 (tóm tắt, một từ) / mạo từ của bài đọc.
+- **16 từ**: transition, displacement, extinction, safeguard, catastrophe, excessive, renowned, discipline, assemble, implement, integrate, renovation, contemporary, sustainable; embody và subdivision gắn `recognize`.
+- **Đáp án**: TFNG 27–33 = NG, NG, T, F, T, NG, F; tóm tắt 34–40 có trong bài. Trang đáp án không có trong bản PDF trên Drive, nên đáp án được đối chiếu với chính bài đọc.
+- **Sửa khi kiểm tra**: lời đọc không được có cụm tiếng Anh từ 3 chữ trở lên ("Leonardo da Vinci" thành "Leonardo"); lời giải không dùng chữ "ghi chép" (`test_learner_voice`), đổi thành "ghi lại".
+- **Chưa kiểm**: IPA viết theo quy ước Oxford (Anh–Anh) nhưng chưa mở được trang từ điển để đối chiếu; audio chưa nghe (thu ở lần mở đầu tiên); chưa xem slide trên màn hình; chưa thêm hình StoryArtWords cho từ mới.
+
+## Tuần 4 · Ngày 7: Nghe lại Transport survey, câu hỏi mới (build day 47, sort 147)
+
+- **Tệp**: `day47.py` (lời thoại lấy từ `day89.DAYS[11]`, 41 lượt), `lecture_w4d7.py` (ba bài giảng viết tay), `tests/test_lesson_w4d7_quality.py`.
+  - Đăng ký giống Ngày 6 (`DAYS[47]`, `_S47`, `VOCAB_W2[47] = W4D7`, `DAYNO[47] = 7`, `WEEK[47] = 4`, hook `n == 47`).
+  - `tests/test_lesson_seed.py`: 77 bài, Tuần 4 = 7 bài, `g1-d47` vào danh sách miễn.
+- **5 phần**: từ để nghe lại (dentist, check-up, comment, floor, hall, keen; các từ khảo sát đã dạy ở g1-d11) / chuẩn bị rồi nghe (G1D47L1) / gõ 10 đáp án (`W7L`) / đối chiếu đáp án, mạo từ (`W7A`, 9 câu) và thì của bốn tuần (`W7T`, 6 câu) / Vận dụng M1.
+- **10 ghi chú mới**, nói lại bằng chữ khác (purpose → reason, gave up → stopped, mostly → mainly, avoids → not keen on). Đáp án: DW30 7YZ, 24th April, dentist, parking, Claxby, late, evening, supermarket, pollution, storage; đều đối chiếu với lời thoại (test kiểm).
+- Bài giảng trước khi nghe chỉ dùng ví dụ tự đặt; test kiểm không đáp án nào xuất hiện trong đó. Câu tiếng Anh trích sau khi nghe đều có nguyên văn trong lời thoại.
+- `DAY["book"]` ghi trang 10–11 là ước đoán (chỉ biên tập viên thấy).
+- **Kiểm tra**: toàn bộ test giống 31 lỗi cũ (đã so với bản đang chạy). Seed: 77 bài; G1 1415 bài tập.
+- **Chưa kiểm**: như Ngày 6 (IPA, audio, slide trên màn hình, hình từ mới).
+- **Tiếp theo**: Tuần 4 xong. Tuần 5 chưa có kế hoạch.

@@ -571,6 +571,10 @@ from day37 import SECTIONS as _S37  # noqa: E402  (Week 3 · Day 7: Working at M
 SECTIONS += _S37
 from day45 import SECTIONS as _S45  # noqa: E402  (Week 4 · Day 5: Destination C1&C2 Unit 8, exercises A-D)
 SECTIONS += _S45
+from day46 import SECTIONS as _S46  # noqa: E402  (Week 4 · Day 6: An ideal city, summary and articles)
+SECTIONS += _S46
+from day47 import SECTIONS as _S47  # noqa: E402  (Week 4 · Day 7: articles and tenses of the recording)
+SECTIONS += _S47
 
 # ---------------------------------------------------------------- week 4, day 1 (build day 41): Destination B2 Unit 7, A (items 4, 6, 7) and B (items 1, 4, 6, 7)
 # Answers: the book's key (p. 233): A 4 a headache; 6 a waiter; 7 a taxi. B 1 A (a); 4 A (a); 6 B (an); 7 A (a).

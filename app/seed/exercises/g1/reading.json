@@ -18742,6 +18742,1024 @@
    }
   },
   {
+   "id": "G1D46RP1",
+   "skill": "reading",
+   "type": "read_passage",
+   "title_vi": "Đọc chậm · Câu 27–33 · True, False, Not Given",
+   "instruction_vi": "Câu nhận định có khớp với thông tin trong bài không? TRUE: khớp; FALSE: trái với thông tin của bài; NOT GIVEN: bài không có thông tin này. Chia câu thành cụm, đối chiếu từng cụm: FALSE phải có ý ngược trong bài, NOT GIVEN là có một cụm bài không nói tới. Các câu đi theo thứ tự của bài.",
+   "stimulus": {
+    "kind": "passage",
+    "text": "An ideal city\nLeonardo da Vinci's ideal city was centuries ahead of its time\n1  The word 'genius' is universally associated with the name of Leonardo da Vinci. A true Renaissance man, he embodied scientific spirit, artistic talent and humanist sensibilities. Five hundred years have passed since Leonardo died in his home at Château du Clos Lucé, outside Tours, France. Yet far from fading into insignificance, his thinking has carried down the centuries and still surprises today.\n2  The Renaissance marked the transition from the 15th century to modernity and took place after the spread of the plague in the 14th century, which caused a global crisis resulting in some 200 million deaths across Europe and Asia. Today, the world is on the cusp of a climate crisis, which is predicted to cause widespread displacement, extinctions and death, if left unaddressed. Then, as now, radical solutions were called for to revolutionise the way people lived and safeguard humanity against catastrophe.\n3  Around 1486 – after a pestilence that killed half the population in Milan, Italy – Leonardo turned his thoughts to urban planning problems. Following a typical Renaissance trend, he began to work on an 'ideal city' project, which – due to its excessive costs – would remain unfulfilled. Yet given that unsustainable urban models are a key cause of global climate change today, it's only natural to wonder how Leonardo might have changed the shape of modern cities.\n4  Although the Renaissance is renowned as an era of incredible progress in art and architecture, it is rarely noted that the 15th century also marked the birth of urbanism as a true academic discipline. The rigour and method behind the conscious conception of a city had been largely missing in Western thought until the moment when prominent Renaissance men pushed forward large-scale urban projects in Italy, such as the reconfiguration of the town of Pienza and the expansion of the city of Ferrara. These works surely inspired Leonardo's decision to rethink the design of medieval cities, with their winding and overcrowded streets and with houses piled against one another.\n5  It is not easy to identify a coordinated vision of Leonardo's ideal city because of his disordered way of working with notes and sketches. But from the largest collection of Leonardo's papers ever assembled, a series of innovative thoughts can be reconstructed regarding the foundation of a new city along the Ticino River, which runs from Switzerland into Italy and is 248 kilometres long. He designed the city for the easy transport of goods and clean urban spaces, and he wanted a comfortable and spacious city, with well-ordered streets and architecture. He recommended 'high, strong walls', with 'towers and battlements of all necessary and pleasant beauty'.\n6  His plans for a modern and 'rational' city were consistent with Renaissance ideals. But, in keeping with his personality, Leonardo included several innovations in his urban design.\n7  Leonardo wanted the city to be built on several levels, linked with vertical outdoor staircases. This design can be seen in some of today's high-rise buildings but was unconventional at the time. Indeed, this idea of taking full advantage of the interior spaces wasn't implemented until the 1920s and 1930s, with the birth of the Modernist movement.\n8  While in the upper layers of the city, people could walk undisturbed between elegant palaces and streets, the lower layer was the place for services, trade, transport and industry. But the true originality of Leonardo's vision was its fusion of architecture and engineering. Leonardo designed extensive hydraulic plants to create artificial canals throughout the city. The canals, regulated by clocks and basins, were supposed to make it easier for boats to navigate inland.\n9  Leonardo also thought that the width of the streets ought to match the average height of the adjacent houses: a rule still followed in many contemporary cities across Italy, to allow access to sun and reduce the risk of damage from earthquakes.\n10  Although some of these features existed in Roman cities, before Leonardo's drawings there had never been a multi-level, compact modern city which was thoroughly technically conceived. Indeed, it wasn't until the 19th century that some of his ideas were applied. For example, the subdivision of the city by function – with services and infrastructures located in the lower levels and wide and well-ventilated boulevards and walkways above for residents – is an idea that can be found in Georges-Eugène Haussmann's renovation of Paris under Emperor Napoleon III between 1853 and 1870.\n11  Today, Leonardo's ideas are not simply valid, they actually suggest a way forward for urban planning. Many scholars think that the compact city, built upwards instead of outwards, integrated with nature (especially water systems), with efficient transport infrastructure, could help modern cities become more efficient and sustainable. This is yet another reason why Leonardo was aligned so closely with modern urban planning and centuries ahead of his time."
+   },
+   "questions": [
+    {
+     "id": "G1D46RP11",
+     "prompt_en": "Câu 27. People first referred to Leonardo da Vinci as a genius 500 years ago.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chia cụm: (1) gọi Leonardo là thiên tài → đoạn 1 có: `The word 'genius' is universally associated with the name of Leonardo`; (2) lần đầu tiên, 500 năm trước → con số có trong bài, nhưng gắn với việc khác: `Five hundred years have passed since Leonardo died`. Bài không nói người ta bắt đầu gọi ông là thiên tài từ khi nào. Không có ý ngược, chỉ thiếu cụm «lần đầu, khi nào»: Not Given. Bẫy: một con số của bài được gắn vào một ý bài không có.",
+     "tags": []
+    },
+    {
+     "id": "G1D46RP12",
+     "prompt_en": "Câu 28. The current climate crisis is predicted to cause more deaths than the plague.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chia cụm: (1) khủng hoảng khí hậu được dự báo gây chết chóc → đoạn 2 có: `predicted to cause widespread displacement, extinctions and death`; (2) nhiều hơn dịch hạch → dịch hạch có con số (`some 200 million deaths`), khủng hoảng khí hậu thì không. Bài đặt hai cuộc khủng hoảng cạnh nhau nhưng không so sánh số người chết. Phép so sánh `more … than` là cụm bài không có, và bài cũng không nói ngược lại: Not Given, không phải False.",
+     "tags": []
+    },
+    {
+     "id": "G1D46RP13",
+     "prompt_en": "Câu 29. Some of the challenges we face today can be compared to those of earlier times.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Chia cụm: (1) thách thức hôm nay → đoạn 2: `Today, the world is on the cusp of a climate crisis`; (2) so được với thời trước → `Then, as now, radical solutions were called for`. `Then, as now` (khi đó cũng như bây giờ) chính là phép so sánh giữa khủng hoảng dịch hạch và khủng hoảng khí hậu. Hai cụm đều khớp: True.",
+     "tags": []
+    },
+    {
+     "id": "G1D46RP14",
+     "prompt_en": "Câu 30. Leonardo da Vinci's 'ideal city' was constructed in the 15th century.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Chia cụm: (1) thành phố lý tưởng của Leonardo → đoạn 3: `an 'ideal city' project`; (2) đã được xây → `which – due to its excessive costs – would remain unfulfilled`: vì chi phí quá cao, dự án không bao giờ thành hiện thực. Cụm (2) bị bài nói ngược: False. Mốc thế kỷ 15 có trong bài, nhưng chỉ để nói thời Phục Hưng.",
+     "tags": []
+    },
+    {
+     "id": "G1D46RP15",
+     "prompt_en": "Câu 31. Poor town planning is a major contributor to climate change.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Chia cụm: (1) quy hoạch đô thị kém → đoạn 3: `unsustainable urban models` (mô hình đô thị không bền vững); (2) là nguyên nhân lớn của biến đổi khí hậu → `are a key cause of global climate change today`. `key cause` = `major contributor`. Hai cụm khớp, dù chữ khác hẳn: True.",
+     "tags": []
+    },
+    {
+     "id": "G1D46RP16",
+     "prompt_en": "Câu 32. In Renaissance times, local people fought against the changes to Pienza and Ferrara.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chia cụm: (1) thay đổi ở Pienza và Ferrara thời Phục Hưng → đoạn 4 có: `the reconfiguration of the town of Pienza and the expansion of the city of Ferrara`; (2) người dân phản đối → bài không nói gì về người dân, chỉ nói các dự án này truyền cảm hứng cho Leonardo. Thiếu một cụm: Not Given. Bẫy: giữ nguyên hai tên riêng của bài rồi ghép thêm một việc bài không kể.",
+     "tags": []
+    },
+    {
+     "id": "G1D46RP17",
+     "prompt_en": "Câu 33. Leonardo da Vinci kept a neat, organised record of his designs.",
+     "options": [
+      {
+       "id": "1",
+       "text": "True"
+      },
+      {
+       "id": "2",
+       "text": "False"
+      },
+      {
+       "id": "3",
+       "text": "Not Given"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Chia cụm: (1) Leonardo ghi lại các thiết kế → đoạn 5: `notes and sketches`; (2) gọn gàng, ngăn nắp → `his disordered way of working`: cách làm việc lộn xộn. Bài còn nói vì thế khó nhận ra một tầm nhìn thống nhất. `disordered` ngược với `organised`: False.",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "G1D46KW6M-1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (1/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`name` được xác định ngay bởi cụm `of Leonardo da Vinci`: tên của một người cụ thể, người đọc biết là tên nào. Mẫu the + danh từ + of …",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The word 'genius' is universally associated with ( ) name of Leonardo da Vinci."
+   }
+  },
+  {
+   "id": "G1D46KW6M-2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (2/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Nhắc lần đầu, một dự án trong nhiều dự án: mạo từ không xác định. Chọn a hay an theo âm đầu của từ đứng ngay sau, ở đây là `ideal` /aɪ/, một nguyên âm: `an`. Không xét chữ `project`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Following a typical Renaissance trend, he began to work on ( ) 'ideal city' project."
+   }
+  },
+  {
+   "id": "G1D46KW6M-3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (3/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Nhắc lần đầu một cuộc khủng hoảng, danh từ đếm được số ít, người đọc chưa biết là cuộc nào: `a`. `global` bắt đầu bằng phụ âm /ɡ/, nên không dùng `an`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The Renaissance took place after the spread of the plague in the 14th century, which caused ( ) global crisis."
+   }
+  },
+  {
+   "id": "G1D46KW6M-4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (4/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`humanity` (nhân loại, lòng nhân đạo) là danh từ trừu tượng, không đếm được, dùng theo nghĩa chung: không mạo từ.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Radical solutions were called for to revolutionise the way people lived and safeguard ( ) humanity against catastrophe."
+   }
+  },
+  {
+   "id": "G1D46KW6M-5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (5/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Hai ngành học được nói chung, đều không đếm được: không mạo từ. `an` sai vì danh từ không đếm được không đi với a, an.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "But the true originality of Leonardo's vision was its fusion of ( ) architecture and engineering."
+   }
+  },
+  {
+   "id": "G1D46KW6M-6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (6/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Vế trước đã nói tới các tầng trên của thành phố. Tầng dưới là tầng cụ thể của chính thành phố đó, người đọc biết là tầng nào: `the`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "While in the upper layers of the city, people could walk undisturbed between elegant palaces and streets, ( ) lower layer was the place for services, trade, transport and industry."
+   }
+  },
+  {
+   "id": "G1D46KW6M-7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (7/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-7",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Danh từ số nhiều, nhắc lần đầu: không mạo từ (số nhiều không đi với a, an). Câu ngay sau mới viết `The canals`: nhắc lần hai thì dùng `the`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Leonardo designed extensive hydraulic plants to create ( ) artificial canals throughout the city."
+   }
+  },
+  {
+   "id": "G1D46KW6M-8",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (8/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-8",
+     "options": [
+      {
+       "id": "1",
+       "text": "không cần từ"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Chiều rộng của chính những con phố đó, xác định bằng `of the streets`: the + danh từ + of …",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Leonardo also thought that ( ) width of the streets ought to match the average height of the adjacent houses."
+   }
+  },
+  {
+   "id": "G1D46KW6M-9",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (9/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-9",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "a"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Tên một phong trào, một trào lưu trong lịch sử: luôn có `the`, giống `the Renaissance`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Indeed, this idea wasn't implemented until the 1920s and 1930s, with the birth of ( ) Modernist movement."
+   }
+  },
+  {
+   "id": "G1D46KW6M-10",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (10/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-10",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Thế kỷ viết bằng số thứ tự luôn đi với `the`: the 19th century. Số thứ tự chỉ một cái duy nhất trong dãy.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Indeed, it wasn't until ( ) 19th century that some of his ideas were applied."
+   }
+  },
+  {
+   "id": "G1D46KW6M-11",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Mạo từ trong bài (11/11)",
+   "instruction_vi": "Mỗi câu lấy từ bài đọc An ideal city, bỏ đi một mạo từ. Chọn a, an, the, hoặc «không cần từ» nếu chỗ đó không có mạo từ. Hỏi theo thứ tự: danh từ đếm được hay không, số ít hay số nhiều, người đọc đã biết là cái nào chưa, có thuộc nhóm luôn đi với the hay luôn không mạo từ không.",
+   "questions": [
+    {
+     "id": "G1D46KW6M-11",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "the"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Tên thành phố không có mạo từ: Paris, Milan, Tours. Khác với tên sông, luôn có `the`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "This idea can be found in Haussmann's renovation of ( ) Paris between 1853 and 1870."
+   }
+  },
+  {
+   "id": "G1D47KW7A-1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (1/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "parking"
+      },
+      {
+       "id": "2",
+       "text": "parkings"
+      },
+      {
+       "id": "3",
+       "text": "a parking"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`parking` (chỗ đỗ xe, việc đỗ xe nói chung) là danh từ không đếm được: không có `a`, không thêm -s. Muốn đếm thì nói `a parking space`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I stopped driving because ( ) was so difficult to find."
+   }
+  },
+  {
+   "id": "G1D47KW7A-2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (2/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "storages"
+      },
+      {
+       "id": "2",
+       "text": "storage"
+      },
+      {
+       "id": "3",
+       "text": "a storage"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`storage` (chỗ chứa đồ) là danh từ không đếm được: không có dạng số nhiều, không đi với `a`. Đi sau `any` trong câu phủ định.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The flat doesn't have any ( )."
+   }
+  },
+  {
+   "id": "G1D47KW7A-3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (3/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "a pollution"
+      },
+      {
+       "id": "2",
+       "text": "pollutions"
+      },
+      {
+       "id": "3",
+       "text": "pollution"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`pollution` không đếm được, nên không có -s. `all the pollution` là toàn bộ sự ô nhiễm ở khu trung tâm mà cô đang nói tới.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I'm not keen on cycling there because of all the ( )."
+   }
+  },
+  {
+   "id": "G1D47KW7A-4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (4/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "a"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Cô dùng `the`: tên phố đã xác định trạm nào, người nghe biết đúng trạm đó. Danh từ đếm được, đã xác định, nên dùng `the`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I started my journey at ( ) bus stop on Claxby Street."
+   }
+  },
+  {
+   "id": "G1D47KW7A-5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (5/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "a"
+      },
+      {
+       "id": "3",
+       "text": "không cần từ"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Cô chưa có xe. `bike` đếm được, số ít, nói tới một chiếc bất kỳ, lần đầu nhắc tới: dùng `a`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I would like to get ( ) bike."
+   }
+  },
+  {
+   "id": "G1D47KW7A-6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (6/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "by"
+      },
+      {
+       "id": "2",
+       "text": "by the"
+      },
+      {
+       "id": "3",
+       "text": "by a"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Cụm chỉ phương tiện `by bus`, `by car`, `by bike` không có mạo từ. Có mạo từ khi nói tới một chiếc cụ thể: `on the bus`, `in my car`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I came ( ) bus."
+   }
+  },
+  {
+   "id": "G1D47KW7A-7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (7/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-7",
+     "options": [
+      {
+       "id": "1",
+       "text": "không cần từ"
+      },
+      {
+       "id": "2",
+       "text": "an"
+      },
+      {
+       "id": "3",
+       "text": "the"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Buổi trong ngày đi với `in the`: `in the morning`, `in the evening`. Khác với `at night`, không có mạo từ.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Any time I've been in town in ( ) evening, I've had to wait."
+   }
+  },
+  {
+   "id": "G1D47KW7A-8",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (8/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-8",
+     "options": [
+      {
+       "id": "1",
+       "text": "the"
+      },
+      {
+       "id": "2",
+       "text": "không cần từ"
+      },
+      {
+       "id": "3",
+       "text": "an"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`go to the dentist` là cụm cố định: chỗ khám nha sĩ quen của mình, không phải một nha sĩ bất kỳ. Tương tự: `go to the doctor`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "The main reason I came here was to go to ( ) dentist."
+   }
+  },
+  {
+   "id": "G1D47KW7A-9",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Mạo từ và danh từ đếm được trong bài nghe (9/9)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn từ đúng cho chỗ trống, đúng như người nói dùng; «không cần từ» nghĩa là không có mạo từ.",
+   "questions": [
+    {
+     "id": "G1D47KW7A-9",
+     "options": [
+      {
+       "id": "1",
+       "text": "a dentist"
+      },
+      {
+       "id": "2",
+       "text": "dentist"
+      },
+      {
+       "id": "3",
+       "text": "the dentist"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Ghi chú đã in sẵn `the` và đề chỉ cho một từ: viết `the dentist` là hai từ, bị chấm sai dù đúng ý. Có đề cho phép hai từ; đề này thì không.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Note: Main purpose of visit: an appointment at the ( ). Limit: ONE WORD AND/OR A NUMBER."
+   }
+  },
+  {
+   "id": "G1D47KW7T-1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Thì của bốn tuần trong bài nghe (1/6)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn dạng động từ đúng với ý của người nói: chỉ có một đáp án đúng.",
+   "questions": [
+    {
+     "id": "G1D47KW7T-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "lives"
+      },
+      {
+       "id": "2",
+       "text": "has lived"
+      },
+      {
+       "id": "3",
+       "text": "lived"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "`when I was a kid` là một khoảng thời gian đã qua và đã kết thúc: quá khứ đơn. Hiện tại hoàn thành không đi với một mốc quá khứ đã xác định.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "My grandmother ( ) there when I was a kid."
+   }
+  },
+  {
+   "id": "G1D47KW7T-2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Thì của bốn tuần trong bài nghe (2/6)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn dạng động từ đúng với ý của người nói: chỉ có một đáp án đúng.",
+   "questions": [
+    {
+     "id": "G1D47KW7T-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "have stopped"
+      },
+      {
+       "id": "2",
+       "text": "stopped"
+      },
+      {
+       "id": "3",
+       "text": "had stopped"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`ago` luôn đi với quá khứ đơn: việc xảy ra cách đây bao lâu. Không dùng hiện tại hoàn thành với `ago`; quá khứ hoàn thành cần một mốc quá khứ khác để đứng trước.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I ( ) driving ages ago."
+   }
+  },
+  {
+   "id": "G1D47KW7T-3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Thì của bốn tuần trong bài nghe (3/6)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn dạng động từ đúng với ý của người nói: chỉ có một đáp án đúng.",
+   "questions": [
+    {
+     "id": "G1D47KW7T-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "was being"
+      },
+      {
+       "id": "2",
+       "text": "'ve been"
+      },
+      {
+       "id": "3",
+       "text": "am"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Hiện tại hoàn thành chỉ trải nghiệm: những lần cô từng ở trong thành phố buổi tối, tính đến bây giờ. Mệnh đề sau cũng dùng `I've noticed`.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "Any time I ( ) in town in the evening, I've noticed you have to wait a long time."
+   }
+  },
+  {
+   "id": "G1D47KW7T-4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Thì của bốn tuần trong bài nghe (4/6)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn dạng động từ đúng với ý của người nói: chỉ có một đáp án đúng.",
+   "questions": [
+    {
+     "id": "G1D47KW7T-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "am supposing"
+      },
+      {
+       "id": "2",
+       "text": "suppose"
+      },
+      {
+       "id": "3",
+       "text": "supposed"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`suppose` là động từ chỉ suy nghĩ, ý kiến: dùng hiện tại đơn, không dùng dạng tiếp diễn. Cô nói về thói quen hiện tại.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I ( ) mainly use the bus during the day."
+   }
+  },
+  {
+   "id": "G1D47KW7T-5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Thì của bốn tuần trong bài nghe (5/6)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn dạng động từ đúng với ý của người nói: chỉ có một đáp án đúng.",
+   "questions": [
+    {
+     "id": "G1D47KW7T-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "would"
+      },
+      {
+       "id": "2",
+       "text": "will"
+      },
+      {
+       "id": "3",
+       "text": "did"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`would like` là muốn một cách lịch sự, cho điều mình chưa có. `will like` và `did like` không nói được ý muốn có một chiếc xe.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I ( ) like to get a bike."
+   }
+  },
+  {
+   "id": "G1D47KW7T-6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Sách · Thì của bốn tuần trong bài nghe (6/6)",
+   "instruction_vi": "Mỗi câu lấy từ bài nghe. Chọn dạng động từ đúng với ý của người nói: chỉ có một đáp án đúng.",
+   "questions": [
+    {
+     "id": "G1D47KW7T-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "'d have"
+      },
+      {
+       "id": "2",
+       "text": "'ve had"
+      },
+      {
+       "id": "3",
+       "text": "had had"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Cô chưa có xe đạp: việc để xe ngoài hành lang là điều sẽ xảy ra nếu mua xe, chưa có thật. Dùng `would` (`we'd have to`). `'ve had to` là việc đã xảy ra rồi, sai ý.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "It doesn't have any storage, so we ( ) to leave it in the hall."
+   }
+  },
+  {
    "id": "G1D8RP1",
    "skill": "reading",
    "type": "read_passage",

@@ -1766,6 +1766,475 @@
    ]
   },
   {
+   "id": "G1D47L1",
+   "skill": "listening",
+   "type": "listen_interview",
+   "title_vi": "Nghe kỹ · Transport survey, câu hỏi mới (Part 1, câu 1–10)",
+   "instruction_vi": "Nghe lại cuộc khảo sát giao thông. Lời thoại giống bài đã nghe ở Tuần 1, nhưng ghi chú và câu hỏi là mới: đọc ghi chú trước, nghe lại bao nhiêu lần cũng được. Ở đây chọn đáp án đúng trước, bài sau gõ lại. Âm thanh do app đọc lại lời thoại.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "M",
+      "text": "Excuse me. Would you mind if I asked you some questions? We're doing a survey on transport.",
+      "vi": "Xin lỗi, tôi hỏi chị vài câu được không? Chúng tôi đang khảo sát về giao thông."
+     },
+     {
+      "speaker": "F",
+      "text": "Yes, that's OK.",
+      "vi": "Vâng, được."
+     },
+     {
+      "speaker": "M",
+      "text": "First of all, can I take your name?",
+      "vi": "Trước hết, cho tôi biết tên chị?"
+     },
+     {
+      "speaker": "F",
+      "text": "Yes. It's Sadie Jones.",
+      "vi": "Vâng. Tôi là Sadie Jones."
+     },
+     {
+      "speaker": "M",
+      "text": "Thanks very much. And could I have your date of birth — just the year will do, actually. Is that all right?",
+      "vi": "Cảm ơn chị. Cho tôi năm sinh thôi cũng được. Có được không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Yes, that's fine. It's 1991.",
+      "vi": "Được ạ. Năm 1991."
+     },
+     {
+      "speaker": "M",
+      "text": "So next your postcode, please.",
+      "vi": "Tiếp theo là mã bưu chính của chị."
+     },
+     {
+      "speaker": "F",
+      "text": "It's DW30 7YZ.",
+      "vi": "DW30 7YZ."
+     },
+     {
+      "speaker": "M",
+      "text": "Great. Thanks. Is that in Wells?",
+      "vi": "Tốt, cảm ơn. Có phải ở Wells không?"
+     },
+     {
+      "speaker": "F",
+      "text": "No, it's actually in Harborne — Wells isn't far from there, though.",
+      "vi": "Không, thật ra ở Harborne, nhưng Wells cũng không xa đó."
+     },
+     {
+      "speaker": "M",
+      "text": "I really like that area. My grandmother lived there when I was a kid.",
+      "vi": "Tôi rất thích khu đó. Bà tôi từng sống ở đó khi tôi còn nhỏ."
+     },
+     {
+      "speaker": "F",
+      "text": "Yes, it is nice.",
+      "vi": "Vâng, khu đó đẹp."
+     },
+     {
+      "speaker": "M",
+      "text": "Right, so now I want to ask you some questions about how you travelled here today. Did you use public transport?",
+      "vi": "Giờ tôi hỏi về chuyện hôm nay chị đến đây bằng gì. Chị có đi phương tiện công cộng không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Yes. I came by bus.",
+      "vi": "Có. Tôi đi xe buýt."
+     },
+     {
+      "speaker": "M",
+      "text": "OK. And that was today. It's the 24th of April, isn't it?",
+      "vi": "Vâng. Và là hôm nay. Hôm nay là ngày 24 tháng Tư, đúng không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Isn't it the 25th? No, actually, you're right.",
+      "vi": "Không phải ngày 25 sao? À không, anh nói đúng."
+     },
+     {
+      "speaker": "M",
+      "text": "Ha ha. And what was the reason for your trip today? I can see you've got some shopping with you.",
+      "vi": "Ha ha. Lý do chuyến đi hôm nay của chị là gì? Tôi thấy chị có mang đồ mua sắm."
+     },
+     {
+      "speaker": "F",
+      "text": "Yes. I did some shopping but the main reason I came here was to go to the dentist.",
+      "vi": "Vâng. Tôi có mua sắm nhưng lý do chính tôi đến đây là đi khám nha sĩ."
+     },
+     {
+      "speaker": "M",
+      "text": "That's not much fun. Hope it was nothing serious.",
+      "vi": "Không vui lắm. Hy vọng không có gì nghiêm trọng."
+     },
+     {
+      "speaker": "F",
+      "text": "No, it was just a check-up. It's fine.",
+      "vi": "Không, chỉ là khám định kỳ. Ổn cả."
+     },
+     {
+      "speaker": "M",
+      "text": "Good. Do you normally travel by bus into the city centre?",
+      "vi": "Tốt. Chị thường đi xe buýt vào trung tâm thành phố à?"
+     },
+     {
+      "speaker": "F",
+      "text": "Yes. I stopped driving in ages ago because parking was so difficult to find and it costs so much.",
+      "vi": "Vâng. Tôi bỏ lái xe từ lâu vì khó tìm chỗ đỗ và đỗ xe tốn quá nhiều tiền."
+     },
+     {
+      "speaker": "M",
+      "text": "I see.",
+      "vi": "Tôi hiểu."
+     },
+     {
+      "speaker": "F",
+      "text": "The bus is much more convenient too. It only takes about 30 minutes.",
+      "vi": "Xe buýt cũng tiện hơn nhiều. Chỉ mất khoảng 30 phút."
+     },
+     {
+      "speaker": "M",
+      "text": "That's good. So where did you start your journey?",
+      "vi": "Tốt. Vậy chị bắt đầu chuyến đi ở đâu?"
+     },
+     {
+      "speaker": "F",
+      "text": "At the bus stop on Claxby Street.",
+      "vi": "Ở trạm xe buýt trên phố Claxby."
+     },
+     {
+      "speaker": "M",
+      "text": "Is that C-L-A-X-B-Y?",
+      "vi": "Có phải đánh vần C-L-A-X-B-Y không?"
+     },
+     {
+      "speaker": "F",
+      "text": "That's right.",
+      "vi": "Đúng rồi."
+     },
+     {
+      "speaker": "M",
+      "text": "And how satisfied with the service are you? Do you have any complaints?",
+      "vi": "Chị hài lòng với dịch vụ thế nào? Chị có phàn nàn gì không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Well, as I said, it's very convenient and quick when it's on time, but this morning it was late. Only about 10 minutes, but still.",
+      "vi": "Như tôi nói, xe rất tiện và nhanh khi đúng giờ, nhưng sáng nay nó đến trễ. Chỉ khoảng 10 phút, nhưng vẫn là trễ."
+     },
+     {
+      "speaker": "M",
+      "text": "Yes, I understand that's annoying. And what about the timetable? Do you have any comments about that?",
+      "vi": "Vâng, tôi hiểu như vậy là khó chịu. Còn về lịch chạy xe thì sao? Chị có góp ý gì không?"
+     },
+     {
+      "speaker": "F",
+      "text": "Mmm. I suppose I mainly use the bus during the day, but any time I've been in town in the evening — for dinner or at the cinema — I've noticed you have to wait a long time for a bus — there aren't that many.",
+      "vi": "Tôi chủ yếu đi xe buýt ban ngày, nhưng mỗi lần ở trong thành phố buổi tối, đi ăn tối hay xem phim, tôi thấy phải chờ xe rất lâu vì không có nhiều chuyến."
+     },
+     {
+      "speaker": "M",
+      "text": "OK, thanks. So now I'd like to ask you about your car use.",
+      "vi": "Cảm ơn chị. Giờ tôi hỏi về việc chị dùng ô tô."
+     },
+     {
+      "speaker": "F",
+      "text": "Well, I have got a car but I don't use it that often. Mainly just to go to the supermarket. But that's about it really. My husband uses it at the weekends to go to the golf club.",
+      "vi": "Tôi có xe nhưng không dùng thường xuyên, chủ yếu đi siêu thị. Chồng tôi dùng vào cuối tuần để đi câu lạc bộ golf."
+     },
+     {
+      "speaker": "M",
+      "text": "And what about a bicycle?",
+      "vi": "Còn xe đạp thì sao?"
+     },
+     {
+      "speaker": "F",
+      "text": "I don't actually have one at the moment.",
+      "vi": "Hiện giờ tôi không có xe đạp."
+     },
+     {
+      "speaker": "M",
+      "text": "What about the city bikes you can rent? Do you ever use those?",
+      "vi": "Còn xe đạp thành phố có thể thuê thì sao? Chị có dùng không?"
+     },
+     {
+      "speaker": "F",
+      "text": "No — I'm not keen on cycling there because of all the pollution. But I would like to get a bike — it would be good to use it to get to work.",
+      "vi": "Không, tôi không thích đạp xe ở đó vì ô nhiễm. Nhưng tôi muốn mua một chiếc để đi làm."
+     },
+     {
+      "speaker": "M",
+      "text": "So why haven't you got one now?",
+      "vi": "Vậy sao hiện giờ chị chưa có?"
+     },
+     {
+      "speaker": "F",
+      "text": "Well, I live in a flat — on the second floor and it doesn't have any storage — so we'd have to leave it in the hall outside the flat.",
+      "vi": "Tôi sống trong căn hộ ở tầng hai và không có chỗ chứa đồ, nên phải để xe ngoài hành lang."
+     },
+     {
+      "speaker": "M",
+      "text": "I see.",
+      "vi": "Tôi hiểu."
+     }
+    ]
+   },
+   "questions": [
+    {
+     "id": "G1D47L1Q1",
+     "prompt_en": "Câu 1 · Code for her home address: ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "DW13 7YZ"
+      },
+      {
+       "id": "2",
+       "text": "DV30 7YZ"
+      },
+      {
+       "id": "3",
+       "text": "DW30 7YS"
+      },
+      {
+       "id": "4",
+       "text": "DW30 7YZ"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "`So next your postcode, please. – It's DW30 7YZ.` Ghi chú không nói `postcode` mà nói mã của địa chỉ nhà. Bẫy: chữ đọc gần giống nhau (Z và S, V và W) và hai chữ số đổi chỗ (30 và 13).",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q2",
+     "prompt_en": "Câu 2 · Bus journey made on: ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "24th April"
+      },
+      {
+       "id": "2",
+       "text": "25th April"
+      },
+      {
+       "id": "3",
+       "text": "24th May"
+      },
+      {
+       "id": "4",
+       "text": "14th April"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Người phỏng vấn nói `It's the 24th of April, isn't it?`; cô ngờ là ngày 25 rồi sửa lại: `No, actually, you're right.` Nghe đến hết lượt thoại mới chốt: đáp án là ngày người kia nói, không phải ngày cô đoán.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q3",
+     "prompt_en": "Câu 3 · Main purpose of visit: an appointment at the ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "dentist"
+      },
+      {
+       "id": "2",
+       "text": "supermarket"
+      },
+      {
+       "id": "3",
+       "text": "golf club"
+      },
+      {
+       "id": "4",
+       "text": "cinema"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`I did some shopping but the main reason I came here was to go to the dentist.` `main purpose` là cách nói khác của `main reason`; `appointment` khớp với `just a check-up`. Mua sắm chỉ là việc phụ. Ghi chú đã in sẵn `the`, nên chỉ điền dentist.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q4",
+     "prompt_en": "Câu 4 · Gave up driving: hard to find ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "storage"
+      },
+      {
+       "id": "2",
+       "text": "parking"
+      },
+      {
+       "id": "3",
+       "text": "time"
+      },
+      {
+       "id": "4",
+       "text": "a bus"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "`I stopped driving in ages ago because parking was so difficult to find and it costs so much.` `gave up` = `stopped`; `hard to find` = `so difficult to find`. Bẫy: storage là thứ căn hộ của cô không có, ở cuối bài.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q5",
+     "prompt_en": "Câu 5 · Waited at a stop on ( ) Street",
+     "options": [
+      {
+       "id": "1",
+       "text": "Wells"
+      },
+      {
+       "id": "2",
+       "text": "Claxton"
+      },
+      {
+       "id": "3",
+       "text": "Harborne"
+      },
+      {
+       "id": "4",
+       "text": "Claxby"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "`At the bus stop on Claxby Street.` rồi người phỏng vấn đánh vần `C-L-A-X-B-Y`. Harborne và Wells là hai nơi nói tới ở phần mã địa chỉ.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q6",
+     "prompt_en": "Câu 6 · Problem with this morning's bus: it was ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "late"
+      },
+      {
+       "id": "2",
+       "text": "quick"
+      },
+      {
+       "id": "3",
+       "text": "full"
+      },
+      {
+       "id": "4",
+       "text": "early"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`it's very convenient and quick when it's on time, but this morning it was late.` Chữ `but` báo hiệu lời phàn nàn; quick là lời khen đứng trước `but`.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q7",
+     "prompt_en": "Câu 7 · Long waits for a bus in the ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "morning"
+      },
+      {
+       "id": "2",
+       "text": "day"
+      },
+      {
+       "id": "3",
+       "text": "weekend"
+      },
+      {
+       "id": "4",
+       "text": "evening"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "`any time I've been in town in the evening … you have to wait a long time for a bus`. Ban ngày cô không phàn nàn; cuối tuần là lúc chồng cô dùng ô tô. Ghi chú đã in sẵn `the`, nên chỉ điền evening.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q8",
+     "prompt_en": "Câu 8 · Car mostly used for trips to the ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "supermarket"
+      },
+      {
+       "id": "2",
+       "text": "golf club"
+      },
+      {
+       "id": "3",
+       "text": "city centre"
+      },
+      {
+       "id": "4",
+       "text": "dentist"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`Mainly just to go to the supermarket.` `mostly` = `mainly`. Golf club là chỗ chồng cô lái xe tới vào cuối tuần, không phải cô.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q9",
+     "prompt_en": "Câu 9 · Avoids the city bikes because of the ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "traffic"
+      },
+      {
+       "id": "2",
+       "text": "parking"
+      },
+      {
+       "id": "3",
+       "text": "cost"
+      },
+      {
+       "id": "4",
+       "text": "pollution"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "`I'm not keen on cycling there because of all the pollution.` `avoids` là cách nói khác của `not keen on`. Bẫy: parking là lý do cô bỏ lái ô tô, không phải lý do cô không đạp xe.",
+     "tags": []
+    },
+    {
+     "id": "G1D47L1Q10",
+     "prompt_en": "Câu 10 · No bike yet: the flat has no ( )",
+     "options": [
+      {
+       "id": "1",
+       "text": "storage"
+      },
+      {
+       "id": "2",
+       "text": "hall"
+      },
+      {
+       "id": "3",
+       "text": "parking"
+      },
+      {
+       "id": "4",
+       "text": "lift"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "`I live in a flat … and it doesn't have any storage`. `has no` = `doesn't have any`. Bẫy: hall là nơi cô sẽ phải để xe, không phải thứ căn hộ thiếu.",
+     "tags": []
+    }
+   ]
+  },
+  {
    "id": "G1D11L1",
    "skill": "listening",
    "type": "listen_interview",
