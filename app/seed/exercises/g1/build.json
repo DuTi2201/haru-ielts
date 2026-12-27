@@ -7839,7 +7839,7 @@
    "rung": 1,
    "title_vi": "Xếp câu · Tuần 5 · Ngày 1",
    "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
-   "meaning_vi": "Nếu làm nóng băng, băng tan.",
+   "meaning_vi": "Nếu làm nóng nước đá thì nó tan.",
    "tiles": [
     "you",
     "heat",
@@ -7948,7 +7948,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "If you heat ice, it ( ㉠ ) (melt).",
+   "text": "If you heat ice, it always ( ㉠ ) (melt).",
    "blanks": [
     {
      "id": "㉠",
@@ -7956,7 +7956,7 @@
      "accepted": [
       "melts"
      ],
-     "common_errors_vi": "Loại 0, chủ ngữ it → melts."
+     "common_errors_vi": "Loại 0 cho điều luôn đúng (always), chủ ngữ it → melts."
     }
    ],
    "tips_vi": []
@@ -7970,7 +7970,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "If it ( ㉠ ) (rain) tomorrow, we'll stay at home.",
+   "text": "If it ( ㉠ ) (rain, hiện tại đơn) tomorrow, we'll stay at home.",
    "blanks": [
     {
      "id": "㉠",
@@ -7992,7 +7992,7 @@
    "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
    "points": 3,
    "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
-   "text": "I'll text you if the article ( ㉠ ) (come) out today.",
+   "text": "I'll text you if the article ( ㉠ ) (come, hiện tại đơn) out today.",
    "blanks": [
     {
      "id": "㉠",
@@ -8000,7 +8000,7 @@
      "accepted": [
       "comes"
      ],
-     "common_errors_vi": "if đứng sau vẫn dùng hiện tại đơn; chủ ngữ số ít → comes."
+     "common_errors_vi": "if đứng sau vẫn dùng hiện tại đơn, không dùng will; chủ ngữ số ít → comes."
     }
    ],
    "tips_vi": []

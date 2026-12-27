@@ -673,16 +673,17 @@ SECTIONS += [
 # Reasons follow session 8, stage 3 (the first conditional with present continuous, present perfect or should in the
 # if-clause, and should, might, imperatives or Let's in the main clause). Items 4 and 7 take the present perfect
 # (all day, lately), not "are" or "is working" as read in class (docs/WEEK5_PLAN.md, correction 5). Wrong options are
-# forms no one would defend in the sentence: will after if, would with a present if-clause, a bare past.
+# forms no one would defend in the sentence: will after if, would with a present if-clause; no bare past where a
+# real-past if or a second conditional could be argued (senior review, items 3 and 4).
 B9 = "Destination B2, Unit 9"
 SECTIONS += [
     (51, "B9C", B9 + " · bài C (trang 56)", "Chọn dạng đúng của động từ", "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.", "choice", [
         "If she «…» at five o'clock, she'll be there by half past seven. | leaves | will leave | left | Loại 1: mệnh đề if dùng hiện tại đơn, kể cả khi nói về tương lai. Rời đi lúc năm giờ thì bảy rưỡi tới nơi: leave hợp nghĩa.",
         "We «…» you if we have any problems. | 'll call | would call | called | Mệnh đề if ở hiện tại (have) → vế chính của loại 1: will + động từ nguyên thể. would đi với loại 2, không đi với if + hiện tại.",
-        "It might not be a good idea to go out tonight if you «…» an important test in the morning. | 're taking | will take | took | Một việc đã lên lịch cho sáng mai → mệnh đề if dùng hiện tại tiếp diễn. Vế chính dùng might thay will, câu vẫn là loại 1.",
-        "If you «…» ill all day, you shouldn't come to the club tonight. | 've been | will be | were | all day: ốm từ sáng đến giờ → hiện tại hoàn thành trong mệnh đề if. Vế chính dùng shouldn't để khuyên, thay will.",
+        "It might not be a good idea to go out tonight if you «…» an important test in the morning. | 're taking | will take | would take | Một việc đã lên lịch cho sáng mai → mệnh đề if dùng hiện tại tiếp diễn. Vế chính dùng might thay will, câu vẫn là loại 1.",
+        "If you «…» ill all day, you shouldn't come to the club tonight. | 've been | will be | would be | all day: ốm từ sáng đến giờ → hiện tại hoàn thành trong mệnh đề if. Vế chính dùng shouldn't để khuyên, thay will.",
         "If you should «…» my wallet, call me on my mobile immediately! | find | to find | found | if + should + động từ nguyên thể: lịch sự, ít khả năng. Vế chính là câu mệnh lệnh, không có will.",
-        "Let's get a different DVD if you «…» that one already. | 've got | will get | would get | have got = đã có (cách nói Anh–Anh), dùng ở mệnh đề if thay hiện tại đơn. Vế chính Let's… là lời đề nghị, thay will.",
+        "Let's get a different DVD if you «…» that one already. | 've got | will get | would get | 've got = have (sở hữu, cách nói Anh–Anh); nghĩa vẫn là hiện tại. Vế chính Let's… là lời đề nghị, thay will.",
         "If Sean «…» so hard lately, he'll welcome the chance to have a few days off. | 's been working | will work | would work | lately: làm việc vất vả kéo dài đến bây giờ → hiện tại hoàn thành tiếp diễn trong mệnh đề if. Vế chính vẫn là will.",
         "If you're going into town, «…» a video for tonight while you're there! | get | will get | got | Mệnh đề if dùng hiện tại tiếp diễn (đang định đi); vế chính là câu mệnh lệnh: động từ nguyên thể get.",
         "If you see Carol tonight, «…» to say hello from me! | don't forget | won't forget | didn't forget | Vế chính là câu mệnh lệnh phủ định: don't + động từ nguyên thể. Câu mệnh lệnh không có chủ ngữ.",

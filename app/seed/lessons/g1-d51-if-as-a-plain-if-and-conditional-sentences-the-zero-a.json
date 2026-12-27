@@ -24,8 +24,8 @@
    "headword": "advertise",
    "pos": "V",
    "meaning_vi": "quảng cáo",
-   "example_en": "If you advertise on social media, more young people see your product.",
-   "example_vi": "Nếu quảng cáo trên mạng xã hội, nhiều người trẻ thấy sản phẩm của bạn hơn.",
+   "example_en": "If a shop advertises online, young people see its products.",
+   "example_vi": "Nếu một cửa hàng quảng cáo trên mạng, người trẻ sẽ thấy sản phẩm của họ.",
    "family": "Từ của ngày",
    "priority": "core",
    "source": "Haru English · G1, theo giáo án của khóa học và khung Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 9; phiên âm: Oxford Learner's Dictionaries (BrE)",
@@ -132,8 +132,8 @@
  "grammar": [
   {
    "pattern": "if chỉ là \"nếu\" và câu điều kiện",
-   "meaning_vi": "if có lúc chỉ là liên từ \"nếu\" hoặc \"liệu\", chia thì theo nghĩa; câu điều kiện có khuôn cố định và đặt một giả thuyết",
-   "usage_context_vi": "## Hai việc khác nhau\nside: Chỉ là \"nếu\" | If you missed the news last night, here is a short summary. | chuyện có thật, chia thì theo nghĩa |\nside: Câu điều kiện | If it rains tomorrow, we'll stay at home. | đặt giả thuyết, theo khuôn |\n!Thấy if mà thì không khớp khuôn nào: kiểm xem đó có phải chỉ là \"nếu\" không, đừng vội cho là sai.\n## if còn có nghĩa là \"liệu\"\nside: if = whether | I don't know if Nam will come tomorrow. | liệu Nam có đến không: dùng will được |\nside: Câu điều kiện | If Nam comes tomorrow, I'll tell him. | không dùng will sau if |",
+   "meaning_vi": "Có lúc if chỉ đơn giản là \"nếu\" hoặc \"liệu\", động từ chia như câu thường; câu điều kiện theo khuôn, với cách chia thì riêng",
+   "usage_context_vi": "## Hai việc khác nhau\nside: Chỉ là \"nếu\" | If you missed the news last night, here is a short summary. | nói về quá khứ hoặc hiện tại thật, chia thì như câu thường |\nside: Câu điều kiện | If it rains tomorrow, we'll stay at home. | theo khuôn: chia thì riêng (hiện tại đơn cho ngày mai) |\n!Thấy if mà cách chia động từ không khớp khuôn nào: kiểm xem đó có phải chỉ là \"nếu\" không, đừng vội cho là sai.\n## if còn có nghĩa là \"liệu\"\nside: if = whether | I don't know if the article is true. | liệu bài báo có đúng không: câu hỏi gián tiếp |",
    "contrasts": [],
    "example_en": "If you missed the news last night, here is a short summary.\nIf she was tired, she didn't show it.\nI don't know if the article is true.\nIf it rains tomorrow, we'll stay at home.",
    "example_vi": "Nếu tối qua bạn lỡ bản tin, đây là bản tóm tắt ngắn.\nNếu cô ấy có mệt thì cô ấy cũng không để lộ ra.\nTôi không biết liệu bài báo có đúng không.\nNếu mai trời mưa, chúng ta sẽ ở nhà.",
@@ -146,11 +146,11 @@
      "If she is tired, she won't show it.",
      "If she will be tired, she didn't show it."
     ],
-    "why": "Chuyện có thật trong quá khứ: if chỉ là \"nếu\", chia thì theo nghĩa, quá khứ đơn cả hai vế."
+    "why": "Nói về quá khứ thật: if chỉ là \"nếu\", động từ chia như câu thường, quá khứ đơn cả hai vế."
    },
    "step_vi": "Ranh giới",
-   "note_vi": "Lỗi người Việt hay mắc: Nhầm hai nghĩa của if: ~~If Nam will come tomorrow, I'll tell him~~ → If Nam comes tomorrow, I'll tell him. Nhưng I don't know if Nam will come tomorrow là đúng, vì if ở đây nghĩa là \"liệu\".",
-   "exam_tip_vi": "Reading: gặp if mà thì lạ, đọc cả câu: người viết đang kể chuyện có thật, đang hỏi \"liệu\", hay đang đặt giả thuyết."
+   "note_vi": "Lỗi người Việt hay mắc: Sửa nhầm câu đúng: ~~If you missed the news last night, here will be a short summary~~. Câu gốc If you missed the news last night, here is a short summary đã đúng: tối qua là quá khứ thật, bản tóm tắt ở ngay đây.",
+   "exam_tip_vi": "was trong If she was tired, she didn't show it là quá khứ thật, không đổi thành were. Reading: gặp if mà cách chia lạ, đọc cả câu: người viết đang nói về quá khứ, hiện tại thật, đang hỏi \"liệu\", hay đang theo một khuôn câu điều kiện."
   },
   {
    "pattern": "Loại 0 · điều luôn đúng",
@@ -158,7 +158,7 @@
    "usage_context_vi": "pat: Loại 0 | If + hiện tại đơn, hiện tại đơn | If you heat ice, it melts.\n## Hai kiểu điều luôn đúng\nside: Sự thật | If you heat ice, it melts. | ai cũng đồng ý |\nside: Thói quen | If I read the news at night, I can't sleep. | luôn đúng với tôi |\n!Loại 0: thay if bằng when mà nghĩa không đổi.\n## Thay if bằng when\nstep: if | If you press this button, the TV turns on.\nstep: when | When you press this button, the TV turns on.",
    "contrasts": [],
    "example_en": "If you heat ice, it melts.\nIf you press this button, the TV turns on.\nIf I read the news at night, I can't sleep.\nWater boils if you heat it to 100 degrees Celsius.",
-   "example_vi": "Nếu làm nóng băng, băng tan.\nNếu bấm nút này, ti vi bật lên.\nHễ đọc tin buổi tối là tôi mất ngủ.\nNước sôi nếu đun tới 100 độ C.",
+   "example_vi": "Nếu làm nóng nước đá thì nó tan.\nNếu bấm nút này, ti vi bật lên.\nHễ đọc tin buổi tối là tôi mất ngủ.\nNước sôi nếu đun tới 100 độ C.",
    "importance": "must",
    "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 9, pp. 54-56; cách giảng của khóa học",
    "check": {
@@ -178,7 +178,7 @@
   {
    "pattern": "Loại 1 · việc có thể xảy ra",
    "meaning_vi": "If + hiện tại đơn, will + động từ nguyên thể: một việc có thể xảy ra trong tương lai; mệnh đề if không dùng will",
-   "usage_context_vi": "pat: Loại 1 | If + hiện tại đơn, will + V | If it rains tomorrow, we'll stay at home.\n## Mệnh đề if không dùng will\nstep: ~~If it will rain tomorrow~~ | sai\nstep: If it rains tomorrow | đúng: hiện tại đơn, dù nói về ngày mai\n## Đổi chỗ hai vế\nside: if đứng đầu | If you post that photo, everyone will see it. | có dấu phẩy |\nside: if đứng sau | Everyone will see it if you post that photo. | không dấu phẩy |\n!Loại 1 nói về một việc có thể xảy ra trong tương lai: người nói thấy là có khả năng.",
+   "usage_context_vi": "pat: Loại 1 | If + hiện tại đơn, will + V | If it rains tomorrow, we'll stay at home.\n## Mệnh đề if không dùng will\nstep: ~~If it will rain tomorrow~~ | sai\nstep: If it rains tomorrow | đúng: hiện tại đơn, dù nói về ngày mai\n## Đổi chỗ hai vế\nside: if đứng đầu | If you post that photo, everyone will see it. | có dấu phẩy |\nside: if đứng sau | Everyone will see it if you post that photo. | thường không có dấu phẩy |\n## if nghĩa là \"liệu\" thì khác\nside: Câu điều kiện | If Nam comes tomorrow, I'll tell him. | không dùng will sau if |\nside: if = whether | I don't know if Nam will come tomorrow. | liệu Nam có đến không: nói về tương lai thì dùng will |\n!Loại 1 nói về một việc có thể xảy ra trong tương lai: người nói coi đó là việc có thể xảy ra thật.",
    "contrasts": [],
    "example_en": "If it rains tomorrow, we'll stay at home.\nIf you post that photo, everyone will see it.\nI'll call you if I hear any news.\nIf I study every day, I will get a higher score.",
    "example_vi": "Nếu mai trời mưa, chúng ta sẽ ở nhà.\nNếu bạn đăng ảnh đó lên, mọi người sẽ thấy.\nMình sẽ gọi cho bạn nếu nghe được tin gì.\nNếu học mỗi ngày, tôi sẽ đạt điểm cao hơn.",
@@ -195,16 +195,16 @@
     "why": "Loại 1: mệnh đề if dùng hiện tại đơn, kể cả khi nói về ngày mai."
    },
    "step_vi": "Cấu tạo",
-   "note_vi": "Lỗi người Việt hay mắc: Dùng will sau if: ~~If it will rain tomorrow, we'll stay at home~~ → If it rains tomorrow… ~~I'll call you if I will hear any news~~ → if I hear any news.",
+   "note_vi": "Lỗi người Việt hay mắc: Dùng will sau if: ~~If it will rain tomorrow, we'll stay at home~~ → If it rains tomorrow… ~~I'll call you if I will hear any news~~ → if I hear any news. Nhưng I don't know if Nam will come tomorrow là đúng, vì if ở đây nghĩa là \"liệu\".",
    "exam_tip_vi": "Speaking Part 3 nói về hệ quả: If more people get their news from social media, false stories will spread faster."
   },
   {
    "pattern": "Loại 1 · các biến thể",
    "meaning_vi": "Mệnh đề if có thể dùng hiện tại tiếp diễn, hiện tại hoàn thành hoặc should; mệnh đề chính có thể dùng should, can, may, might hoặc câu mệnh lệnh thay cho will",
-   "usage_context_vi": "## Mệnh đề if\nstep: Đang định làm | If you're going to the shops, get me a newspaper.\nstep: Đã xong | If you've finished the article, you can go home.\nstep: Ít khả năng, lịch sự | If you should need anything, just ask.\n## Mệnh đề chính: thay will\nchips: should; can; may; might; have to; câu mệnh lệnh\nside: Lời khuyên | If you're tired, you should take a break. | should thay will |\nside: Mệnh lệnh | Call me if you need help. | không có will |\n!Câu có should, might hay câu mệnh lệnh vẫn là loại 1 khi mệnh đề if ở hiện tại.",
+   "usage_context_vi": "## Mệnh đề if\nstep: Đang định làm | If you're going to the shops, get me a newspaper.\nstep: Đã xong | If you've finished the article, you can go home.\nstep: Ít khả năng, lịch sự | If you should need anything, just ask.\n## Mệnh đề chính: thay will\nchips: should; can; may; might; have to; câu mệnh lệnh\nside: Lời khuyên | If you're tired, you should take a break. | should thay will |\nside: Mệnh lệnh | Call me if you need help. | không có will |\n!Mệnh đề if còn ở hiện tại thì câu không phải loại 2: should, can, might hay câu mệnh lệnh chỉ đứng thay cho will.\n## Mệnh đề if cũng nói được về bây giờ\nchips: If you're tired, you should rest.; If the news is true, prices might go up.",
    "contrasts": [],
    "example_en": "If you're going to the shops, get me a newspaper.\nIf you've finished the article, you can go home.\nIf you should need anything, just ask.\nIf the news is true, prices might go up.",
-   "example_vi": "Nếu bạn ra cửa hàng thì mua giúp mình tờ báo.\nNếu đọc xong bài báo rồi thì bạn có thể về.\nNếu có cần gì thì cứ hỏi.\nNếu tin đó đúng, giá có thể tăng.",
+   "example_vi": "Nếu bạn đang định ra cửa hàng thì mua giúp mình tờ báo.\nNếu đọc xong bài báo rồi thì bạn có thể về.\nNếu có cần gì thì cứ hỏi.\nNếu tin đó đúng, giá có thể tăng.",
    "importance": "normal",
    "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 9, pp. 54-56; cách giảng của khóa học",
    "check": {
@@ -218,7 +218,7 @@
     "why": "Việc đã xong → mệnh đề if dùng hiện tại hoàn thành; vế chính dùng can thay will."
    },
    "step_vi": "Khi nào dùng",
-   "note_vi": "Lỗi người Việt hay mắc: Thấy might hay should là tưởng loại 2: If the news is true, prices might go up vẫn là loại 1. ~~If you should to need anything~~ → If you should need anything: should + động từ nguyên thể.",
+   "note_vi": "Lỗi người Việt hay mắc: Thấy might là tưởng loại 2: If the news is true, prices might go up có mệnh đề if ở hiện tại, nên không phải loại 2; might chỉ đứng thay cho will. ~~If you should to need anything~~ → If you should need anything: should + động từ nguyên thể.",
    "exam_tip_vi": "Listening: câu mệnh lệnh đi với if thường mang thông tin cần ghi: If you're coming by car, park behind the building."
   }
  ],
@@ -235,19 +235,19 @@
   },
   {
    "title": "Dùng ở đâu trong IELTS",
-   "body": "Writing Task 2 nói về hệ quả: If more people read news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà thì không khớp khuôn nào thì kiểm xem đó có phải chỉ là \"nếu\" hay \"liệu\" không, đừng vội cho là sai.",
+   "body": "Writing Task 2 nói về hệ quả: If more people read the news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà cách chia động từ không khớp khuôn nào thì kiểm xem đó có phải chỉ là \"nếu\" hay \"liệu\" không, đừng vội cho là sai.",
    "kind": "language"
   }
  ],
  "bank": "g1",
  "coach": {
   "focus_vi": [
-   "if chỉ là \"nếu\" và câu điều kiện: if có lúc chỉ là liên từ \"nếu\" hoặc \"liệu\", chia thì theo nghĩa; câu điều kiện có khuôn cố định và đặt một giả thuyết",
+   "if chỉ là \"nếu\" và câu điều kiện: Có lúc if chỉ đơn giản là \"nếu\" hoặc \"liệu\", động từ chia như câu thường; câu điều kiện theo khuôn, với cách chia thì riêng",
    "điều luôn đúng: If + hiện tại đơn, hiện tại đơn: sự thật hiển nhiên, khoa học, và thói quen luôn đúng với một người",
    "việc có thể xảy ra: If + hiện tại đơn, will + động từ nguyên thể: một việc có thể xảy ra trong tương lai; mệnh đề if không dùng will"
   ],
   "watch_out_vi": [
-   "Nhầm hai nghĩa của if: ~~If Nam will come tomorrow, I'll tell him~~ → If Nam comes tomorrow, I'll tell him. Nhưng I don't know if Nam will come tomorrow là đúng, vì if ở đây nghĩa là \"liệu\".",
+   "Sửa nhầm câu đúng: ~~If you missed the news last night, here will be a short summary~~. Câu gốc If you missed the news last night, here is a short summary đã đúng: tối qua là quá khứ thật, bản tóm tắt ở ngay đây.",
    "Quên ét ở ngôi thứ ba số ít: ~~If you heat ice, it melt~~ → it melts. ~~If the TV get too hot, it stop~~ → If the TV gets too hot, it stops."
   ]
  },
@@ -294,7 +294,7 @@
   {
    "title_vi": "Buổi 1 · if chỉ là nếu, câu điều kiện loại 0",
    "can_do_vi": "Sau buổi này bạn nhận ra khi nào if chỉ là nếu hoặc liệu, và dùng loại 0 cho điều luôn đúng: sự thật và thói quen.",
-   "use_vi": "Writing Task 2 nói về hệ quả: If more people read news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà thì không khớp khuôn nào thì ",
+   "use_vi": "Writing Task 2 nói về hệ quả: If more people read the news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà cách chia động từ không k",
    "vocab": [
     "publish",
     "advertise",
@@ -308,7 +308,6 @@
    ],
    "check": [
     "G1D51I1",
-    "G1D51I2",
     "G1D51I3",
     "G1D51I4",
     "G1D51Q1",
@@ -347,13 +346,13 @@
         "key": "i1",
         "head": "Chỉ là nếu",
         "en": "If you missed the news last night, here is a short summary.",
-        "vi": "Chuyện có thật: chia thì theo nghĩa."
+        "vi": "Quá khứ, hiện tại thật: chia như câu thường."
        },
        {
         "key": "i2",
         "head": "Câu điều kiện",
         "en": "If it rains tomorrow, we'll stay at home.",
-        "vi": "Đặt giả thuyết, theo khuôn."
+        "vi": "Theo khuôn: hiện tại đơn cho ngày mai."
        },
        {
         "key": "i3",
@@ -362,11 +361,11 @@
         "vi": "Câu hỏi gián tiếp, không phải câu điều kiện."
        }
       ],
-      "rule": "Thấy if mà thì không khớp khuôn nào: kiểm xem đó có phải chỉ là nếu hoặc liệu không, đừng vội cho là sai."
+      "rule": "Thấy if mà cách chia động từ không khớp khuôn nào: kiểm xem đó có phải chỉ là nếu hoặc liệu không, đừng vội cho là sai."
      },
      "lines": [
       {
-       "say": "Chữ if có lúc chỉ là một liên từ, nghĩa là nếu, giống hệt tiếng Việt. Khi đó thì của động từ đi theo nghĩa của câu, không theo một khuôn nào.",
+       "say": "Có lúc if chỉ đơn giản là nếu, giống tiếng Việt. Khi đó, động từ chia như câu thường, theo đúng thời gian thật, không theo một khuôn nào.",
        "show": "i1"
       },
       {
@@ -378,7 +377,7 @@
        "say": "Tối qua là quá khứ thật, nên vế đầu ở quá khứ. Bản tóm tắt ở ngay đây, nên vế sau ở hiện tại. Câu hoàn toàn đúng."
       },
       {
-       "say": "Câu điều kiện thì khác: nó đặt một giả thuyết và đi theo một khuôn cố định. Hôm nay học hai khuôn đầu tiên.",
+       "say": "Câu điều kiện thì khác: nó đi theo một khuôn cố định, với cách chia thì riêng. Ví dụ ở câu sau, chuyện ngày mai mà vẫn dùng hiện tại đơn. Hôm nay học hai khuôn đầu tiên.",
        "show": "i2"
       },
       {
@@ -396,7 +395,7 @@
        "gap": true
       },
       {
-       "say": "Vậy khi đọc hay nghe thấy if mà thì không khớp khuôn nào, đừng vội cho là sai. Hãy kiểm xem đó có phải chỉ là nếu, hay là liệu.",
+       "say": "Vậy khi đọc hay nghe thấy if mà cách chia động từ không khớp khuôn nào, đừng vội cho là sai. Hãy kiểm xem đó có phải chỉ là nếu, hay là liệu.",
        "show": "rule"
       }
      ]
@@ -418,7 +417,7 @@
        {
         "key": "z2",
         "icon": "tv",
-        "head": "Cách một cái máy chạy",
+        "head": "Cách một chiếc máy hoạt động",
         "en": "If you press this button, the TV turns on.",
         "vi": "Lần nào cũng vậy."
        },
@@ -434,19 +433,19 @@
      },
      "lines": [
       {
-       "say": "Khuôn thứ nhất là câu điều kiện loại 0. Cả hai vế đều ở hiện tại đơn. Loại này dùng cho điều luôn đúng. Đầu tiên là sự thật khoa học: làm nóng băng thì băng tan.",
+       "say": "Khuôn thứ nhất là câu điều kiện loại 0. Cả hai vế đều ở hiện tại đơn. Loại này dùng cho điều luôn đúng. Đầu tiên là sự thật khoa học: làm nóng nước đá thì nó tan.",
        "show": "z1"
       },
       {
        "en": "If you heat ice, it melts.",
-       "vi": "Nếu làm nóng băng, băng tan.",
+       "vi": "Nếu làm nóng nước đá thì nó tan.",
        "gap": true
       },
       {
        "say": "Chủ ngữ ở vế sau là ngôi thứ ba số ít, nên động từ thêm ét."
       },
       {
-       "say": "Thứ hai là cách một cái máy chạy. Lần nào bấm nút, ti vi cũng bật lên.",
+       "say": "Thứ hai là cách một chiếc máy hoạt động. Lần nào bấm nút, ti vi cũng bật lên.",
        "show": "z2"
       },
       {
@@ -521,7 +520,7 @@
      "headword": "publish",
      "lines": [
       {
-       "say": "Năm động từ của buổi này đều về báo chí. Từ thứ nhất: đăng bài, xuất bản. Câu ví dụ là một câu loại 1, sẽ học ở buổi sau."
+       "say": "Năm động từ của buổi này đều về truyền thông. Từ thứ nhất: đăng bài, xuất bản. Câu ví dụ là một câu loại 1, sẽ học ở buổi sau."
       }
      ]
     },
@@ -585,7 +584,7 @@
   {
    "title_vi": "Buổi 2 · câu điều kiện loại 1 và các biến thể",
    "can_do_vi": "Sau buổi này bạn dùng loại 1 cho việc có thể xảy ra, không đặt will sau if, và dùng được hiện tại tiếp diễn, hiện tại hoàn thành, should hay câu mệnh lệnh trong khuôn này.",
-   "use_vi": "Writing Task 2 nói về hệ quả: If more people read news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà thì không khớp khuôn nào thì ",
+   "use_vi": "Writing Task 2 nói về hệ quả: If more people read the news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà cách chia động từ không k",
    "vocab": [
     "journalist",
     "audience",
@@ -598,14 +597,14 @@
     "Loại 1 · các biến thể"
    ],
    "check": [
+    "G1D51I2",
     "G1D51I5",
     "G1D51I6",
     "G1D51Q3",
     "G1D51Q4",
     "G1D51Q5",
     "G1D51I7",
-    "G1D51I8",
-    "G1D51Q6"
+    "G1D51I8"
    ],
    "lecture": [
     {
@@ -613,11 +612,11 @@
      "hook": "Mai trời mưa: sau if có cần will không?",
      "lines": [
       {
-       "say": "Bạn hẹn bạn bè: nếu mai trời mưa, cả nhóm sẽ ở nhà. Nhiều người viết thêm will ngay sau if, vì mưa là chuyện ngày mai. Viết vậy có đúng không?",
+       "say": "Bạn hẹn bạn bè: nếu mai trời mưa, cả nhóm sẽ ở nhà. Nhiều người đặt will ngay sau chữ if, vì mưa là chuyện ngày mai. Viết vậy có đúng không?",
        "show": "hook"
       },
       {
-       "say": "Buổi này học câu điều kiện loại 1, rồi những cách thay thì trong khuôn này."
+       "say": "Buổi này học câu điều kiện loại 1, rồi các biến thể của khuôn này."
       }
      ]
     },
@@ -649,14 +648,14 @@
         "key": "f3",
         "head": "Đổi chỗ hai vế",
         "en": "We'll stay at home if it rains tomorrow.",
-        "vi": "if đứng sau: không có dấu phẩy."
+        "vi": "if đứng sau: thường không có dấu phẩy."
        }
       ],
       "rule": "Loại 1: If + hiện tại đơn, will + V. Một việc có thể xảy ra trong tương lai."
      },
      "lines": [
       {
-       "say": "Câu điều kiện loại 1 nói về một việc có thể xảy ra trong tương lai. Tương lai thì không ai biết trước, nên người nói thấy việc đó hoàn toàn có khả năng. Mệnh đề if dùng hiện tại đơn, kể cả khi nói về ngày mai.",
+       "say": "Câu điều kiện loại 1 nói về một việc có thể xảy ra trong tương lai. Tương lai thì không ai biết trước, nên người nói coi đó là việc có thể xảy ra thật. Mệnh đề if dùng hiện tại đơn, kể cả khi nói về ngày mai.",
        "show": "f1"
       },
       {
@@ -669,7 +668,7 @@
        "gap": true
       },
       {
-       "say": "Hai vế đổi chỗ được. Khi if đứng sau thì bỏ dấu phẩy.",
+       "say": "Hai vế đổi chỗ được. Khi if đứng sau thì thường bỏ dấu phẩy.",
        "show": "f3"
       },
       {
@@ -706,7 +705,7 @@
         "key": "t3",
         "wrong": "I don't know if Nam comes tomorrow.",
         "right": "I don't know if Nam will come tomorrow.",
-        "why": "if nghĩa là liệu: dùng will được."
+        "why": "if nghĩa là liệu: nói về tương lai thì dùng will."
        }
       ],
       "rule": "Câu điều kiện: không dùng will sau if. Khi if nghĩa là liệu: dùng will cho tương lai được."
@@ -726,7 +725,7 @@
        "gap": true
       },
       {
-       "say": "Nhưng nhớ buổi trước: khi if nghĩa là liệu, câu không còn là câu điều kiện, nên will cho tương lai là đúng.",
+       "say": "Nhưng nhớ buổi trước: khi if nghĩa là liệu, câu không còn là câu điều kiện, nên nói về tương lai thì dùng will.",
        "show": "t3"
       },
       {
@@ -776,7 +775,7 @@
         "vi": "should thay cho will."
        }
       ],
-      "rule": "Mệnh đề if ở hiện tại thì câu vẫn là loại 1, dù vế chính dùng should, can, might hay câu mệnh lệnh."
+      "rule": "Mệnh đề if còn ở hiện tại thì câu không phải loại 2: should, can, might hay câu mệnh lệnh chỉ đứng thay cho will."
      },
      "lines": [
       {
@@ -798,7 +797,7 @@
        "gap": true
       },
       {
-       "say": "Thứ ba: thêm should vào mệnh đề if để nói lịch sự, theo kiểu nếu có tình cờ. Sau should là động từ nguyên thể.",
+       "say": "Thứ ba: thêm should vào mệnh đề if để nói lịch sự, giống nếu chẳng may hay nếu lỡ trong tiếng Việt. Sau should là động từ nguyên thể.",
        "show": "v3"
       },
       {
@@ -816,7 +815,7 @@
        "gap": true
       },
       {
-       "say": "Thấy might hay should, đừng vội nghĩ là loại khác. Mệnh đề if còn ở hiện tại thì câu vẫn là loại 1.",
+       "say": "Thấy might hay should, đừng vội nghĩ là loại 2. Mệnh đề if còn ở hiện tại thì các từ đó chỉ đứng thay cho will.",
        "show": "rule"
       }
      ]
@@ -844,7 +843,7 @@
      "headword": "article",
      "lines": [
       {
-       "say": "Từ thứ ba: một bài báo. Âm đầu là nguyên âm, nên đi với mạo từ en, như đã học ở tuần trước."
+       "say": "Từ thứ ba: một bài báo. Âm đầu là nguyên âm, nên nói một bài báo là an article, như đã học ở tuần trước."
       }
      ]
     },
@@ -894,8 +893,8 @@
         "key": "q3",
         "role": "Việc sẽ làm",
         "tense": "loại 1",
-        "en": "If a story seems false, I'll check the source first.",
-        "vi": "Nếu một tin có vẻ sai, tôi sẽ kiểm tra nguồn trước."
+        "en": "If I see a strange story today, I'll check the source first.",
+        "vi": "Nếu hôm nay gặp một tin lạ, tôi sẽ kiểm tra nguồn trước."
        },
        {
         "key": "q4",
@@ -938,11 +937,11 @@
        "show": "q2"
       },
       {
-       "say": "Câu ba: việc bạn sẽ làm nếu gặp một tin có vẻ sai, nên dùng loại 1."
+       "say": "Câu ba: việc bạn sẽ làm nếu hôm nay gặp một tin lạ. Đây là một lần cụ thể sắp tới, nên dùng loại 1."
       },
       {
-       "en": "If a story seems false, I'll check the source first.",
-       "vi": "Nếu một tin có vẻ sai, tôi sẽ kiểm tra nguồn trước.",
+       "en": "If I see a strange story today, I'll check the source first.",
+       "vi": "Nếu hôm nay gặp một tin lạ, tôi sẽ kiểm tra nguồn trước.",
        "gap": true,
        "show": "q3"
       },
@@ -985,9 +984,10 @@
   {
    "title_vi": "Buổi 3 · vận dụng: xếp câu, gõ, nghe chép, viết",
    "can_do_vi": "Sau buổi này bạn tự xếp và gõ đúng câu loại 0 và loại 1, nghe chép được câu điều kiện rồi viết vài câu về cách bạn đọc tin.",
-   "use_vi": "Writing Task 2 nói về hệ quả: If more people read news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà thì không khớp khuôn nào thì ",
+   "use_vi": "Writing Task 2 nói về hệ quả: If more people read the news online, newspapers will lose readers (loại 1), hoặc nêu điều luôn đúng bằng loại 0. Reading và Listening: gặp if mà cách chia động từ không k",
    "vocab": [],
    "check": [
+    "G1D51Q6",
     "G1D51Q7",
     "G1D51B1",
     "G1D51B2",

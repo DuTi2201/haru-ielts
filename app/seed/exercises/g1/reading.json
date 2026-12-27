@@ -14400,7 +14400,7 @@
       }
      ],
      "answer": "3",
-     "explanation_vi": "Chuyện có thật trong quá khứ: if chỉ là \"nếu\", chia thì theo nghĩa, quá khứ đơn cả hai vế.",
+     "explanation_vi": "Nói về quá khứ thật: if chỉ là \"nếu\", động từ chia như câu thường, quá khứ đơn cả hai vế.",
      "tags": [],
      "prompt_vi": "Bạn kể một chuyện có thật: nếu hôm đó cô ấy có mệt thì cô ấy cũng không để lộ ra."
     }
@@ -14462,7 +14462,7 @@
      "answer": "1",
      "explanation_vi": "Điều luôn đúng → loại 0: hiện tại đơn ở cả hai vế.",
      "tags": [],
-     "prompt_vi": "Bạn giải thích một sự thật khoa học: làm nóng băng thì băng tan."
+     "prompt_vi": "Bạn giải thích một sự thật khoa học: làm nóng nước đá thì nó tan."
     }
    ]
   },
@@ -14792,7 +14792,7 @@
       }
      ],
      "answer": "4",
-     "explanation_vi": "Việc có thể xảy ra ngày mai → vế chính will + V. Chủ ngữ số ít nên publish trơ là sai.",
+     "explanation_vi": "Việc có thể xảy ra ngày mai → vế chính will + V. publish không thêm ét là sai; ở đây cần will + V.",
      "tags": []
     }
    ],
@@ -14951,7 +14951,7 @@
       },
       {
        "id": "2",
-       "text": "took"
+       "text": "would take"
       },
       {
        "id": "3",
@@ -14985,7 +14985,7 @@
       },
       {
        "id": "3",
-       "text": "were"
+       "text": "would be"
       }
      ],
      "answer": "2",
@@ -15049,7 +15049,7 @@
       }
      ],
      "answer": "1",
-     "explanation_vi": "have got = đã có (cách nói Anh–Anh), dùng ở mệnh đề if thay hiện tại đơn. Vế chính Let's… là lời đề nghị, thay will.",
+     "explanation_vi": "'ve got = have (sở hữu, cách nói Anh–Anh); nghĩa vẫn là hiện tại. Vế chính Let's… là lời đề nghị, thay will.",
      "tags": [],
      "prompt_vi": "Let's get a different DVD if you «…» that one already."
     }
