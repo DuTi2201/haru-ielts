@@ -164,7 +164,7 @@ SITTING_2 = [
         {"en": "I'll call you if I hear any news.", "vi": "Tôi sẽ gọi cho bạn nếu nghe được tin gì.", "gap": True},
         {"say": "Nhưng nhớ buổi trước: khi if nghĩa là liệu, câu không còn là câu điều kiện, nên nói về tương lai thì dùng will.", "show": "t3"},
         {"en": "I don't know if Nam will come tomorrow.", "vi": "Tôi không biết liệu ngày mai Nam có đến không.", "gap": True},
-        {"say": "Câu điều kiện thì không có will sau if. Khi if nghĩa là liệu thì có.", "show": "rule"},
+        {"say": "Câu điều kiện thì không có will đứng sau chữ if. Khi if nghĩa là liệu thì có.", "show": "rule"},
     ]},
     {"kind": "scene", "visual": "picture_cards", "eyebrow": "Mở rộng", "title": "Các biến thể của loại 1",
      "data": {"rows": VARIANTS, "rule": "Mệnh đề if còn ở hiện tại thì câu không phải loại 2: should, can, might hay câu mệnh lệnh chỉ đứng thay cho will."}, "lines": [
