@@ -879,6 +879,62 @@
    ]
   },
   {
+   "id": "G1D51D1",
+   "skill": "listening",
+   "type": "listen_dictation",
+   "title_vi": "Nghe chép · Tuần 5 · Ngày 1",
+   "instruction_vi": "Nghe rồi gõ lại từng câu. Nghe lại bao nhiêu lần cũng được. Sau khi kiểm tra, nghe lại và đọc theo.",
+   "stimulus": {
+    "kind": "audio",
+    "turns": [
+     {
+      "speaker": "F",
+      "text": "If you heat ice, it melts.",
+      "vi": "Nếu làm nóng băng, băng tan."
+     },
+     {
+      "speaker": "M",
+      "text": "If it rains tomorrow, we'll stay at home.",
+      "vi": "Nếu mai trời mưa, chúng ta sẽ ở nhà."
+     },
+     {
+      "speaker": "F",
+      "text": "Call me if you need help.",
+      "vi": "Gọi cho mình nếu bạn cần giúp."
+     }
+    ]
+   },
+   "focus": [
+    {
+     "ko": "publish",
+     "vi": "đăng, xuất bản"
+    },
+    {
+     "ko": "advertise",
+     "vi": "quảng cáo"
+    },
+    {
+     "ko": "subscribe",
+     "vi": "đăng ký (nhận báo, kênh)"
+    },
+    {
+     "ko": "edit",
+     "vi": "biên tập, chỉnh sửa"
+    },
+    {
+     "ko": "inform",
+     "vi": "thông báo, cho biết"
+    },
+    {
+     "ko": "journalist",
+     "vi": "nhà báo"
+    }
+   ],
+   "tips_vi": [
+    "Nghe âm cuối: -s của ngôi thứ ba, 's và n't, -ing. Sau khi kiểm tra, nghe lại và nhại theo đúng nhịp."
+   ]
+  },
+  {
    "id": "G1D27L1",
    "skill": "listening",
    "type": "listen_interview",

@@ -7833,6 +7833,224 @@
    "tips_vi": []
   },
   {
+   "id": "G1D51B1",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Nếu làm nóng băng, băng tan.",
+   "tiles": [
+    "you",
+    "heat",
+    "ice,",
+    "melts",
+    "If",
+    "it"
+   ],
+   "answers": [
+    "If you heat ice, it melts"
+   ]
+  },
+  {
+   "id": "G1D51B2",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Nếu mai trời mưa, chúng ta sẽ ở nhà.",
+   "tiles": [
+    "stay",
+    "If",
+    "at",
+    "home",
+    "tomorrow,",
+    "we'll",
+    "it",
+    "rains"
+   ],
+   "answers": [
+    "If it rains tomorrow, we'll stay at home"
+   ]
+  },
+  {
+   "id": "G1D51B3",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Mình sẽ gọi cho bạn nếu nghe được tin gì.",
+   "tiles": [
+    "hear",
+    "any",
+    "call",
+    "you",
+    "news",
+    "I'll",
+    "if",
+    "I"
+   ],
+   "answers": [
+    "I'll call you if I hear any news"
+   ]
+  },
+  {
+   "id": "G1D51B4",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Gọi cho mình nếu bạn cần giúp.",
+   "tiles": [
+    "help",
+    "need",
+    "you",
+    "me",
+    "Call",
+    "if"
+   ],
+   "answers": [
+    "Call me if you need help"
+   ]
+  },
+  {
+   "id": "G1D51B5",
+   "skill": "build",
+   "type": "build_order",
+   "rung": 1,
+   "title_vi": "Xếp câu · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chạm vào các mảnh theo đúng thứ tự để xếp thành một câu đúng.",
+   "meaning_vi": "Nếu bạn đăng ảnh đó lên, mọi người sẽ thấy.",
+   "tiles": [
+    "everyone",
+    "see",
+    "it",
+    "photo,",
+    "you",
+    "that",
+    "will",
+    "post",
+    "If"
+   ],
+   "answers": [
+    "If you post that photo, everyone will see it"
+   ]
+  },
+  {
+   "id": "G1D51F1",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "If you heat ice, it ( ㉠ ) (melt).",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "melts"
+     ],
+     "common_errors_vi": "Loại 0, chủ ngữ it → melts."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D51F2",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "If it ( ㉠ ) (rain) tomorrow, we'll stay at home.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "rains"
+     ],
+     "common_errors_vi": "Loại 1: mệnh đề if dùng hiện tại đơn, dù nói về ngày mai."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D51F3",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "I'll text you if the article ( ㉠ ) (come) out today.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "comes"
+     ],
+     "common_errors_vi": "if đứng sau vẫn dùng hiện tại đơn; chủ ngữ số ít → comes."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D51F4",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "If you're tired, you ( ㉠ ) (should / rest).",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "should rest"
+     ],
+     "common_errors_vi": "Lời khuyên: should + động từ nguyên thể, thay cho will."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
+   "id": "G1D51F5",
+   "skill": "build",
+   "type": "write_fill",
+   "rung": 2,
+   "number": "Bước 2",
+   "title_vi": "Gõ dạng đúng · Tuần 5 · Ngày 1",
+   "points": 3,
+   "instruction_vi": "Gõ từ hoặc cụm từ còn thiếu.",
+   "text": "If the story ( ㉠ ) (be) true, the paper will publish it.",
+   "blanks": [
+    {
+     "id": "㉠",
+     "points": 3,
+     "accepted": [
+      "is",
+      "'s"
+     ],
+     "common_errors_vi": "Loại 1, mệnh đề if hiện tại đơn: is."
+    }
+   ],
+   "tips_vi": []
+  },
+  {
    "id": "G1D5KA18-1",
    "skill": "build",
    "type": "write_fill",

@@ -14377,6 +14377,805 @@
    ]
   },
   {
+   "id": "G1D51I1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I1",
+     "options": [
+      {
+       "id": "1",
+       "text": "If she is tired, she won't show it."
+      },
+      {
+       "id": "2",
+       "text": "If she will be tired, she didn't show it."
+      },
+      {
+       "id": "3",
+       "text": "If she was tired, she didn't show it."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Chuyện có thật trong quá khứ: if chỉ là \"nếu\", chia thì theo nghĩa, quá khứ đơn cả hai vế.",
+     "tags": [],
+     "prompt_vi": "Bạn kể một chuyện có thật: nếu hôm đó cô ấy có mệt thì cô ấy cũng không để lộ ra."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I2",
+     "options": [
+      {
+       "id": "1",
+       "text": "If Nam will come tomorrow, I don't know."
+      },
+      {
+       "id": "2",
+       "text": "I don't know if Nam came tomorrow."
+      },
+      {
+       "id": "3",
+       "text": "I don't know if Nam will come tomorrow."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "if ở đây nghĩa là \"liệu\", không phải câu điều kiện, nên dùng will cho tương lai được.",
+     "tags": [],
+     "prompt_vi": "Bạn chưa biết liệu Nam có đến ngày mai không."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I3",
+     "options": [
+      {
+       "id": "1",
+       "text": "If you heat ice, it melts."
+      },
+      {
+       "id": "2",
+       "text": "If you heat ice, it melted."
+      },
+      {
+       "id": "3",
+       "text": "If you heated ice, it melts."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Điều luôn đúng → loại 0: hiện tại đơn ở cả hai vế.",
+     "tags": [],
+     "prompt_vi": "Bạn giải thích một sự thật khoa học: làm nóng băng thì băng tan."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I4",
+     "options": [
+      {
+       "id": "1",
+       "text": "If I read the news at night, I can't sleep."
+      },
+      {
+       "id": "2",
+       "text": "If I reading the news at night, I can't sleep."
+      },
+      {
+       "id": "3",
+       "text": "If I will read the news at night, I can't sleep."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Điều luôn đúng với bạn → loại 0, hiện tại đơn. Mệnh đề if không dùng will.",
+     "tags": [],
+     "prompt_vi": "Bạn kể một thói quen: hễ đọc tin buổi tối là bạn mất ngủ."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I5",
+     "options": [
+      {
+       "id": "1",
+       "text": "If it rains tomorrow, we'll stay at home and watch a film."
+      },
+      {
+       "id": "2",
+       "text": "If it rained tomorrow, we stay at home and watch a film."
+      },
+      {
+       "id": "3",
+       "text": "If it will rain tomorrow, we'll stay at home and watch a film."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Việc có thể xảy ra ngày mai → loại 1: if + hiện tại đơn, will + V.",
+     "tags": [],
+     "prompt_vi": "Bạn hẹn cả nhóm: nếu mai trời mưa, mọi người sẽ ở nhà xem phim."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I6",
+     "options": [
+      {
+       "id": "1",
+       "text": "If you post that photo, everyone will see it."
+      },
+      {
+       "id": "2",
+       "text": "If you posting that photo, everyone will see it."
+      },
+      {
+       "id": "3",
+       "text": "If you will post that photo, everyone sees it."
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Loại 1: mệnh đề if hiện tại đơn (post), vế chính will + V (will see).",
+     "tags": [],
+     "prompt_vi": "Bạn nhắc em gái: nếu em đăng ảnh đó lên, mọi người sẽ thấy."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I7",
+     "options": [
+      {
+       "id": "1",
+       "text": "If you going to the shops, get me a newspaper."
+      },
+      {
+       "id": "2",
+       "text": "If you will go to the shops, get me a newspaper."
+      },
+      {
+       "id": "3",
+       "text": "If you're going to the shops, get me a newspaper."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Việc đang định làm → mệnh đề if dùng hiện tại tiếp diễn; vế chính là câu mệnh lệnh, không cần will.",
+     "tags": [],
+     "prompt_vi": "Bạn của bạn đang định ra cửa hàng; bạn nhờ mua giúp tờ báo."
+    }
+   ]
+  },
+  {
+   "id": "G1D51I8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Nói đúng ý · Tuần 5 · Ngày 1",
+   "instruction_vi": "Đọc tình huống. Chọn câu nói đúng điều người nói muốn nói. Câu còn lại có thể đúng ngữ pháp nhưng nói một ý khác.",
+   "questions": [
+    {
+     "id": "G1D51I8",
+     "options": [
+      {
+       "id": "1",
+       "text": "If you're tired, you should to take a break."
+      },
+      {
+       "id": "2",
+       "text": "If you will be tired, you should take a break."
+      },
+      {
+       "id": "3",
+       "text": "If you're tired, you should take a break."
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Loại 1 thay will bằng should để khuyên; sau should là động từ nguyên thể.",
+     "tags": [],
+     "prompt_vi": "Bạn khuyên đồng nghiệp đang mệt nên nghỉ một lát."
+    }
+   ]
+  },
+  {
+   "id": "G1D51Q1",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q1",
+     "options": [
+      {
+       "id": "1",
+       "text": "heated"
+      },
+      {
+       "id": "2",
+       "text": "heats"
+      },
+      {
+       "id": "3",
+       "text": "heat"
+      },
+      {
+       "id": "4",
+       "text": "will heat"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Điều luôn đúng → loại 0, hiện tại đơn; chủ ngữ you nên không thêm ét.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "If you ( ) ice, it melts."
+   }
+  },
+  {
+   "id": "G1D51Q2",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q2",
+     "options": [
+      {
+       "id": "1",
+       "text": "turning"
+      },
+      {
+       "id": "2",
+       "text": "turns"
+      },
+      {
+       "id": "3",
+       "text": "turned"
+      },
+      {
+       "id": "4",
+       "text": "turn"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Loại 0 cho cách một cái máy luôn hoạt động; chủ ngữ the TV số ít nên thêm ét.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "If you press this button, the TV ( ) on."
+   }
+  },
+  {
+   "id": "G1D51Q3",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q3",
+     "options": [
+      {
+       "id": "1",
+       "text": "raining"
+      },
+      {
+       "id": "2",
+       "text": "will rain"
+      },
+      {
+       "id": "3",
+       "text": "rains"
+      },
+      {
+       "id": "4",
+       "text": "rained"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Loại 1: mệnh đề if dùng hiện tại đơn, kể cả khi nói về ngày mai.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "If it ( ) tomorrow, the match will be cancelled."
+   }
+  },
+  {
+   "id": "G1D51Q4",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q4",
+     "options": [
+      {
+       "id": "1",
+       "text": "finding"
+      },
+      {
+       "id": "2",
+       "text": "will find"
+      },
+      {
+       "id": "3",
+       "text": "found"
+      },
+      {
+       "id": "4",
+       "text": "find"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "if đứng sau vẫn dùng hiện tại đơn, không dùng will sau if.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "I'll send you the link if I ( ) it."
+   }
+  },
+  {
+   "id": "G1D51Q5",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q5",
+     "options": [
+      {
+       "id": "1",
+       "text": "publish"
+      },
+      {
+       "id": "2",
+       "text": "would published"
+      },
+      {
+       "id": "3",
+       "text": "published"
+      },
+      {
+       "id": "4",
+       "text": "will publish"
+      }
+     ],
+     "answer": "4",
+     "explanation_vi": "Việc có thể xảy ra ngày mai → vế chính will + V. Chủ ngữ số ít nên publish trơ là sai.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "If the story is true, the newspaper ( ) it tomorrow."
+   }
+  },
+  {
+   "id": "G1D51Q6",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q6",
+     "options": [
+      {
+       "id": "1",
+       "text": "finishing"
+      },
+      {
+       "id": "2",
+       "text": "'ve finished"
+      },
+      {
+       "id": "3",
+       "text": "will finish"
+      },
+      {
+       "id": "4",
+       "text": "will have finished"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Việc đã xong → mệnh đề if dùng hiện tại hoàn thành; vế chính dùng can thay will.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "If you ( ) the article, you can go home."
+   }
+  },
+  {
+   "id": "G1D51Q7",
+   "skill": "reading",
+   "type": "read_cloze",
+   "title_vi": "Chọn dạng đúng · Tuần 5 · Ngày 1",
+   "instruction_vi": "Chọn phương án đúng cho chỗ trống.",
+   "questions": [
+    {
+     "id": "G1D51Q7",
+     "options": [
+      {
+       "id": "1",
+       "text": "to have"
+      },
+      {
+       "id": "2",
+       "text": "had"
+      },
+      {
+       "id": "3",
+       "text": "have"
+      },
+      {
+       "id": "4",
+       "text": "having"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "if + should + động từ nguyên thể: lịch sự, ít khả năng.",
+     "tags": []
+    }
+   ],
+   "stimulus": {
+    "kind": "cloze",
+    "text": "If you should ( ) any problems, please let us know."
+   }
+  },
+  {
+   "id": "G1D51KB9C-1",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (1/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-1",
+     "options": [
+      {
+       "id": "1",
+       "text": "leaves"
+      },
+      {
+       "id": "2",
+       "text": "will leave"
+      },
+      {
+       "id": "3",
+       "text": "left"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Loại 1: mệnh đề if dùng hiện tại đơn, kể cả khi nói về tương lai. Rời đi lúc năm giờ thì bảy rưỡi tới nơi: leave hợp nghĩa.",
+     "tags": [],
+     "prompt_vi": "If she «…» at five o'clock, she'll be there by half past seven."
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-2",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (2/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-2",
+     "options": [
+      {
+       "id": "1",
+       "text": "called"
+      },
+      {
+       "id": "2",
+       "text": "'ll call"
+      },
+      {
+       "id": "3",
+       "text": "would call"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Mệnh đề if ở hiện tại (have) → vế chính của loại 1: will + động từ nguyên thể. would đi với loại 2, không đi với if + hiện tại.",
+     "tags": [],
+     "prompt_vi": "We «…» you if we have any problems."
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-3",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (3/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-3",
+     "options": [
+      {
+       "id": "1",
+       "text": "will take"
+      },
+      {
+       "id": "2",
+       "text": "took"
+      },
+      {
+       "id": "3",
+       "text": "'re taking"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "Một việc đã lên lịch cho sáng mai → mệnh đề if dùng hiện tại tiếp diễn. Vế chính dùng might thay will, câu vẫn là loại 1.",
+     "tags": [],
+     "prompt_vi": "It might not be a good idea to go out tonight if you «…» an important test in the morning."
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-4",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (4/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-4",
+     "options": [
+      {
+       "id": "1",
+       "text": "will be"
+      },
+      {
+       "id": "2",
+       "text": "'ve been"
+      },
+      {
+       "id": "3",
+       "text": "were"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "all day: ốm từ sáng đến giờ → hiện tại hoàn thành trong mệnh đề if. Vế chính dùng shouldn't để khuyên, thay will.",
+     "tags": [],
+     "prompt_vi": "If you «…» ill all day, you shouldn't come to the club tonight."
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-5",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (5/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-5",
+     "options": [
+      {
+       "id": "1",
+       "text": "find"
+      },
+      {
+       "id": "2",
+       "text": "found"
+      },
+      {
+       "id": "3",
+       "text": "to find"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "if + should + động từ nguyên thể: lịch sự, ít khả năng. Vế chính là câu mệnh lệnh, không có will.",
+     "tags": [],
+     "prompt_vi": "If you should «…» my wallet, call me on my mobile immediately!"
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-6",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (6/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-6",
+     "options": [
+      {
+       "id": "1",
+       "text": "'ve got"
+      },
+      {
+       "id": "2",
+       "text": "would get"
+      },
+      {
+       "id": "3",
+       "text": "will get"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "have got = đã có (cách nói Anh–Anh), dùng ở mệnh đề if thay hiện tại đơn. Vế chính Let's… là lời đề nghị, thay will.",
+     "tags": [],
+     "prompt_vi": "Let's get a different DVD if you «…» that one already."
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-7",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (7/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-7",
+     "options": [
+      {
+       "id": "1",
+       "text": "will work"
+      },
+      {
+       "id": "2",
+       "text": "would work"
+      },
+      {
+       "id": "3",
+       "text": "'s been working"
+      }
+     ],
+     "answer": "3",
+     "explanation_vi": "lately: làm việc vất vả kéo dài đến bây giờ → hiện tại hoàn thành tiếp diễn trong mệnh đề if. Vế chính vẫn là will.",
+     "tags": [],
+     "prompt_vi": "If Sean «…» so hard lately, he'll welcome the chance to have a few days off."
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-8",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (8/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-8",
+     "options": [
+      {
+       "id": "1",
+       "text": "got"
+      },
+      {
+       "id": "2",
+       "text": "get"
+      },
+      {
+       "id": "3",
+       "text": "will get"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Mệnh đề if dùng hiện tại tiếp diễn (đang định đi); vế chính là câu mệnh lệnh: động từ nguyên thể get.",
+     "tags": [],
+     "prompt_vi": "If you're going into town, «…» a video for tonight while you're there!"
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-9",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (9/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-9",
+     "options": [
+      {
+       "id": "1",
+       "text": "won't forget"
+      },
+      {
+       "id": "2",
+       "text": "don't forget"
+      },
+      {
+       "id": "3",
+       "text": "didn't forget"
+      }
+     ],
+     "answer": "2",
+     "explanation_vi": "Vế chính là câu mệnh lệnh phủ định: don't + động từ nguyên thể. Câu mệnh lệnh không có chủ ngữ.",
+     "tags": [],
+     "prompt_vi": "If you see Carol tonight, «…» to say hello from me!"
+    }
+   ]
+  },
+  {
+   "id": "G1D51KB9C-10",
+   "skill": "reading",
+   "type": "read_match",
+   "title_vi": "Sách · Chọn dạng đúng của động từ (10/10)",
+   "instruction_vi": "Mỗi câu là một câu điều kiện loại 1 hoặc một biến thể của nó. Hỏi trước: chỗ trống ở mệnh đề if hay mệnh đề chính? Mệnh đề if không dùng will.",
+   "questions": [
+    {
+     "id": "G1D51KB9C-10",
+     "options": [
+      {
+       "id": "1",
+       "text": "don't want"
+      },
+      {
+       "id": "2",
+       "text": "won't want"
+      },
+      {
+       "id": "3",
+       "text": "didn't want"
+      }
+     ],
+     "answer": "1",
+     "explanation_vi": "Vế chính là câu mệnh lệnh (Don't feel…); mệnh đề if dùng hiện tại đơn, phủ định: don't want.",
+     "tags": [],
+     "prompt_vi": "Don't feel you have to come if you «…» to."
+    }
+   ]
+  },
+  {
    "id": "G1D5KB18-1",
    "skill": "reading",
    "type": "read_cloze",
