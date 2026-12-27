@@ -1070,3 +1070,13 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
 - **Kiểm tra**: toàn bộ test giống 31 lỗi cũ (đã so với bản đang chạy). Seed: 77 bài; G1 1415 bài tập.
 - **Chưa kiểm**: như Ngày 6 (IPA, audio, slide trên màn hình, hình từ mới).
 - **Tiếp theo**: Tuần 4 xong. Tuần 5 chưa có kế hoạch.
+
+## Tuần 5 · Kế hoạch (27/12/2026, chưa build)
+
+- **Kế hoạch tuần**: `docs/WEEK5_PLAN.md`. Chủ đề The Media; ngày build 51–57.
+  - Nguồn ngữ pháp: Buổi 9 chặng 5–7 và Buổi 8 (câu điều kiện 0, 1, 2, 3, hỗn hợp 3–2 và 2–3, biến thể loại 1, đảo ngữ). Bài sách theo syllabus: B2 Unit 9 C, G, H, I; C1&C2 Unit 10 A–D. Không dạy unless / in case / provided (thầy không dạy, không có trong syllabus), không dạy cụm động từ của Unit 10.
+  - Ngày 1 `if` "nếu" và loại 0–1 (bài C) · Ngày 2 loại 2 · Ngày 3 loại 3 · Ngày 4 hỗn hợp, đảo ngữ, ôn (H, I) · Ngày 5 từ vựng Unit 10 (16 từ, 3 buổi) · Ngày 6 đọc Cam 19 Test 1 Passage 3 *The persistence and peril of misinformation* · Ngày 7 nghe Cam 15 Test 3 Part 3 (Hazel và Tom phân tích bài báo). Hai đề Cam do người dùng chọn ngày 27/12.
+  - 17 điểm cần chỉnh trong ghi chú Buổi 8, 9 (cuối file kế hoạch), gồm were/was, could/would/might, ví dụ lỡ xe buýt phải là loại 3, mẹo "phân vân thì loại 3", bài C câu 4 và 7, bài H câu 4.
+- **Đáp án hai đề Cam** lấy từ các trang giải đề công khai, khớp ít nhất hai nguồn: Reading 27 D 28 A 29 C 30 D 31 G 32 J 33 H 34 B 35 E 36 C 37 YES 38 NG 39 NO 40 NG; Listening 21 page 22 size 23 graphics 24 structure 25 purpose 26 assumptions 27 A 28 C 29 C 30 B.
+- **Chưa có**: bản sách của Cam 19 Test 1 Passage 3 và Cam 15 Test 3 Part 3 (Drive chỉ có Cam 18; Mac có Cam 17–21, không có Cam 15). Cần trang đề, script, trang đáp án trước khi viết Ngày 6, 7. Đáp án sách B2 Unit 9 và key C1&C2 Unit 10 cần mở khi viết Ngày 1–5 để chốt các điểm 5, 12.
+- **Tiếp theo**: chờ người dùng duyệt kế hoạch, rồi build Ngày 1 theo quy trình các tuần trước (soát cấp cao từng ngày).
