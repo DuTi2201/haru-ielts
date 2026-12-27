@@ -1080,3 +1080,16 @@ Cập nhật 2026-11-12: có ảnh sách. 8 câu gốc sai của Destination B2 
 - **Đáp án hai đề Cam** lấy từ các trang giải đề công khai, khớp ít nhất hai nguồn: Reading 27 D 28 A 29 C 30 D 31 G 32 J 33 H 34 B 35 E 36 C 37 YES 38 NG 39 NO 40 NG; Listening 21 page 22 size 23 graphics 24 structure 25 purpose 26 assumptions 27 A 28 C 29 C 30 B.
 - **Chưa có**: bản sách của Cam 19 Test 1 Passage 3 và Cam 15 Test 3 Part 3 (Drive chỉ có Cam 18; Mac có Cam 17–21, không có Cam 15). Cần trang đề, script, trang đáp án trước khi viết Ngày 6, 7. Đáp án sách B2 Unit 9 và key C1&C2 Unit 10 cần mở khi viết Ngày 1–5 để chốt các điểm 5, 12.
 - **Tiếp theo**: chờ người dùng duyệt kế hoạch, rồi build Ngày 1 theo quy trình các tuần trước (soát cấp cao từng ngày).
+
+## Tuần 5 · Ngày 1: if "nếu" và câu điều kiện; loại 0 và loại 1 (build day 51, sort 151)
+
+- **Tệp**: `#D 51` trong `scripts/g1/days.txt`, `scripts/g1/lecture_w5d1.py` (2 bài giảng viết tay), section `B9C` cuối `book_items.py`, `tests/test_lesson_w5d1_quality.py`.
+  - Đăng ký trong `build.py`: `import lecture_w5d1 as W5D1`, `DAYNO[51] = 1`, `WEEK[51] = 5`, `TOPIC_BY_WEEK[5] = "Tuần 5 · Truyền thông (The Media)"`, `BOOK_BY_WEEK[5]` (B2 Unit 9), `EDITOR_BY_WEEK[5]`, `WEEK2[51] = W5D1`.
+  - `tests/test_lesson_seed.py`: 78 bài, Tuần 5 = 1. Danh sách miễn của ngày từ vựng đổi sang tiền tố có gạch nối (`"g1-d5-"`… `"g1-d9-"`), vì `"g1-d5"` cũ bắt cả `g1-d51`.
+- **4 thẻ**: if chỉ là "nếu" hoặc "liệu" và câu điều kiện; loại 0 (sự thật và thói quen, thay if bằng when); loại 1 (không will sau if, if đứng sau thường không dấu phẩy, if = whether thì dùng will được); biến thể loại 1 (hiện tại tiếp diễn, hiện tại hoàn thành, should trong mệnh đề if; should, can, might, câu mệnh lệnh ở vế chính; mệnh đề if còn ở hiện tại thì không phải loại 2).
+- **10 từ**: publish, advertise, subscribe, edit, inform / journalist, audience, article, source, reader. Không trùng bài g1 nào khác (test kiểm). publish, report… có ở B1 Unit 21 nhưng cùng nhãn.
+- **Bài sách** (B2 Unit 9 C, trang in 56, 10 câu chọn): đáp án 1 leaves, 2 'll call, 3 're taking, 4 've been, 5 find, 6 've got, 7 's been working, 8 get, 9 don't forget, 10 don't want. Câu 4 và 7 theo đáp án sách (hiện tại hoàn thành), không theo cách đọc trên lớp (điểm cần chỉnh 5). Đáp án sách chưa mở trang key, đã đối chiếu với hộp từ và ngữ pháp từng câu.
+- **Soát cấp cao, đã sửa khoảng 20 điểm**: phương án sai còn bào chữa được (C3 took, C4 were → would take, would be); lý do C6 (have got = have, nghĩa hiện tại); quy tắc thẻ 4 mâu thuẫn với loại 0 (đổi thành "không phải loại 2"); thẻ 1 giải thích if "nếu" là "quá khứ, hiện tại thật, chia như câu thường" thay vì "chuyện có thật"; phần if = whether + will chuyển sang thẻ 3 (buổi 2); câu gõ F1–F3 có gợi ý để chỉ một đáp án; dấu phẩy "thường" bỏ; bài viết M hỏi một việc cụ thể hôm nay (loại 1) để tách khỏi thói quen (loại 0); "nước đá" thay "băng" trong lời Việt; vài chỉnh lời đọc.
+- **Kiểm tra**: toàn bộ test giống 31 lỗi cũ của main (chạy trong image `haru-ielts-backend:local`, cài pytest lúc chạy). Test của ngày, seed, learner_voice, w4d1 đều qua.
+- **Chưa kiểm**: audio (thu ở lần mở đầu tiên), slide trên màn hình, hình StoryArtWords cho 10 từ mới.
+- **Tiếp theo**: Ngày 2 (loại 2) theo `docs/WEEK5_PLAN.md`.
