@@ -159,9 +159,9 @@ SITTING_2 = [
     ]},
     {"kind": "scene", "visual": "fix_pairs", "eyebrow": "Lỗi hay gặp", "title": "Không dùng will sau if",
      "data": {"rows": NO_WILL, "rule": "Câu điều kiện: không dùng will sau if. Khi if nghĩa là liệu: dùng will cho tương lai được."}, "lines": [
-        {"say": "Quay lại câu hỏi đầu buổi. Thêm will sau if là lỗi rất hay gặp của người Việt, vì trong đầu ta đang nghĩ tới ngày mai. Câu đúng chỉ cần hiện tại đơn.", "show": "t1"},
+        {"say": "Quay lại câu hỏi đầu buổi. Đặt will ngay sau chữ if là lỗi rất hay gặp của người Việt, vì trong đầu ta đang nghĩ tới ngày mai. Câu đúng chỉ cần hiện tại đơn.", "show": "t1"},
         {"say": "Khi if đứng sau cũng vậy.", "show": "t2"},
-        {"en": "I'll call you if I hear any news.", "vi": "Mình sẽ gọi cho bạn nếu nghe được tin gì.", "gap": True},
+        {"en": "I'll call you if I hear any news.", "vi": "Tôi sẽ gọi cho bạn nếu nghe được tin gì.", "gap": True},
         {"say": "Nhưng nhớ buổi trước: khi if nghĩa là liệu, câu không còn là câu điều kiện, nên nói về tương lai thì dùng will.", "show": "t3"},
         {"en": "I don't know if Nam will come tomorrow.", "vi": "Tôi không biết liệu ngày mai Nam có đến không.", "gap": True},
         {"say": "Câu điều kiện thì không có will sau if. Khi if nghĩa là liệu thì có.", "show": "rule"},

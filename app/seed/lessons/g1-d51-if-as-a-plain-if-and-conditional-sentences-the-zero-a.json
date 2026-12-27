@@ -47,7 +47,7 @@
   {
    "headword": "edit",
    "pos": "V",
-   "meaning_vi": "biên tập, chỉnh sửa",
+   "meaning_vi": "chỉnh sửa (bài, ảnh, video)",
    "example_en": "She edits her videos before she posts them.",
    "example_vi": "Cô ấy chỉnh sửa video trước khi đăng.",
    "family": "Từ của ngày",
@@ -181,7 +181,7 @@
    "usage_context_vi": "pat: Loại 1 | If + hiện tại đơn, will + V | If it rains tomorrow, we'll stay at home.\n## Mệnh đề if không dùng will\nstep: ~~If it will rain tomorrow~~ | sai\nstep: If it rains tomorrow | đúng: hiện tại đơn, dù nói về ngày mai\n## Đổi chỗ hai vế\nside: if đứng đầu | If you post that photo, everyone will see it. | có dấu phẩy |\nside: if đứng sau | Everyone will see it if you post that photo. | thường không có dấu phẩy |\n## if nghĩa là \"liệu\" thì khác\nside: Câu điều kiện | If Nam comes tomorrow, I'll tell him. | không dùng will sau if |\nside: if = whether | I don't know if Nam will come tomorrow. | liệu Nam có đến không: nói về tương lai thì dùng will |\n!Loại 1 nói về một việc có thể xảy ra trong tương lai: người nói coi đó là việc có thể xảy ra thật.",
    "contrasts": [],
    "example_en": "If it rains tomorrow, we'll stay at home.\nIf you post that photo, everyone will see it.\nI'll call you if I hear any news.\nIf I study every day, I will get a higher score.",
-   "example_vi": "Nếu mai trời mưa, chúng ta sẽ ở nhà.\nNếu bạn đăng ảnh đó lên, mọi người sẽ thấy.\nMình sẽ gọi cho bạn nếu nghe được tin gì.\nNếu học mỗi ngày, tôi sẽ đạt điểm cao hơn.",
+   "example_vi": "Nếu mai trời mưa, chúng ta sẽ ở nhà.\nNếu bạn đăng ảnh đó lên, mọi người sẽ thấy.\nTôi sẽ gọi cho bạn nếu nghe được tin gì.\nNếu học mỗi ngày, tôi sẽ đạt điểm cao hơn.",
    "importance": "must",
    "source": "Destination B2 (Mann & Taylore-Knowles, Macmillan), Unit 9, pp. 54-56; cách giảng của khóa học",
    "check": {
@@ -712,7 +712,7 @@
      },
      "lines": [
       {
-       "say": "Quay lại câu hỏi đầu buổi. Thêm will sau if là lỗi rất hay gặp của người Việt, vì trong đầu ta đang nghĩ tới ngày mai. Câu đúng chỉ cần hiện tại đơn.",
+       "say": "Quay lại câu hỏi đầu buổi. Đặt will ngay sau chữ if là lỗi rất hay gặp của người Việt, vì trong đầu ta đang nghĩ tới ngày mai. Câu đúng chỉ cần hiện tại đơn.",
        "show": "t1"
       },
       {
@@ -721,7 +721,7 @@
       },
       {
        "en": "I'll call you if I hear any news.",
-       "vi": "Mình sẽ gọi cho bạn nếu nghe được tin gì.",
+       "vi": "Tôi sẽ gọi cho bạn nếu nghe được tin gì.",
        "gap": true
       },
       {
